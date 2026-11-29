@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T14:56:15Z",
+  "fetched_at": "2026-11-29T14:55:21Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -12,120 +12,106 @@
       "mentions": 10
     },
     {
-      "keyword": "money",
-      "mentions": 9
-    },
-    {
-      "keyword": "news",
-      "mentions": 6
-    },
-    {
       "keyword": "holiday",
-      "mentions": 6
+      "mentions": 8
+    },
+    {
+      "keyword": "money",
+      "mentions": 7
     },
     {
       "keyword": "budgeting",
-      "mentions": 6
+      "mentions": 7
     },
     {
-      "keyword": "saving",
+      "keyword": "finance",
       "mentions": 5
     },
     {
-      "keyword": "shopping",
+      "keyword": "news",
+      "mentions": 5
+    },
+    {
+      "keyword": "yahoo",
       "mentions": 4
     },
     {
-      "keyword": "thanksgiving",
-      "mentions": 3
+      "keyword": "saving",
+      "mentions": 4
     },
     {
       "keyword": "keep",
       "mentions": 3
     },
     {
-      "keyword": "help",
+      "keyword": "retirement",
       "mentions": 3
     },
     {
-      "keyword": "spending",
+      "keyword": "savings",
       "mentions": 3
     },
     {
-      "keyword": "season",
+      "keyword": "save",
       "mentions": 3
     }
   ],
   "questions": [],
-  "discussion_highlights": [
-    {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "source": "Hacker News",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "score": 565,
-      "comments": 309
-    }
-  ],
+  "discussion_highlights": [],
   "news": [
     {
-      "title": "The 'magic number' for a comfortable retirement got bigger - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREltb0o0TW00WEx6Y1FhMUMxNDN1R3Zva3dkeEFhMVYyc0RzcDZZTnA0OVZ5UU9Nek1Qd01MeWJaUllYQ1l0SXVIb09VM0pNX3FUNndOa2hFd2llczdEZGxEcExFSlVlLURqOE1WbjlKNVdmUkZWZmR4UEZyclZYM0RXOWM5NzB2dXdxa1ZHN3czMUFkVEpJdDBjTXNhNjlkLVNncXhPbEZYclJnaGJuNVVzbnF1UQ?oc=5",
-      "published": "Fri, 27 Nov 2026 10:01:00 GMT",
+      "title": "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVN3WUtDV0swV1hIU0xmemtiajFpMWZ2ZTZhNVE2LU9BRHNBSW4zajVZWUdqYzZJc2w2aWp0QVNKUnpQemdhemlSSGhvLXdyZnk0dWo0eUFlWXRHbDExRWxtYlJjTXZhYnlxVnBBVkZYSFlMQjdydGV3Mi1NS2NjSEtpUnNuSGJZbzVlZ044MEw5Zw?oc=5",
+      "published": "Sat, 28 Nov 2026 11:35:00 GMT",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "How Much Retirement Savings Remain for Americans Age 75 and Older? - Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPclIteGt3Sl9kc1hEVGdrR0h2Y2hFX0Q3UC1DQVdYUWxsUlk0dlNwR0RjbzlNVXBGejFfdklpNEh4MTdqSl9jQjJiR0h3MEJKdnZYWE8tLXBTWHdTcTJfMjJfdGUwcEl3UkxWdnkxU0Q2M1A0VUkwbFZldTE2UjVxczRnMjJvc2VGaERIM0JIa1dGUGVXTUV0VGtSLWZQWVFLdTh0aGFB?oc=5",
+      "published": "Sun, 29 Nov 2026 13:40:00 GMT",
+      "source": "Investopedia"
+    },
+    {
+      "title": "Planning to work in retirement? Don't count on it - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckxEZWZ3bEtfLW82LUlKZm5BZkZ2d0dCQWtEYzNjbDJZT050aHZKcHF4SEcxOUxrdFVIUHJ0ZmZzcVVhSDNlWWZGMFBPNUFYajhoVjhWeW9Ea2g3VWdxc2YwS1ZyNUN6ajlJQzdoRWI4R1lpY1Q2WU1IRnB5dFI1V3JGRTFxbXZMc1hqU2xERWs2Mm1EcWJCbXFnMGlQVXpHb3k1eDdoWFVUMHZEakZaOUpzZEpzODVEQl9z?oc=5",
+      "published": "Sat, 28 Nov 2026 10:01:00 GMT",
       "source": "USA Today"
     },
     {
-      "title": "7 Good Things in Life to Be Thankful for as We Celebrate Thanksgiving - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbkVTY25xa2Q0cVVNSzZCQTY1bkw4WFhVV2czSDBVN2VIeTVJSHl4QTZ5ekwyNklmeDF4OEJxUExVNlNWTnBpZk5TUXctTUFmSlJkSEtaMHZia2JQdmRXZWQ2WkFKcUotYTdYUkFRTXdmR0JtSGltVVJsczkzQk1rZUFIMEFMNmZsb2RFTA?oc=5",
-      "published": "Thu, 26 Nov 2026 15:00:00 GMT",
+      "title": "Afraid of Overfunding a College 529 Savings Account? A Roth IRA Could Be Your Best Backup Plan - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPckh4UGhTZVdxb1ZaVWF3TElscVZSMnJSOV9mVGg4Q3B0WkUyQ29mYzJJVjZORjFxNjNVS2drOTUyVkxzaWZ3eF9xVGNtaVhWdlpKMW04YV83QUJibHBGcUlmVVcySmc4RTNpMXFVTnJfWkZsQy1NN3J1UHRCUzh3a1ljODVIYlBtNmpEV3pOWmdxTlE?oc=5",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
       "source": "Kiplinger"
     },
     {
-      "title": "New car prices are at a record high. Here's where to look for deals - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11cWx1TDNOU09JS25TcGtOZm9GYTFSSm1TTldHajN6RnUtN0xUNWMzaFlUWmNvbE4xYnhQb1VDRkF3aXlQWkpmbXZtRlRyUE1pWGhWeTVTQmZBU1ZTNDdkMTd4eUNVcVliMFFuV3JIMnhuZzRuOUgzNdIBfkFVX3lxTFBQZ01pQkh4TTlWMFBlVERFSDRJM0dCRUNmQ0xmcWlfbzFYSGdaeDVzQk9seHNKdElDZGwxTUk0SVo4cGhVc1UtYVhtVkUtRlpJa2hyd2ZKdmxTU2FsalJTcElUT0d1NXJ5U29vODBkUHdvN3hzSTNJeU8za2d5Zw?oc=5",
-      "published": "Fri, 27 Nov 2026 13:15:01 GMT",
-      "source": "CNBC"
+      "title": "Essay | I Tried to Figure Out the Right Age to Retire. Now I Have to Work Forever. - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnI1U1NWQmE4aElGWEFCd2tDV25FVGMtMjhQRV9PNmc3bk55OXVjYTh6eTlYLUdyUHpmR2tOT2lMRFJFWVBVN3dzYzl6X2Joa0tjSkY4SU14aV9Cb2lvWjBFQk5lTmJLdV9ZdFp5SXliN2JEMjZLcmFleTA4UGllYQ?oc=5",
+      "published": "Thu, 26 Nov 2026 16:00:00 GMT",
+      "source": "WSJ"
     },
     {
-      "title": "This Is Exactly How Much Cash You Should Keep at Home (and in Your Wallet) - MONEY",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wYWI3YU9URGlNMjFYV2NISlRCRkhVcmtmVmw3WmVDY2lvY0RQTFp2Y3dMX29ERmUydUJvZnlDejlYbkpDanZtbmlDQk4yZ0NwTEFubDdHYnF5MzRZ?oc=5",
-      "published": "Fri, 27 Nov 2026 13:18:00 GMT",
-      "source": "MONEY"
+      "title": "I’m 65, just retired and my portfolio’s in the toilet — I’m worried I’ll never recover from this. What should I do? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2VUSU1JWmh0VU9EVndVbG9QQUVESThDMS1PSnl1cjBTRFBtWnRPMDk1dUZLTGR3MjJia3Bvd3V2UVdSZlpXY0xydEREcnJPc2QxaEFST3dQQ1pWellYRTFzNklTTkotSjJsbDdMb0hlYVlfaEU0NUgzNWxBM2FCYXNtU0ZrWTFtZ3NTVmVzNGRJRGM2NUp3?oc=5",
+      "published": "Sun, 29 Nov 2026 13:30:00 GMT",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "How moneymaxxing can help you manage your finances - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmY4OGt3ZXdfTzl2LW4tWmQxT3lzdUhqV2ZGS3Ric0s3cWtZY3FYcVdhbnBsV285bC1Ib0RjWi1DQWJoY2xHOE1aWnBfRlJpNG03TFFYZE9PSTdSUDBacE92WjVqaElmT1dqTmRrSjBVRHMwOUtOQUpOcHNvYVVHRmJiZw?oc=5",
-      "published": "Sat, 28 Nov 2026 10:54:36 GMT",
-      "source": "ABC News - Breaking News, Latest News and Videos"
+      "title": "The Wealthy Barber retires and shares his final top 3 personal finance tips and mistakes - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODQ2Y1F2dnF1ci00a1hyMFNQb29rdVZSbUZyUXp3Z29sNHJtcUZVQnA5WGR0ZlRlTUFJOEJZemRIdUJzRHFhTV85Y1JVa29GWWhFN3JsbkJKeGlaZzVUZXJaS2Zac1BvbUZSTU5QSzl0SzlzbjRkRlAyS0l1X1hqeEhhY3hiV0dNaUdrcQ?oc=5",
+      "published": "Thu, 26 Nov 2026 18:15:24 GMT",
+      "source": "Yahoo! Finance Canada"
     },
     {
-      "title": "‘I Don’t Feel Bad About Selling Gifts for Extra Cash’ - The Cut",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54dWhTT1BHZGhuYnJYZS1GUlVTbnlDSDhPdm1TS1JWYXhDRWY4aS1vTHN1S3l6dzg5NzJWelI2RUFBTWlZTnd1eFNkbVhNdGQwb0gzNXFuQnd3NTJyWWZ5V0lveUhyM0U3UFVadF9RdmdRdVRaSXFsUDA5b05EVjg?oc=5",
-      "published": "Thu, 26 Nov 2026 13:00:29 GMT",
-      "source": "The Cut"
-    },
-    {
-      "title": "'He Doesn't Have Integrity': Suze Orman Says Jensen Huang Should 'Never, Ever, Ever Come Back' but Won't Sell a Single Nvidia Share - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcDJ1SVJaT2JUejg4NllBZDg5aGU5Q3RqTVFnSS1uUlFxc2dBVFRVUnlnUU5iV2hoMmdKYmVKek5nSGpGWE5SS0tvWEs0WkNWUTVmVGIzdmExV0lQdjk2cUxXUEp4ZUY3dlV4X2g5MnUwUjlFRVhjYTJ4SG5lSW8xdGZlMUlMZ2JYX21mZjdUSk81c2Nscy1neVd0MWZRSktGRURwbFd2Mkp5SW8tZkVYbUh0cmpVMGRqbHNLR2RHcFpXbUltSW9DX21CUFlFakxBVUJRLXRmVFBtYUJqZVNacHNfTUtsSUJ1RlltczNTUjAyUU9hYnpYaXZodUtpWmR5OW4w?oc=5",
-      "published": "Sat, 28 Nov 2026 09:16:00 GMT",
-      "source": "24/7 Wall St."
-    },
-    {
-      "title": "High earners are feeling the pain of wealth creep—and it’s leading to a new tradeoff in their spending - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVZXY3FYb0c0ejNlaFZBS0hiUXc3aE1tejJQbXVPTldZTUZvb0pJcXBNR3dVLWgwbkpDRkJWTW1FRUgzRzRyVkpDQ01FRVByc004Z2JrYkY0ZlRmckJ6Z2pBNk01MkFZUXBkMDc0dHRNdlg4UVg2SDZNT2hzMkZnZFQ1cGRsdzNiU3V3?oc=5",
-      "published": "Sat, 28 Nov 2026 12:40:00 GMT",
-      "source": "Fortune"
+      "title": "Mortgage and refinance interest rates today, Sunday, November 29, 2026: 5/1 ARM purchase rates down the most this past week - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYUNPc2xUcGRJS2NXUWthVWtkOXdVYmlGZHEwOWN4WWN5TGQtcnpRUHlQb3kwV3VYazNhbFN3dUtybUdLbGlzX2g5NTVudGVUN3VmRnFzN0hvTW9uOThyQlhWNy1SdzNfaTZCell0Y3N0ekFGZk9TQWFYX0hLR3J1bi0zT0p1LXhtYTZyajBJMnlTQ1haWTNfYXNyYzhXWTB4Q2FaakhCaXBMaVVLdEJvUzgxdUlES0dSXzJidzdva2I5X09BR1lXaXBidXY2bWZWZnZacEVWR2hIUDlXck1CT0ZySjktZU5rVW1yR21TcHhReW04OHVUTnlyVTI5bEdyVFJmekdleGdBVjZINVdyNHUybXVVdlBRcE5zY016NA?oc=5",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
+      "source": "Yahoo Finance"
     },
     {
       "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
       "published": "Fri, 27 Nov 2026 18:30:00 GMT",
       "source": "Spectrum News"
-    },
-    {
-      "title": "15 Budgeting Tips for Beginners to Manage Your Money Better - Ramsey Solutions",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSTFYbmhsNm45QkV6d1ZJVTdKZGt5SU4xNkJrdjUwdW1rQXJBcGtTSXRaZXJNZlZVUHNnakpnVm1HMTBzSjlDLTFzQ0dObFNYY2M1bUFGUV9neC1hYXJFd2R2c2l5ZDBRRURXLVAwWl8wTzNKOUE?oc=5",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "Ramsey Solutions"
     },
     {
       "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
@@ -140,33 +126,31 @@
       "source": "Farm and Dairy"
     },
     {
-      "title": "Tips to give back this Thanksgiving without straining your budget - KATU",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ1ZTSDlQYTAzZ01YaFZhWTQzbVNUNldEUHpFTGZTVml1S0FRMkJrQ3ZpVHV3VzdOR2xCa2NfY1VtUWd3a19DNlV1azF4b2V4UEhiX3BLV2MtekZxcmp3dkh5emVueEljNEowQV9qVFI2b3lZdEhjYUlEcmRTTWNUYkIzS0RJMkNsWDg0QV9rXzdTMjRiX19xWk1OaUh5d0hiWGNBS0w3bnRYTk1wQnhOX3lfM215eFFtMGZGMURJajl3c1ZNY2FuWElDNUQtSUZKNzFtbG5obnUtVkhoazFoUUhhNHZZdURRajNsSGFxTnQ1aGxGRDVyUTNLbFU2cHgtX3c?oc=5",
-      "published": "Fri, 27 Nov 2026 17:11:37 GMT",
-      "source": "KATU"
+      "title": "Comptroller Mendoza Shares Holiday Budgeting And Scam Prevention Tips - Taylorville Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzVNaEdxd1pOMi04UjNEZDR2WXVnVnJIbVkxeFJBRktWSmNsaGIxckwxcktUVVprbEhmdnJwS0hFRWZEdTE4YS02cGtTekNoR2tRU1BVVVdfYzdnaHNMSGtRb1Ytd0U2cWhnSnZVdU5Lbk1zdVRkeXM0T283ZzNaVWlfaFBsNjBsZ00ySkRDSDhfcmtrU2xQcHV6Z2Y1endFZUFWR3pGcFJqOHc?oc=5",
+      "published": "Sat, 28 Nov 2026 21:00:10 GMT",
+      "source": "Taylorville Daily News"
     },
     {
-      "title": "WalletHub Expert Gives Holiday Budgeting Advice for Black Friday - WFIR News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcUc4bTJrQTNGa1BJMG1NMlVkR2NPUkhtSm1ISHRrU29wN09LXy01eklBQl9KNkRvYkZaQTkwNGFoTk54QkQ4N05uNnoxeld4SEk4UVR6ODhwZTl5WENsNlNzSkk4SGJZaE9rTEJOZFdJNjVpM3ZTeEZQczNxQ1F5bThIRXpDOXR0a1VkZDZob3RtU1Bq?oc=5",
-      "published": "Fri, 27 Nov 2026 17:30:24 GMT",
-      "source": "WFIR News"
+      "title": "Smart Holiday Shopping: Budgeting Tips with Y12 Credit Union - WATE 6 On Your Side",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkJqZ1hDWUFKRFpsMEEtVTZuNjNDcWthYV9IbG5sNjVJellST0JqdWpPTWwyWUJhY2tKRUk1NzdKQ2J5QjY5UjdRTEFmbFh4Z2xWa0hqSmhEVWJqN3BRcmEwWkpHc1BsNlFJbGQzS1RZVjRfQnhYZTBrdEFIVnIwSERQRGZZd01IZVhBNm9KTXlSV0xWOW9ST250TDc?oc=5",
+      "published": "Fri, 27 Nov 2026 18:41:17 GMT",
+      "source": "WATE 6 On Your Side"
     },
     {
       "title": "Will gas prices continue going down? Colorado expert speaks on budgeting tips for the holidays - KKTV",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzZBUC1mRnFHM1ptcTlsdnp5UXZma1VVNnc1NWFUUENEbDNRUl90ZXFRZDBISkt5UU40bDZtREFJREFUMThQMVhBX2tkQVpaY3NXa25lUEpMQU93WXRsUHBtZFZWN0NieEFwVFlZVXdMWkV0SUtTbUEybDl2NHhPQUJrQXkxWDE0NXdOWGZnVkdGTUxqcEpDS0NxTkdSTXpUNkVFdzk1b01aT1VIOFpxdng3dVhaUdIBygFBVV95cUxOakpLcHU3elZ2Q0lFNWhCekNvWFI3M0hURGpBd1FiLUYwUXY2Z2JYUTFhdmpJWkVIemxIVkFKcEZrQW5MTGF2UHo2S2JCcWNSR1l3V2VYcE80Tmxab25LODJqb3FnWVVxblg4Q0xId2twVHlEOXFKWTNkdF8xdGRNS1B0QWlXQk53VENyVnAwUDlQdldjUWJUbmNqUjlIdHZxZlV6T0VXc2xDWDJxV2dOYkZjNzB6VjU0aFpzZFMwZGw0ZEx0bXU3QXpR?oc=5",
       "published": "Wed, 25 Nov 2026 05:19:00 GMT",
       "source": "KKTV"
-    }
-  ],
-  "hn_stories": [
+    },
     {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "score": 565,
-      "comments": 309,
-      "source": "Hacker News"
+      "title": "Tips to give back this Thanksgiving without straining your budget - KATU",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ1ZTSDlQYTAzZ01YaFZhWTQzbVNUNldEUHpFTGZTVml1S0FRMkJrQ3ZpVHV3VzdOR2xCa2NfY1VtUWd3a19DNlV1azF4b2V4UEhiX3BLV2MtekZxcmp3dkh5emVueEljNEowQV9qVFI2b3lZdEhjYUlEcmRTTWNUYkIzS0RJMkNsWDg0QV9rXzdTMjRiX19xWk1OaUh5d0hiWGNBS0w3bnRYTk1wQnhOX3lfM215eFFtMGZGMURJajl3c1ZNY2FuWElDNUQtSUZKNzFtbG5obnUtVkhoazFoUUhhNHZZdURRajNsSGFxTnQ1aGxGRDVyUTNLbFU2cHgtX3c?oc=5",
+      "published": "Fri, 27 Nov 2026 17:11:37 GMT",
+      "source": "KATU"
     }
   ],
+  "hn_stories": [],
   "trending_searches": [],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
