@@ -1,100 +1,10 @@
 {
-  "generated_at": "2026-11-29T14:55:21Z",
+  "generated_at": "2026-11-30T18:07:50Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
     {
       "id": "t-0",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Tips, explained in plain English",
-        "What you should actually know about tips",
-        "Tips: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What tips means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "The Wealthy Barber retires and shares his final top 3 personal finance tips and mistakes - Yahoo! Finance Canada (Yahoo! Finance Canada)",
-        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
-      ],
-      "sources": [
-        {
-          "title": "The Wealthy Barber retires and shares his final top 3 personal finance tips and mistakes - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODQ2Y1F2dnF1ci00a1hyMFNQb29rdVZSbUZyUXp3Z29sNHJtcUZVQnA5WGR0ZlRlTUFJOEJZemRIdUJzRHFhTV85Y1JVa29GWWhFN3JsbkJKeGlaZzVUZXJaS2Zac1BvbUZSTU5QSzl0SzlzbjRkRlAyS0l1X1hqeEhhY3hiV0dNaUdrcQ?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-          "source": "Spectrum News"
-        },
-        {
-          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-          "source": "WBBJ-TV"
-        },
-        {
-          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-          "source": "Farm and Dairy"
-        }
-      ]
-    },
-    {
-      "id": "t-1",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Holiday, explained in plain English",
-        "What you should actually know about holiday",
-        "Holiday: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What holiday means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)",
-        "Comptroller Mendoza Shares Holiday Budgeting And Scam Prevention Tips - Taylorville Daily News (Taylorville Daily News)"
-      ],
-      "sources": [
-        {
-          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-          "source": "Spectrum News"
-        },
-        {
-          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-          "source": "WBBJ-TV"
-        },
-        {
-          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-          "source": "Farm and Dairy"
-        },
-        {
-          "title": "Comptroller Mendoza Shares Holiday Budgeting And Scam Prevention Tips - Taylorville Daily News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzVNaEdxd1pOMi04UjNEZDR2WXVnVnJIbVkxeFJBRktWSmNsaGIxckwxcktUVVprbEhmdnJwS0hFRWZEdTE4YS02cGtTekNoR2tRU1BVVVdfYzdnaHNMSGtRb1Ytd0U2cWhnSnZVdU5Lbk1zdVRkeXM0T283ZzNaVWlfaFBsNjBsZ00ySkRDSDhfcmtrU2xQcHV6Z2Y1endFZUFWR3pGcFJqOHc?oc=5",
-          "source": "Taylorville Daily News"
-        }
-      ]
-    },
-    {
-      "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
         "Money, explained in plain English",
@@ -110,13 +20,109 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000 - Yahoo Finance (Yahoo Finance)"
+        "How moneymaxxing can help you manage your finances - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos)",
+        "Liz Weston: Is it possible to loan money without family drama? Here’s how these parents did it - OregonLive.com (OregonLive.com)",
+        "This Is Exactly How Much Cash You Should Keep at Home (and in Your Wallet) - MONEY (MONEY)"
       ],
       "sources": [
         {
-          "title": "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVN3WUtDV0swV1hIU0xmemtiajFpMWZ2ZTZhNVE2LU9BRHNBSW4zajVZWUdqYzZJc2w2aWp0QVNKUnpQemdhemlSSGhvLXdyZnk0dWo0eUFlWXRHbDExRWxtYlJjTXZhYnlxVnBBVkZYSFlMQjdydGV3Mi1NS2NjSEtpUnNuSGJZbzVlZ044MEw5Zw?oc=5",
-          "source": "Yahoo Finance"
+          "title": "How moneymaxxing can help you manage your finances - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmY4OGt3ZXdfTzl2LW4tWmQxT3lzdUhqV2ZGS3Ric0s3cWtZY3FYcVdhbnBsV285bC1Ib0RjWi1DQWJoY2xHOE1aWnBfRlJpNG03TFFYZE9PSTdSUDBacE92WjVqaElmT1dqTmRrSjBVRHMwOUtOQUpOcHNvYVVHRmJiZ9IBiAFBVV95cUxPRzN0bFNmTlBtVldOQUFRMDN3ZlVuaW1wRU1jVk1wbnl3RG5tMkk1elhyTFJ4QWJwV3FWXzNVWFNjbzk4Q2ZSaTRWNzNldFpGNXdTenNoRmVKNUxOVTdjdXVQQ1dUWHNFRk5TSzVNN3RMcExmZDRBNU5ZTTBfUlgyamRTNHhSaGFR?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Liz Weston: Is it possible to loan money without family drama? Here’s how these parents did it - OregonLive.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYkpwSDNkUzBVTVV1aGJpQThnb3hIQjFSeWo5NGk3QXBLT0FiSkYwU204MFpDVjBtLVFieC0zNEI0bnJpekVrOWJfTVFOTzM1QVN3cE5xLWNvUnRoUjZRRXF3MkdEVlI2MEtoaEZsQVowNEo0ZjhGUUp1b2pJNnNzYjVGSDJ0RGZENC0xYkFhOUp3ay1MQ1dVQ2hDV0Y1M0RXOTJpMnY1OG0tYzRlWVFxb28xX3RnTDAyQzg5emRHR2wySTc1bklOUFJLaWFJZ2pWUVJHQnZzTdIB6wFBVV95cUxPTDhlYmlIUVlPaDQ1LTRsYUZOTEF1Znh6U3NoR1lLdzBRZWhzQ1BOUjJhZ3I1Ym5wWDh3N0lHMUV0amRsNnZBMVlVdm0wTXpJOHJuMFBuMkRaUmUtN19BVklEbHpiMkVIMUd3Um5IM3lCaldqUU9URnFzWHBucndaN0pBM1RiQ0tKRGRfaWxpNm81Y1EwTjhWVW5UQ2diclNIa05UazJWVGxGU1lCNlQ2VTVuU1lqU3VBeHVsX2V1OFZYUFV6R3hFMVJBNHpjS0g3X29xcFFBUWU1VnBqN054ZVdZMzBGNFVmZVRR?oc=5",
+          "source": "OregonLive.com"
+        },
+        {
+          "title": "This Is Exactly How Much Cash You Should Keep at Home (and in Your Wallet) - MONEY",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wYWI3YU9URGlNMjFYV2NISlRCRkhVcmtmVmw3WmVDY2lvY0RQTFp2Y3dMX29ERmUydUJvZnlDejlYbkpDanZtbmlDQk4yZ0NwTEFubDdHYnF5MzRZ?oc=5",
+          "source": "MONEY"
+        }
+      ]
+    },
+    {
+      "id": "t-1",
+      "kind": "trending-topic",
+      "headline_options": [
+        "News, explained in plain English",
+        "What you should actually know about news",
+        "News: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What news means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "How moneymaxxing can help you manage your finances - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos)",
+        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)",
+        "WalletHub Expert Gives Holiday Budgeting Advice for Black Friday - WFIR News (WFIR News)"
+      ],
+      "sources": [
+        {
+          "title": "How moneymaxxing can help you manage your finances - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmY4OGt3ZXdfTzl2LW4tWmQxT3lzdUhqV2ZGS3Ric0s3cWtZY3FYcVdhbnBsV285bC1Ib0RjWi1DQWJoY2xHOE1aWnBfRlJpNG03TFFYZE9PSTdSUDBacE92WjVqaElmT1dqTmRrSjBVRHMwOUtOQUpOcHNvYVVHRmJiZ9IBiAFBVV95cUxPRzN0bFNmTlBtVldOQUFRMDN3ZlVuaW1wRU1jVk1wbnl3RG5tMkk1elhyTFJ4QWJwV3FWXzNVWFNjbzk4Q2ZSaTRWNzNldFpGNXdTenNoRmVKNUxOVTdjdXVQQ1dUWHNFRk5TSzVNN3RMcExmZDRBNU5ZTTBfUlgyamRTNHhSaGFR?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
+          "source": "Spectrum News"
+        },
+        {
+          "title": "WalletHub Expert Gives Holiday Budgeting Advice for Black Friday - WFIR News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcUc4bTJrQTNGa1BJMG1NMlVkR2NPUkhtSm1ISHRrU29wN09LXy01eklBQl9KNkRvYkZaQTkwNGFoTk54QkQ4N05uNnoxeld4SEk4UVR6ODhwZTl5WENsNlNzSkk4SGJZaE9rTEJOZFdJNjVpM3ZTeEZQczNxQ1F5bThIRXpDOXR0a1VkZDZob3RtU1Bq?oc=5",
+          "source": "WFIR News"
+        }
+      ]
+    },
+    {
+      "id": "t-2",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Tips, explained in plain English",
+        "What you should actually know about tips",
+        "Tips: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What tips means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)",
+        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)",
+        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)",
+        "Smart Holiday Shopping: Budgeting Tips with Y12 Credit Union - WATE 6 On Your Side (WATE 6 On Your Side)"
+      ],
+      "sources": [
+        {
+          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
+          "source": "Spectrum News"
+        },
+        {
+          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+          "source": "WBBJ-TV"
+        },
+        {
+          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
+          "source": "Farm and Dairy"
+        },
+        {
+          "title": "Smart Holiday Shopping: Budgeting Tips with Y12 Credit Union - WATE 6 On Your Side",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkJqZ1hDWUFKRFpsMEEtVTZuNjNDcWthYV9IbG5sNjVJellST0JqdWpPTWwyWUJhY2tKRUk1NzdKQ2J5QjY5UjdRTEFmbFh4Z2xWa0hqSmhEVWJqN3BRcmEwWkpHc1BsNlFJbGQzS1RZVjRfQnhYZTBrdEFIVnIwSERQRGZZd01IZVhBNm9KTXlSV0xWOW9ST250TDc?oc=5",
+          "source": "WATE 6 On Your Side"
         }
       ]
     }
