@@ -58,6 +58,7 @@ TOPICS = {
     "fake-black-friday-deals": ["saving", "budgeting"],
     "budgeting-for-teens-playbook": ["budgeting", "family"],
     "thanksgiving-dinner-budget": ["saving", "budgeting"],
+    "charitable-deduction-non-itemizers-2026": ["taxes", "saving"],
     "black-friday-travel-deals": ["saving", "budgeting"],
     "buy-now-pay-later-black-friday": ["debt", "budgeting"],
 }
