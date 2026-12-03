@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T00:58:16Z",
+  "fetched_at": "2026-12-03T06:05:05Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,62 +9,64 @@
   "topics": [
     {
       "keyword": "tips",
-      "mentions": 8
+      "mentions": 9
     },
     {
       "keyword": "holiday",
       "mentions": 8
     },
     {
-      "keyword": "budgeting",
+      "keyword": "money",
+      "mentions": 7
+    },
+    {
+      "keyword": "saving",
       "mentions": 6
     },
     {
-      "keyword": "money",
+      "keyword": "budgeting",
+      "mentions": 5
+    },
+    {
+      "keyword": "spending",
       "mentions": 5
     },
     {
       "keyword": "season",
+      "mentions": 5
+    },
+    {
+      "keyword": "budget",
       "mentions": 4
     },
     {
-      "keyword": "save",
-      "mentions": 4
+      "keyword": "financial",
+      "mentions": 3
     },
     {
       "keyword": "news",
       "mentions": 3
     },
     {
-      "keyword": "budget",
+      "keyword": "sleigh",
       "mentions": 3
     },
     {
-      "keyword": "shopping",
+      "keyword": "friendly",
       "mentions": 3
-    },
-    {
-      "keyword": "retirement",
-      "mentions": 2
-    },
-    {
-      "keyword": "saving",
-      "mentions": 2
-    },
-    {
-      "keyword": "today",
-      "mentions": 2
     }
   ],
   "questions": [],
-  "discussion_highlights": [],
-  "news": [
+  "discussion_highlights": [
     {
-      "title": "What Warren Buffett’s 90/10 rule can teach you about investing for retirement - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTFNDQjFMQ2JJV2g4TkhGMXpfdGFzdm40anJ1LU5mbDNJNTh4bzN1dEp2QWpVcVVKa242d3Zxb1ZrWVFuenBOZ0FoVEZRanNEZDF4bkdQc3JoMWJPTTJubGgybS0xNE83bWphV2hOZGQ2MlNoTjFBVXFFN2lmQk5KUVBkN2lxZjVRNHZOb1JVSW9qTWlwTkdxMUFKWTNVQXlrQ0tPVl80M1JIMUZIU3JfejIyYjJkaDBzMl9EZU42dmpqb3VtWjR2SlFJRXduR19odXBWdzE4R0YyT1FMRVlWTjdyTWhpZw?oc=5",
-      "published": "Tue, 01 Dec 2026 23:22:51 GMT",
-      "source": "Yahoo Finance"
-    },
+      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
+      "source": "Hacker News",
+      "url": "https://jcoffey.dev/articles/open-source-theater/",
+      "score": 20,
+      "comments": 5
+    }
+  ],
+  "news": [
     {
       "title": "Retirees spent their lives saving. Why are they so reluctant to spend? - USA Today",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlpaMTZ0MW4xTmxXR1lmTkN6aUIxUFpHTzh6WEhmb2RrRFJRMXBfb1ZFdnRIRHZ3ODE5dFJvNEZ4bExCcjlDeVJyRm1DTElOeDRfX2xLUzhRNW5IVzR6UHdZbnRsWXYwV08yb2xNUkU3WXU3WE01YVlOdTBPcFhjVnVkTmJNMVNPc1FkZThLNVFXRGwwaEsxQlhlVGJmYmFiZDNubzdMazVTWW8zdXNj?oc=5",
@@ -72,28 +74,16 @@
       "source": "USA Today"
     },
     {
-      "title": "This charitable tax break could be a 'lost deduction' for 2026, advisor says — how to claim it - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFJsYmUyMVNlSU1venVVbUpXcnNRcUxldTVDanBXMXdPNThNcHg4alAyZW9fdzN6RHVZcDBJNGpmWW9BZk1iY3oyU3M1dzNKaDVvUEVmSDdRTTFJY3RMVUtRejlkQ1JZNkJvdkRydzNJYmJTbHdRMkxPalJXajUxZdIBhgFBVV95cUxNSjlfb2JBSXpHWDdFNWcxWF8xekFrYzZBTFBYVGo4VUtaTG11bl9VNVJmdUp0UTFpN1hhX1pwRkhpYURvR3IxUU9lMlpRc2hzSFhkNmpNQXNpS0Y0VmRqWTZSclNLZHRtWkFGUFpDS3h1cW5RaEJlbTB3ZmFUY0RhR3piR1VBZw?oc=5",
-      "published": "Tue, 01 Dec 2026 13:15:01 GMT",
-      "source": "CNBC"
+      "title": "Trump Accounts funded by Michael Dell are going unclaimed: How to check eligibility and claim one - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSGNwRFRJTkxHa1Bzd1FCRXRVRkZkX3FnZXd2VURHaXN6bGVySWhfSWRGMU1nUXk4TTg2RzBVZUQ2NThGQWtNRGhwdWdsc2dnNGwyRHJRdWhDcXNsZDVDQnJ6WEdLU2IxRkg2VlU5YjNBYk8yWnlYTTdUWHNHVmI1bFpuOTg3YnNrYjJOUzRMSm00UUREMzB2aW42S2Vwem9lVUVoWENNek1rbXM4VnJqOHh4dHByWHdGR2JybEthOGU2MVZCU2VWdi1lLUhscG4tNkRSa25yR2E3VDBZSnY0enlEOWpHMkUwc2o4TmNEMzI1NjF3N0Qtdm5tYXdZbUR0Y0E?oc=5",
+      "published": "Mon, 30 Nov 2026 18:19:38 GMT",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "5 Charles Schwab Benefits You Should Know About - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNWxNR0pUcTg3NDd4Nl9YYlRuOE90SmdaQmVUdnZSVHNaQTVKbzFOcjI4cm9TMU9oVTZoUElUNVJxUmJHdUh5SGh2UElkRGMzcmc2OHBRaVdmXzdabUhOOUh4TkNCNUR6VnlHRG1aZEVFN09ScEEwYkZwaFFEcnhZUHJBMEY1aVNjT0Q2RDJrVG0?oc=5",
-      "published": "Tue, 01 Dec 2026 14:25:00 GMT",
-      "source": "Kiplinger"
-    },
-    {
-      "title": "What Most People Are Missing About Two Major Financial Decisions: Going to College and Buying a Home - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDVURmtuWEY0U0hmSVRQeGxpQzA0M2JIU2lhOWkyVVNPdHJsdTVCaXNMZHc4dVFCSUZYTy16eUNyLU0tSk5fcjlsVDRTM0tSYzVaLUVta3Y4RnM1WVlIc3UwV2NQY1hZMFVadzFKLU9iWnJyMS0zbWZyX3dVYnRIVngtZTcyWjlsRVg1Q0xQaWFrbElnbkpldm5zODlXaTExeGFDQTBVZktkdzhvX3IxRlk5M3M3MzNIMDVuZ2ZLM1RzWWZSSUE1X3p2N2xVWWpa?oc=5",
-      "published": "Sun, 29 Nov 2026 16:07:21 GMT",
+      "title": "What Warren Buffett Taught Me - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OYjNiOEc2WTlrSmFnb2tjTDI3V1UwemppZEtIeWxMWFVfdHlMMjg4Wm9raElqZk9SdEF2Qi16V09hZ2t0UWcwMUFTTUZ4djROUmE0UXIzTTN2c2VTdUhaSjQyUnlMbGp0bnV0VmRJT3BXTkJjM3BlYVFvZFpLUDQ?oc=5",
+      "published": "Wed, 02 Dec 2026 20:04:10 GMT",
       "source": "Morningstar"
-    },
-    {
-      "title": "3 tips to head into the new year with your finances in order - The Week",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1hoSWlabnFocVI3Znl1ZWUwR2t0SmZjcENtZkR2dzVocXBfODlGNEM3NXlFdlNZOFU3d0dTR2pVMW52eHowZEJaNGxHcmlBeVdEcG91UGt0VjNzUW9vNzZtREcySmt0N1BvT1hQY2x5dmJyQ09iYVUzcW5Na1MyejFKMFhWd01oYXNacnY4U1dDbG5vZ0tiZm8yY25zdw?oc=5",
-      "published": "Tue, 01 Dec 2026 21:59:02 GMT",
-      "source": "The Week"
     },
     {
       "title": "A Michigan town beats Florida as the best place to retire, as financial safety wins over beach views - Fortune",
@@ -102,22 +92,46 @@
       "source": "Fortune"
     },
     {
+      "title": "5 Charles Schwab Benefits You Should Know About - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNWxNR0pUcTg3NDd4Nl9YYlRuOE90SmdaQmVUdnZSVHNaQTVKbzFOcjI4cm9TMU9oVTZoUElUNVJxUmJHdUh5SGh2UElkRGMzcmc2OHBRaVdmXzdabUhOOUh4TkNCNUR6VnlHRG1aZEVFN09ScEEwYkZwaFFEcnhZUHJBMEY1aVNjT0Q2RDJrVG0?oc=5",
+      "published": "Tue, 01 Dec 2026 14:25:00 GMT",
+      "source": "Kiplinger"
+    },
+    {
       "title": "Mapped: How Much Americans Have Saved for Retirement by State - Visual Capitalist",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGhyTE9rNmRETi1zQzNFU2Q1YnZ5TnR0TVpsY2FCejVHcWhPSkFuMGdpdmlBMjJMdUE3WHM0REZvZGFwTk9RRW9lWDV1Y2lCT2Q5eXFjSkcwanZXaTR2QUxLTDBFakZITE9GeFVnS25YWUVyNmhuc19oRzRzRHlBX21WRGhBZ1F1TUxzTjUwZm00dGZYeVU1STJ3?oc=5",
       "published": "Mon, 30 Nov 2026 15:11:37 GMT",
       "source": "Visual Capitalist"
     },
     {
-      "title": "15 Budgeting Tips for Beginners to Manage Your Money Better - Ramsey Solutions",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSTFYbmhsNm45QkV6d1ZJVTdKZGt5SU4xNkJrdjUwdW1rQXJBcGtTSXRaZXJNZlZVUHNnakpnVm1HMTBzSjlDLTFzQ0dObFNYY2M1bUFGUV9neC1hYXJFd2R2c2l5ZDBRRURXLVAwWl8wTzNKOUE?oc=5",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "Ramsey Solutions"
+      "title": "Why you shouldn’t be making big personal finance decisions in December - Financial Post",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVE1HVUFYM2xCR0hRaEpiXzFxQ1pjbTc1X0lsQ2l0dDBZTjM0ZXVLaUdFbkYzQjZXUWcxb201bk92QWZFekU3TE41blMxVFdZZ1Y3QUtTZFZyOXNsYU8yZ1lyNEZWdkl0M2hlVkNPd2lVb1pqVWxYWV90R1pJNzh6aGFVd2tOX0hVYzNPSnBrbFpib3g1MkJnMmtTWWtkZGVKMWowNXU0bjJoNnZtR0pEOXg0U09pTlU4YlNz?oc=5",
+      "published": "Tue, 01 Dec 2026 20:12:42 GMT",
+      "source": "Financial Post"
     },
     {
-      "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-      "published": "Thu, 26 Nov 2026 12:00:00 GMT",
-      "source": "WBBJ-TV"
+      "title": "New Book Challenges Traditional Financial Planning with a Human-First Approach - Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHJvSzFoYk1uc0Q4ZTVXUnIxdWwxQ2xva1QtN0JTV0sxLUxUejBJOVhLRTN1V3BwNVNfcXFVc2FCY2VpV1ltOHJPYkhUaFp1dXpWVlR0Tks2WjZJMEdhVUhnVTVXMGl0ZTA5bmdYYXdYOWt5eS1VV1dlOGFSTms5NE0waTM3Y3loYjRmMzZYamhNeUplbXdIbWhReWY3WHAxcnUyLU5oLW1Dc1pIeWE0WmRkWjB4eW5lNWg3R08yQnpmQWptT3diVW9LRXBiVnZS?oc=5",
+      "published": "Tue, 01 Dec 2026 16:13:59 GMT",
+      "source": "Business Wire"
+    },
+    {
+      "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3cwTE9WWjNkWTNaTG1JdmtyRXJjVVB1dVJSekI3elhNbDIwRnRpYTVjc3RncXI4RG5UNFFKRWlXbUlSVVFrdDJpTGlqN2k5dVdXZ1ZkZ3Q3dkRQOHhRcGQ5Z21uWkJ6eUtJNnZBb1pPcXlnQ1FubUF1U19RWFFNc2pGLWttZzl4TnB3dFhnMlhDV3ZJbXVZS1picF9MQQ?oc=5",
+      "published": "Wed, 02 Dec 2026 15:51:08 GMT",
+      "source": "BG Independent News"
+    },
+    {
+      "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
+      "published": "Fri, 27 Nov 2026 18:30:00 GMT",
+      "source": "Spectrum News"
+    },
+    {
+      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Rio Grande Guardian",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWFaM0tvNVI1SjB3M3VEU1FGZkZKTllXVk56NnBJT1R6M0RLLUF1Q2tqaWc1QXRSRVM4NE9EaTBHTmF6azFZcXdKcTFBU2NzYTlndDJJTGs5VmI1MFZsd19JcjNHNnlteXdaYkNDemR3Tl9vU3NQdEt0VWFNSXpoR0NSbmE1NnRfa2c5a3hrMzAtN09uaDdqcm9DdG5RUGZkQU1TQ192SUNYakRZY3VaOXJjZzlnY2ZsVjgyZElQQVhtYlNO?oc=5",
+      "published": "Wed, 02 Dec 2026 14:00:09 GMT",
+      "source": "Rio Grande Guardian"
     },
     {
       "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
@@ -126,31 +140,33 @@
       "source": "Farm and Dairy"
     },
     {
-      "title": "Comptroller Mendoza Shares Holiday Budgeting And Scam Prevention Tips - Taylorville Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzVNaEdxd1pOMi04UjNEZDR2WXVnVnJIbVkxeFJBRktWSmNsaGIxckwxcktUVVprbEhmdnJwS0hFRWZEdTE4YS02cGtTekNoR2tRU1BVVVdfYzdnaHNMSGtRb1Ytd0U2cWhnSnZVdU5Lbk1zdVRkeXM0T283ZzNaVWlfaFBsNjBsZ00ySkRDSDhfcmtrU2xQcHV6Z2Y1endFZUFWR3pGcFJqOHc?oc=5",
-      "published": "Sat, 28 Nov 2026 21:00:10 GMT",
-      "source": "Taylorville Daily News"
+      "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+      "published": "Thu, 26 Nov 2026 12:00:00 GMT",
+      "source": "WBBJ-TV"
     },
     {
-      "title": "Will gas prices continue going down? Colorado expert speaks on budgeting tips for the holidays - KKTV",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzZBUC1mRnFHM1ptcTlsdnp5UXZma1VVNnc1NWFUUENEbDNRUl90ZXFRZDBISkt5UU40bDZtREFJREFUMThQMVhBX2tkQVpaY3NXa25lUEpMQU93WXRsUHBtZFZWN0NieEFwVFlZVXdMWkV0SUtTbUEybDl2NHhPQUJrQXkxWDE0NXdOWGZnVkdGTUxqcEpDS0NxTkdSTXpUNkVFdzk1b01aT1VIOFpxdng3dVhaUdIBygFBVV95cUxOakpLcHU3elZ2Q0lFNWhCekNvWFI3M0hURGpBd1FiLUYwUXY2Z2JYUTFhdmpJWkVIemxIVkFKcEZrQW5MTGF2UHo2S2JCcWNSR1l3V2VYcE80Tmxab25LODJqb3FnWVVxblg4Q0xId2twVHlEOXFKWTNkdF8xdGRNS1B0QWlXQk53VENyVnAwUDlQdldjUWJUbmNqUjlIdHZxZlV6T0VXc2xDWDJxV2dOYkZjNzB6VjU0aFpzZFMwZGw0ZEx0bXU3QXpR?oc=5",
-      "published": "Wed, 25 Nov 2026 05:19:00 GMT",
-      "source": "KKTV"
+      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Omaha World-Herald",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVRmNmpwZVYxWW55b01KZEZGb2VhcC1RdEIzNnJRZlI0QVNjU0pxZ2RJd0hxdVRxd3lRblIwcEMydUwyai1PaHRTTGN2NlpIYkJXWkI3c1A4b0xTU0REdlJnSlFwVTFXLVFRQk05S2FrT2pqOWU2eGJ6WGV0LVlhdUV2anhzR01jMmJRVmc3TTN4R1NSZ1hpc2hZODY3WmF2Q2I4ZEZ6WTZKWWl5aDI0cA?oc=5",
+      "published": "Wed, 02 Dec 2026 14:23:31 GMT",
+      "source": "Omaha World-Herald"
     },
     {
-      "title": "WalletHub Expert Gives Holiday Budgeting Advice for Black Friday - WFIR News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcUc4bTJrQTNGa1BJMG1NMlVkR2NPUkhtSm1ISHRrU29wN09LXy01eklBQl9KNkRvYkZaQTkwNGFoTk54QkQ4N05uNnoxeld4SEk4UVR6ODhwZTl5WENsNlNzSkk4SGJZaE9rTEJOZFdJNjVpM3ZTeEZQczNxQ1F5bThIRXpDOXR0a1VkZDZob3RtU1Bq?oc=5",
-      "published": "Fri, 27 Nov 2026 17:30:24 GMT",
-      "source": "WFIR News"
-    },
-    {
-      "title": "Tips to give back this Thanksgiving without straining your budget - KATU",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ1ZTSDlQYTAzZ01YaFZhWTQzbVNUNldEUHpFTGZTVml1S0FRMkJrQ3ZpVHV3VzdOR2xCa2NfY1VtUWd3a19DNlV1azF4b2V4UEhiX3BLV2MtekZxcmp3dkh5emVueEljNEowQV9qVFI2b3lZdEhjYUlEcmRTTWNUYkIzS0RJMkNsWDg0QV9rXzdTMjRiX19xWk1OaUh5d0hiWGNBS0w3bnRYTk1wQnhOX3lfM215eFFtMGZGMURJajl3c1ZNY2FuWElDNUQtSUZKNzFtbG5obnUtVkhoazFoUUhhNHZZdURRajNsSGFxTnQ1aGxGRDVyUTNLbFU2cHgtX3c?oc=5",
-      "published": "Fri, 27 Nov 2026 17:11:37 GMT",
-      "source": "KATU"
+      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Caledonian Record",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb0szRWJBS0xlZzBhc2tSYTJTa2w2UFJ5Y3A3Zmd3MFFCVTVhckZ4ejMwZHdPQVpJazZJSW5OZUZ4WjNRNWViM0J4cG1pVV9UQ1FrNkFmQjVWYmdHenI5bnowSUJpY1cySUk0VFdub0k3MUVuOXNfaEhROUVSZDBrcHBzVlpWTUdjWDdUNGdXMXc1RTl6dnp6SzNfeE4zSnpENVU4ZENSQ0cydTFFQWVJOW1hVkhJVVM0Tjg4blJsbTVvV2tVRUhKYmFYUzRQeXJKNjlHTWJSY3EyVUdvakE5NTF3?oc=5",
+      "published": "Wed, 02 Dec 2026 14:00:09 GMT",
+      "source": "Caledonian Record"
     }
   ],
-  "hn_stories": [],
+  "hn_stories": [
+    {
+      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
+      "url": "https://jcoffey.dev/articles/open-source-theater/",
+      "score": 20,
+      "comments": 5,
+      "source": "Hacker News"
+    }
+  ],
   "trending_searches": [],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
