@@ -61,6 +61,7 @@ TOPICS = {
     "charitable-deduction-non-itemizers-2026": ["taxes", "saving"],
     "black-friday-travel-deals": ["saving", "budgeting"],
     "buy-now-pay-later-black-friday": ["debt", "budgeting"],
+    "retirees-afraid-to-spend-playbook": ["retirement", "budgeting"],
 }
 
 
