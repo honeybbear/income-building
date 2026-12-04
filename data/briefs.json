@@ -1,10 +1,49 @@
 {
-  "generated_at": "2026-12-03T06:05:05Z",
+  "generated_at": "2026-12-04T14:13:39Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
     {
       "id": "t-0",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Money, explained in plain English",
+        "What you should actually know about money",
+        "Money: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What money means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Here's How to Shop at Costco Without a Membership - US News Money (US News Money)",
+        "15 Budgeting Tips for Beginners to Manage Your Money Better - Ramsey Solutions (Ramsey Solutions)",
+        "Money-saving tips for your winter trip, according to Expedia data - Stacker (Stacker)"
+      ],
+      "sources": [
+        {
+          "title": "Here's How to Shop at Costco Without a Membership - US News Money",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0kwYWFGUFgzRlFfVE5MRWtTOWF2ZllOMk56RzZmRXk5ZFJueEsxdTZLREY3WG1feVktQVU4LWFqTGtJa2cxOEEtZGQycHVtRkRoZkZGcVB6cnFHZU1UQUQzdTFQZGFsZl94NXJ0T0c2V05ROFFkdzdtVlNIX2R2c2pYZU9Gdk1paGplT2hGLVZwaV9aWXFKLThjLWZxWV81?oc=5",
+          "source": "US News Money"
+        },
+        {
+          "title": "15 Budgeting Tips for Beginners to Manage Your Money Better - Ramsey Solutions",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSTFYbmhsNm45QkV6d1ZJVTdKZGt5SU4xNkJrdjUwdW1rQXJBcGtTSXRaZXJNZlZVUHNnakpnVm1HMTBzSjlDLTFzQ0dObFNYY2M1bUFGUV9neC1hYXJFd2R2c2l5ZDBRRURXLVAwWl8wTzNKOUE?oc=5",
+          "source": "Ramsey Solutions"
+        },
+        {
+          "title": "Money-saving tips for your winter trip, according to Expedia data - Stacker",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXdQWFFiMHVnU2J5RW9ndnNRZmZZZmhmMFo4TGpmT3F6eFNyeGdDcFJEajZ0NUg0YlBZdmpJRG5Hc2ZsYmNlYm9RR3lESjhYTEdMQjI5d3hTekNoNE52VnhNWTlibkw0YTJqYVppVTBHdXpZQkxOVG5SOERmb3Z6MHdCNEFsM0k1cWliTmgzNWl6bElCLVl3?oc=5",
+          "source": "Stacker"
+        }
+      ]
+    },
+    {
+      "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
         "Tips, explained in plain English",
@@ -20,71 +59,26 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)",
-        "Sleigh your holiday spending: 12 tips for a budget-friendly season - Rio Grande Guardian (Rio Grande Guardian)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
+        "15 Budgeting Tips for Beginners to Manage Your Money Better - Ramsey Solutions (Ramsey Solutions)",
+        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)",
+        "5 Chef-Approved Tips for Buying Beef on a Budget This Holiday Season - Martha Stewart (Martha Stewart)",
+        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
       ],
       "sources": [
         {
-          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-          "source": "Spectrum News"
-        },
-        {
-          "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Rio Grande Guardian",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWFaM0tvNVI1SjB3M3VEU1FGZkZKTllXVk56NnBJT1R6M0RLLUF1Q2tqaWc1QXRSRVM4NE9EaTBHTmF6azFZcXdKcTFBU2NzYTlndDJJTGs5VmI1MFZsd19JcjNHNnlteXdaYkNDemR3Tl9vU3NQdEt0VWFNSXpoR0NSbmE1NnRfa2c5a3hrMzAtN09uaDdqcm9DdG5RUGZkQU1TQ192SUNYakRZY3VaOXJjZzlnY2ZsVjgyZElQQVhtYlNO?oc=5",
-          "source": "Rio Grande Guardian"
-        },
-        {
-          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-          "source": "Farm and Dairy"
+          "title": "15 Budgeting Tips for Beginners to Manage Your Money Better - Ramsey Solutions",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSTFYbmhsNm45QkV6d1ZJVTdKZGt5SU4xNkJrdjUwdW1rQXJBcGtTSXRaZXJNZlZVUHNnakpnVm1HMTBzSjlDLTFzQ0dObFNYY2M1bUFGUV9neC1hYXJFd2R2c2l5ZDBRRURXLVAwWl8wTzNKOUE?oc=5",
+          "source": "Ramsey Solutions"
         },
         {
           "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
           "source": "WBBJ-TV"
-        }
-      ]
-    },
-    {
-      "id": "t-1",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Holiday, explained in plain English",
-        "What you should actually know about holiday",
-        "Holiday: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What holiday means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News (BG Independent News)",
-        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)",
-        "Sleigh your holiday spending: 12 tips for a budget-friendly season - Rio Grande Guardian (Rio Grande Guardian)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
-      ],
-      "sources": [
-        {
-          "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3cwTE9WWjNkWTNaTG1JdmtyRXJjVVB1dVJSekI3elhNbDIwRnRpYTVjc3RncXI4RG5UNFFKRWlXbUlSVVFrdDJpTGlqN2k5dVdXZ1ZkZ3Q3dkRQOHhRcGQ5Z21uWkJ6eUtJNnZBb1pPcXlnQ1FubUF1U19RWFFNc2pGLWttZzl4TnB3dFhnMlhDV3ZJbXVZS1picF9MQQ?oc=5",
-          "source": "BG Independent News"
         },
         {
-          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-          "source": "Spectrum News"
-        },
-        {
-          "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Rio Grande Guardian",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWFaM0tvNVI1SjB3M3VEU1FGZkZKTllXVk56NnBJT1R6M0RLLUF1Q2tqaWc1QXRSRVM4NE9EaTBHTmF6azFZcXdKcTFBU2NzYTlndDJJTGs5VmI1MFZsd19JcjNHNnlteXdaYkNDemR3Tl9vU3NQdEt0VWFNSXpoR0NSbmE1NnRfa2c5a3hrMzAtN09uaDdqcm9DdG5RUGZkQU1TQ192SUNYakRZY3VaOXJjZzlnY2ZsVjgyZElQQVhtYlNO?oc=5",
-          "source": "Rio Grande Guardian"
+          "title": "5 Chef-Approved Tips for Buying Beef on a Budget This Holiday Season - Martha Stewart",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObWhybDhCUGd4RW01eWFlWmxEb3pJeVJoN2VuN016bWlKcjVFcVk2dUVwU3AwdmN5MDB4RlRPYkpxODdiVnZsUVpTWGVzdklFZVVJNVprb1ZKalJDQXlobFVBYXRDeDl6WXJlTl91eW1wZmJaYUxad0NhLTJlZktjcG1xRQ?oc=5",
+          "source": "Martha Stewart"
         },
         {
           "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
@@ -97,26 +91,44 @@
       "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
-        "Saving, explained in plain English",
-        "What you should actually know about saving",
-        "Saving: the honest beginner's guide"
+        "Rates, explained in plain English",
+        "What you should actually know about rates",
+        "Rates: the honest beginner's guide"
       ],
       "angle": "Evergreen explainer on a topic people are actively reading about.",
       "outline": [
-        "What saving means in plain English",
+        "What rates means in plain English",
         "Why it matters for your budget",
         "What the current discussion is saying",
         "Common mistakes",
         "Sensible next steps"
       ],
       "key_points": [
-        "Retirees spent their lives saving. Why are they so reluctant to spend? - USA Today (USA Today)"
+        "Mortgage and refinance interest rates today, Friday, December 4, 2026: Mortgage rates move mostly higher ahead of Nov. employment report - Yahoo Finance (Yahoo Finance)",
+        "Today’s home equity loan and HELOC rates, Dec. 4, 2026 - Fortune (Fortune)",
+        "Today’s CD Rates for December 4, 2026: Highest APYs Range From 4.50% to 5.10% - WSJ (WSJ)",
+        "Today's High-Yield Savings Rates for December 4, 2026: Up to 5.00% - WSJ (WSJ)"
       ],
       "sources": [
         {
-          "title": "Retirees spent their lives saving. Why are they so reluctant to spend? - USA Today",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlpaMTZ0MW4xTmxXR1lmTkN6aUIxUFpHTzh6WEhmb2RrRFJRMXBfb1ZFdnRIRHZ3ODE5dFJvNEZ4bExCcjlDeVJyRm1DTElOeDRfX2xLUzhRNW5IVzR6UHdZbnRsWXYwV08yb2xNUkU3WXU3WE01YVlOdTBPcFhjVnVkTmJNMVNPc1FkZThLNVFXRGwwaEsxQlhlVGJmYmFiZDNubzdMazVTWW8zdXNj?oc=5",
-          "source": "USA Today"
+          "title": "Mortgage and refinance interest rates today, Friday, December 4, 2026: Mortgage rates move mostly higher ahead of Nov. employment report - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPLUp3dG1Cci1ySnBLUmlmQkFmYWp3UlRrZ0hCNUNxM2lJSUF5MlpUMXVocktiSGVwOGUxekR2a2tqTG82Z3NqMUpmZWdtRElhQVhpbWJidmlROTVfa21vSHh3ZXpnekMtY0w1LWliU1ZwMklMSVpMaGZUVURnckFsUDFhRjFwRDRNakVHaWJuTnI2dTZvUTBzOFNDWEZPYnhyMlJVOEtRTm45em1fdkNQQWpaYk1MTkRyY1lRcjBGZURSTHNqUlUyREt5cmluNVdvOHNCaG9jLVhvRmtOUjlldWJLOXN5Nnh3U1lmYjNTYS1OV3A2QnN6ZVJ4ZnBBUGlxZ1Q1bXdzUUxoa3NoOEp4aTRwdUt3cGd1Q25ZY3g2NW5NaFZvVWk5dXA4MGhzRXRx?oc=5",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Today’s home equity loan and HELOC rates, Dec. 4, 2026 - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zeXhYSWg3bGlmV3VEMUZDZExvWnVuVWFpZlgyZDJXT3NoNU1ob1BZcjhnRDRfdjUxdWQ2QjNFR0c3QkF2Tzc5LXYyaVM1QTRFS0lFWUxMQ25fMUNiUDdHVWZaV0VWdFVl?oc=5",
+          "source": "Fortune"
+        },
+        {
+          "title": "Today’s CD Rates for December 4, 2026: Highest APYs Range From 4.50% to 5.10% - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2lLYmRRZGc5UUlUT2VKREhUQldJN1FoQmVWNDJzOFFCRzRjZk1QbHJTWE96WFFuSlBUMUtSUUgtbjN3ZE4tMDdWbWNxYkxaZk1YYXZDSXViX3ZDQVFUb2FhQzlzaV9SM2RMMUlnWEhoMDVrQUtoVnB3SnMwY0hnRmRETQ?oc=5",
+          "source": "WSJ"
+        },
+        {
+          "title": "Today's High-Yield Savings Rates for December 4, 2026: Up to 5.00% - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzNUTG5jZXFzTnVpQVJVcjk0dzYwUUNCczF6YThpRHhWZGw5NkFtVTZsYWNOd3ZxTFdHMnZTeGY4M3p0eDBNZzZhRHk5Um50UWxUX0JaMXNkTzVZZkNTblZiOFZyYl9JUWVHVFpsZUh1ZXpzOEhndmZ5emRGemx2Y2lLOFpjM1EzMjR1M0JIOHlWZmp3Sl9ZWA?oc=5",
+          "source": "WSJ"
         }
       ]
     }

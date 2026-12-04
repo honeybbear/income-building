@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T06:05:05Z",
+  "fetched_at": "2026-12-04T14:13:39Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -8,112 +8,132 @@
   ],
   "topics": [
     {
-      "keyword": "tips",
+      "keyword": "money",
       "mentions": 9
     },
     {
-      "keyword": "holiday",
-      "mentions": 8
-    },
-    {
-      "keyword": "money",
+      "keyword": "tips",
       "mentions": 7
     },
     {
+      "keyword": "rates",
+      "mentions": 5
+    },
+    {
+      "keyword": "holiday",
+      "mentions": 5
+    },
+    {
       "keyword": "saving",
-      "mentions": 6
-    },
-    {
-      "keyword": "budgeting",
       "mentions": 5
-    },
-    {
-      "keyword": "spending",
-      "mentions": 5
-    },
-    {
-      "keyword": "season",
-      "mentions": 5
-    },
-    {
-      "keyword": "budget",
-      "mentions": 4
-    },
-    {
-      "keyword": "financial",
-      "mentions": 3
     },
     {
       "keyword": "news",
+      "mentions": 4
+    },
+    {
+      "keyword": "today",
+      "mentions": 4
+    },
+    {
+      "keyword": "spending",
+      "mentions": 4
+    },
+    {
+      "keyword": "budgeting",
+      "mentions": 4
+    },
+    {
+      "keyword": "wsj",
       "mentions": 3
     },
     {
-      "keyword": "sleigh",
+      "keyword": "december",
       "mentions": 3
     },
     {
-      "keyword": "friendly",
+      "keyword": "savings",
       "mentions": 3
     }
   ],
   "questions": [],
   "discussion_highlights": [
     {
-      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
+      "title": "Intellectual Debt After Generative AI",
       "source": "Hacker News",
-      "url": "https://jcoffey.dev/articles/open-source-theater/",
-      "score": 20,
-      "comments": 5
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 267,
+      "comments": 223
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "source": "Hacker News",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "score": 176,
+      "comments": 73
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "source": "Hacker News",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 59,
+      "comments": 10
     }
   ],
   "news": [
     {
-      "title": "Retirees spent their lives saving. Why are they so reluctant to spend? - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlpaMTZ0MW4xTmxXR1lmTkN6aUIxUFpHTzh6WEhmb2RrRFJRMXBfb1ZFdnRIRHZ3ODE5dFJvNEZ4bExCcjlDeVJyRm1DTElOeDRfX2xLUzhRNW5IVzR6UHdZbnRsWXYwV08yb2xNUkU3WXU3WE01YVlOdTBPcFhjVnVkTmJNMVNPc1FkZThLNVFXRGwwaEsxQlhlVGJmYmFiZDNubzdMazVTWW8zdXNj?oc=5",
-      "published": "Mon, 30 Nov 2026 18:29:00 GMT",
-      "source": "USA Today"
+      "title": "‘Help! My Daughter Has an Extravagant Christmas List’ - The Cut",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lV3hfU3J4VVJ3OW5xQ203ZE1hMkxreGhzR0xuZWdydVFpNXZycG1KX0Vwcnh6cDRfZ3NHRjA4SVZaNjJyS1RfTUNraDV4NGppazR0Q0VzYklVa2cyQ1FxTnpBZ29NeXlEZllCWUNqTVU3T3dkZW9SVlJ6NA?oc=5",
+      "published": "Thu, 03 Dec 2026 14:00:46 GMT",
+      "source": "The Cut"
     },
     {
-      "title": "Trump Accounts funded by Michael Dell are going unclaimed: How to check eligibility and claim one - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSGNwRFRJTkxHa1Bzd1FCRXRVRkZkX3FnZXd2VURHaXN6bGVySWhfSWRGMU1nUXk4TTg2RzBVZUQ2NThGQWtNRGhwdWdsc2dnNGwyRHJRdWhDcXNsZDVDQnJ6WEdLU2IxRkg2VlU5YjNBYk8yWnlYTTdUWHNHVmI1bFpuOTg3YnNrYjJOUzRMSm00UUREMzB2aW42S2Vwem9lVUVoWENNek1rbXM4VnJqOHh4dHByWHdGR2JybEthOGU2MVZCU2VWdi1lLUhscG4tNkRSa25yR2E3VDBZSnY0enlEOWpHMkUwc2o4TmNEMzI1NjF3N0Qtdm5tYXdZbUR0Y0E?oc=5",
-      "published": "Mon, 30 Nov 2026 18:19:38 GMT",
+      "title": "What Is Napfa? How the Fee-Only Financial Advisor Association Works - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQejdTQ3gxQ2VfdzJRSnMxdXIxODdjX21WeDR4a2VsUGlCUUtibkRWeWFYSThyMnp5S0hYYzZoMm10bkh2NWRkb3pSSHFIandUN0ZvbGRIcm9rS290MXJJaUhyTWlVenFqNzVoT1FkTnpUTzZGby0xZnNuRkl4VTh3enI5RQ?oc=5",
+      "published": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "source": "WSJ"
+    },
+    {
+      "title": "Here's How to Shop at Costco Without a Membership - US News Money",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0kwYWFGUFgzRlFfVE5MRWtTOWF2ZllOMk56RzZmRXk5ZFJueEsxdTZLREY3WG1feVktQVU4LWFqTGtJa2cxOEEtZGQycHVtRkRoZkZGcVB6cnFHZU1UQUQzdTFQZGFsZl94NXJ0T0c2V05ROFFkdzdtVlNIX2R2c2pYZU9Gdk1paGplT2hGLVZwaV9aWXFKLThjLWZxWV81?oc=5",
+      "published": "Thu, 03 Dec 2026 15:17:00 GMT",
+      "source": "US News Money"
+    },
+    {
+      "title": "Mortgage and refinance interest rates today, Friday, December 4, 2026: Mortgage rates move mostly higher ahead of Nov. employment report - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPLUp3dG1Cci1ySnBLUmlmQkFmYWp3UlRrZ0hCNUNxM2lJSUF5MlpUMXVocktiSGVwOGUxekR2a2tqTG82Z3NqMUpmZWdtRElhQVhpbWJidmlROTVfa21vSHh3ZXpnekMtY0w1LWliU1ZwMklMSVpMaGZUVURnckFsUDFhRjFwRDRNakVHaWJuTnI2dTZvUTBzOFNDWEZPYnhyMlJVOEtRTm45em1fdkNQQWpaYk1MTkRyY1lRcjBGZURSTHNqUlUyREt5cmluNVdvOHNCaG9jLVhvRmtOUjlldWJLOXN5Nnh3U1lmYjNTYS1OV3A2QnN6ZVJ4ZnBBUGlxZ1Q1bXdzUUxoa3NoOEp4aTRwdUt3cGd1Q25ZY3g2NW5NaFZvVWk5dXA4MGhzRXRx?oc=5",
+      "published": "Fri, 04 Dec 2026 11:00:00 GMT",
       "source": "Yahoo Finance"
     },
     {
-      "title": "What Warren Buffett Taught Me - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OYjNiOEc2WTlrSmFnb2tjTDI3V1UwemppZEtIeWxMWFVfdHlMMjg4Wm9raElqZk9SdEF2Qi16V09hZ2t0UWcwMUFTTUZ4djROUmE0UXIzTTN2c2VTdUhaSjQyUnlMbGp0bnV0VmRJT3BXTkJjM3BlYVFvZFpLUDQ?oc=5",
-      "published": "Wed, 02 Dec 2026 20:04:10 GMT",
-      "source": "Morningstar"
-    },
-    {
-      "title": "A Michigan town beats Florida as the best place to retire, as financial safety wins over beach views - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXlnV2w1Z0EtdlBJaDRTWW15YlFjSm81M3Y3UmJHZ3B1TlE4SklqVDRhN25qcjYwN1Nfam12RGJTazAwWV9UY0FIeTc0V2NRWHdvaWhLYnBjT1QwN1VWTUxjVjk3bW1JNDZCSjVjaG92TWN4TFdNcXhQZUZ2RjZxODZsRQ?oc=5",
-      "published": "Tue, 01 Dec 2026 21:45:00 GMT",
+      "title": "Today’s home equity loan and HELOC rates, Dec. 4, 2026 - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zeXhYSWg3bGlmV3VEMUZDZExvWnVuVWFpZlgyZDJXT3NoNU1ob1BZcjhnRDRfdjUxdWQ2QjNFR0c3QkF2Tzc5LXYyaVM1QTRFS0lFWUxMQ25fMUNiUDdHVWZaV0VWdFVl?oc=5",
+      "published": "Fri, 04 Dec 2026 08:01:00 GMT",
       "source": "Fortune"
     },
     {
-      "title": "5 Charles Schwab Benefits You Should Know About - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNWxNR0pUcTg3NDd4Nl9YYlRuOE90SmdaQmVUdnZSVHNaQTVKbzFOcjI4cm9TMU9oVTZoUElUNVJxUmJHdUh5SGh2UElkRGMzcmc2OHBRaVdmXzdabUhOOUh4TkNCNUR6VnlHRG1aZEVFN09ScEEwYkZwaFFEcnhZUHJBMEY1aVNjT0Q2RDJrVG0?oc=5",
-      "published": "Tue, 01 Dec 2026 14:25:00 GMT",
-      "source": "Kiplinger"
+      "title": "Today’s CD Rates for December 4, 2026: Highest APYs Range From 4.50% to 5.10% - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2lLYmRRZGc5UUlUT2VKREhUQldJN1FoQmVWNDJzOFFCRzRjZk1QbHJTWE96WFFuSlBUMUtSUUgtbjN3ZE4tMDdWbWNxYkxaZk1YYXZDSXViX3ZDQVFUb2FhQzlzaV9SM2RMMUlnWEhoMDVrQUtoVnB3SnMwY0hnRmRETQ?oc=5",
+      "published": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "source": "WSJ"
     },
     {
-      "title": "Mapped: How Much Americans Have Saved for Retirement by State - Visual Capitalist",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGhyTE9rNmRETi1zQzNFU2Q1YnZ5TnR0TVpsY2FCejVHcWhPSkFuMGdpdmlBMjJMdUE3WHM0REZvZGFwTk9RRW9lWDV1Y2lCT2Q5eXFjSkcwanZXaTR2QUxLTDBFakZITE9GeFVnS25YWUVyNmhuc19oRzRzRHlBX21WRGhBZ1F1TUxzTjUwZm00dGZYeVU1STJ3?oc=5",
-      "published": "Mon, 30 Nov 2026 15:11:37 GMT",
-      "source": "Visual Capitalist"
+      "title": "Today's High-Yield Savings Rates for December 4, 2026: Up to 5.00% - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzNUTG5jZXFzTnVpQVJVcjk0dzYwUUNCczF6YThpRHhWZGw5NkFtVTZsYWNOd3ZxTFdHMnZTeGY4M3p0eDBNZzZhRHk5Um50UWxUX0JaMXNkTzVZZkNTblZiOFZyYl9JUWVHVFpsZUh1ZXpzOEhndmZ5emRGemx2Y2lLOFpjM1EzMjR1M0JIOHlWZmp3Sl9ZWA?oc=5",
+      "published": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "source": "WSJ"
     },
     {
-      "title": "Why you shouldn’t be making big personal finance decisions in December - Financial Post",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVE1HVUFYM2xCR0hRaEpiXzFxQ1pjbTc1X0lsQ2l0dDBZTjM0ZXVLaUdFbkYzQjZXUWcxb201bk92QWZFekU3TE41blMxVFdZZ1Y3QUtTZFZyOXNsYU8yZ1lyNEZWdkl0M2hlVkNPd2lVb1pqVWxYWV90R1pJNzh6aGFVd2tOX0hVYzNPSnBrbFpib3g1MkJnMmtTWWtkZGVKMWowNXU0bjJoNnZtR0pEOXg0U09pTlU4YlNz?oc=5",
-      "published": "Tue, 01 Dec 2026 20:12:42 GMT",
-      "source": "Financial Post"
+      "title": "Claude can now analyze your spending with its new Personal Finance tool - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEtFZTdKVm5NbllXbVdGcTRrU3ZuZ3p4Q0VvS2hPRjJQWmJGUWlIRmlpaC1kV1l0WUJTbmRQSm5mVVhrYV9oRUE2c2xPZWpoRDRnWkJwQzFmVmg1REtTN0k4WkRVYjUyaUExOXUyaXlWZU9yei1Bd0ZqYWpGLTNlOXJubi1DQmZxekZWbG9Cd1Q1NE1rTnMzbm15bEw2TnJMNFZnMm9rOWxVdw?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "source": "TechCrunch"
     },
     {
-      "title": "New Book Challenges Traditional Financial Planning with a Human-First Approach - Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHJvSzFoYk1uc0Q4ZTVXUnIxdWwxQ2xva1QtN0JTV0sxLUxUejBJOVhLRTN1V3BwNVNfcXFVc2FCY2VpV1ltOHJPYkhUaFp1dXpWVlR0Tks2WjZJMEdhVUhnVTVXMGl0ZTA5bmdYYXdYOWt5eS1VV1dlOGFSTms5NE0waTM3Y3loYjRmMzZYamhNeUplbXdIbWhReWY3WHAxcnUyLU5oLW1Dc1pIeWE0WmRkWjB4eW5lNWg3R08yQnpmQWptT3diVW9LRXBiVnZS?oc=5",
-      "published": "Tue, 01 Dec 2026 16:13:59 GMT",
-      "source": "Business Wire"
+      "title": "15 Budgeting Tips for Beginners to Manage Your Money Better - Ramsey Solutions",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSTFYbmhsNm45QkV6d1ZJVTdKZGt5SU4xNkJrdjUwdW1rQXJBcGtTSXRaZXJNZlZVUHNnakpnVm1HMTBzSjlDLTFzQ0dObFNYY2M1bUFGUV9neC1hYXJFd2R2c2l5ZDBRRURXLVAwWl8wTzNKOUE?oc=5",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "Ramsey Solutions"
     },
     {
       "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
@@ -122,16 +142,16 @@
       "source": "BG Independent News"
     },
     {
-      "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-      "published": "Fri, 27 Nov 2026 18:30:00 GMT",
-      "source": "Spectrum News"
+      "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+      "published": "Thu, 26 Nov 2026 12:00:00 GMT",
+      "source": "WBBJ-TV"
     },
     {
-      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Rio Grande Guardian",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWFaM0tvNVI1SjB3M3VEU1FGZkZKTllXVk56NnBJT1R6M0RLLUF1Q2tqaWc1QXRSRVM4NE9EaTBHTmF6azFZcXdKcTFBU2NzYTlndDJJTGs5VmI1MFZsd19JcjNHNnlteXdaYkNDemR3Tl9vU3NQdEt0VWFNSXpoR0NSbmE1NnRfa2c5a3hrMzAtN09uaDdqcm9DdG5RUGZkQU1TQ192SUNYakRZY3VaOXJjZzlnY2ZsVjgyZElQQVhtYlNO?oc=5",
-      "published": "Wed, 02 Dec 2026 14:00:09 GMT",
-      "source": "Rio Grande Guardian"
+      "title": "5 Chef-Approved Tips for Buying Beef on a Budget This Holiday Season - Martha Stewart",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObWhybDhCUGd4RW01eWFlWmxEb3pJeVJoN2VuN016bWlKcjVFcVk2dUVwU3AwdmN5MDB4RlRPYkpxODdiVnZsUVpTWGVzdklFZVVJNVprb1ZKalJDQXlobFVBYXRDeDl6WXJlTl91eW1wZmJaYUxad0NhLTJlZktjcG1xRQ?oc=5",
+      "published": "Thu, 03 Dec 2026 16:43:47 GMT",
+      "source": "Martha Stewart"
     },
     {
       "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
@@ -140,30 +160,38 @@
       "source": "Farm and Dairy"
     },
     {
-      "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-      "published": "Thu, 26 Nov 2026 12:00:00 GMT",
-      "source": "WBBJ-TV"
+      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - ABC17NEWS",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSTNQbGFEd1I2TjlRM2dzMWg1NW92akh4eUVuZHdCVHFZRlowaWtWVWJOUjFqTFgzaW5Db3Bac0cwc2FmYlRQODR0VGVZODN6eDJNcXBMd2g4dFJrRjhrUFN4SjZLMDVaRTkzYUdVX1R6QjV5bEtLYUNOYjNUdUdIOS1iN3J1clRBSTZtSEpQNXZtdWlrWkJhMnIxZlhPaGVqZWRJaV84bEpCVklCZnNhMXlyaW00SzJZWWdCN3Jna2NucGREUmY1bGxKclcyTHM?oc=5",
+      "published": "Thu, 03 Dec 2026 06:07:53 GMT",
+      "source": "ABC17NEWS"
     },
     {
-      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Omaha World-Herald",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVRmNmpwZVYxWW55b01KZEZGb2VhcC1RdEIzNnJRZlI0QVNjU0pxZ2RJd0hxdVRxd3lRblIwcEMydUwyai1PaHRTTGN2NlpIYkJXWkI3c1A4b0xTU0REdlJnSlFwVTFXLVFRQk05S2FrT2pqOWU2eGJ6WGV0LVlhdUV2anhzR01jMmJRVmc3TTN4R1NSZ1hpc2hZODY3WmF2Q2I4ZEZ6WTZKWWl5aDI0cA?oc=5",
-      "published": "Wed, 02 Dec 2026 14:23:31 GMT",
-      "source": "Omaha World-Herald"
-    },
-    {
-      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Caledonian Record",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb0szRWJBS0xlZzBhc2tSYTJTa2w2UFJ5Y3A3Zmd3MFFCVTVhckZ4ejMwZHdPQVpJazZJSW5OZUZ4WjNRNWViM0J4cG1pVV9UQ1FrNkFmQjVWYmdHenI5bnowSUJpY1cySUk0VFdub0k3MUVuOXNfaEhROUVSZDBrcHBzVlpWTUdjWDdUNGdXMXc1RTl6dnp6SzNfeE4zSnpENVU4ZENSQ0cydTFFQWVJOW1hVkhJVVM0Tjg4blJsbTVvV2tVRUhKYmFYUzRQeXJKNjlHTWJSY3EyVUdvakE5NTF3?oc=5",
-      "published": "Wed, 02 Dec 2026 14:00:09 GMT",
-      "source": "Caledonian Record"
+      "title": "Money-saving tips for your winter trip, according to Expedia data - Stacker",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXdQWFFiMHVnU2J5RW9ndnNRZmZZZmhmMFo4TGpmT3F6eFNyeGdDcFJEajZ0NUg0YlBZdmpJRG5Hc2ZsYmNlYm9RR3lESjhYTEdMQjI5d3hTekNoNE52VnhNWTlibkw0YTJqYVppVTBHdXpZQkxOVG5SOERmb3Z6MHdCNEFsM0k1cWliTmgzNWl6bElCLVl3?oc=5",
+      "published": "Thu, 03 Dec 2026 15:24:00 GMT",
+      "source": "Stacker"
     }
   ],
   "hn_stories": [
     {
-      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
-      "url": "https://jcoffey.dev/articles/open-source-theater/",
-      "score": 20,
-      "comments": 5,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 59,
+      "comments": 10,
+      "source": "Hacker News"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 267,
+      "comments": 223,
+      "source": "Hacker News"
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "score": 176,
+      "comments": 73,
       "source": "Hacker News"
     }
   ],
