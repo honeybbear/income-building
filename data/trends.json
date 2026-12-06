@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T15:04:39Z",
+  "fetched_at": "2026-12-06T15:05:12Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,26 +9,26 @@
   "topics": [
     {
       "keyword": "tips",
-      "mentions": 9
+      "mentions": 8
+    },
+    {
+      "keyword": "money",
+      "mentions": 8
     },
     {
       "keyword": "holiday",
       "mentions": 7
     },
     {
-      "keyword": "money",
-      "mentions": 7
-    },
-    {
       "keyword": "budgeting",
-      "mentions": 5
-    },
-    {
-      "keyword": "season",
-      "mentions": 4
+      "mentions": 6
     },
     {
       "keyword": "saving",
+      "mentions": 5
+    },
+    {
+      "keyword": "help",
       "mentions": 4
     },
     {
@@ -36,84 +36,90 @@
       "mentions": 4
     },
     {
-      "keyword": "help",
+      "keyword": "keep",
       "mentions": 3
     },
     {
-      "keyword": "debt",
-      "mentions": 3
-    },
-    {
-      "keyword": "spending",
-      "mentions": 3
-    },
-    {
-      "keyword": "yahoo",
+      "keyword": "retirement",
       "mentions": 2
     },
     {
-      "keyword": "finance",
+      "keyword": "first",
+      "mentions": 2
+    },
+    {
+      "keyword": "tax",
+      "mentions": 2
+    },
+    {
+      "keyword": "gas",
       "mentions": 2
     }
   ],
   "questions": [],
   "discussion_highlights": [
     {
-      "title": "Intellectual Debt After Generative AI",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
       "source": "Hacker News",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 630,
-      "comments": 420
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "score": 170,
+      "comments": 45
     }
   ],
   "news": [
-    {
-      "title": "How new student loan limits could upend a growing healthcare profession - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUFmYXJiLVZyc244RTc2SDc3TnZ5VVlyX09scFlPT3JIN3VubmFoQzRvMldVYkRzdkdyTGQwd2gtdnJSQy03N0RMbkd3bmszWVpsLVA4eHZ6cHFwY1l5clAtODZaV1hBSDJ3T1FVclBiSlVscDN2TElWZzJzV185RUl6Y9IBiAFBVV95cUxPNS1sRDNtQkFYSG5xVXZ6cmp1SE9ZR04tSElIQ0UzcnRlY3drU2xneGFNTHVqVDA1R2NmYTRodHUycWt3RUZDRjhIbXk5TzdNQlg2UHlCanRwRzFKQkZ3N1pVOEZsMzlIQ3dqSEZDcXZyZEtIcWVMOENpd2pwZi1vbGlMNlYyeEox?oc=5",
-      "published": "Sat, 05 Dec 2026 14:30:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "23/5 stock trading arrives Dec. 6. What changes for investors? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSS16SzlrVlBKWUZyS041M2lfc1NrZzFwdmVwbEJrWHBFMlY4MzVmWGNNTUFxcFBpcjRVQ3lrYVdubjRkY09ISEZiZ3hYYjRqZDNmb1hMMUp6WDg4dzJ4Nmx6S0dPRG5iRW10bktTaHNRY05oNDNFdDEzOXN1RUpGOThZWGZwN1RWU21pcUV5WV9RZllZbGlOQ1JXUTNyMk5hZjY2RnpZNFpGeW1SQm5oWnJUVTFWaDZtb0htZDF2dFVoVUdCN0xWc2p4VGZ0Nkk?oc=5",
-      "published": "Wed, 02 Dec 2026 13:00:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "SNL's 'Sister' exposes a hidden financial risk for caregivers - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEhCb0JwZGl1LTA0YktzMzVhaEdMV2FuVjFMaHNCb1M5amxXSkVqR3BsUFZKeGJvQndHcHZyaVBucWRXejBuQTh4REtIMm9mblk5N1JaNUdZV0NkQVBzNWZwZjZFeUNPRFQ1ZDFDdXR3UlN1dENqVWJoODVMc2hSYjVFRFV6YzMyMVFvdTB2SkV1YmhSdXVxUjdEUUlYM0x1LUx6dUt4UHVuNEtoUHdLYk5WdTBpb1BSY2dSVjV0QQ?oc=5",
-      "published": "Sat, 05 Dec 2026 10:03:00 GMT",
-      "source": "USA Today"
-    },
-    {
-      "title": "‘Help! My Daughter Has an Extravagant Christmas List’ - The Cut",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lV3hfU3J4VVJ3OW5xQ203ZE1hMkxreGhzR0xuZWdydVFpNXZycG1KX0Vwcnh6cDRfZ3NHRjA4SVZaNjJyS1RfTUNraDV4NGppazR0Q0VzYklVa2cyQ1FxTnpBZ29NeXlEZllCWUNqTVU3T3dkZW9SVlJ6NA?oc=5",
-      "published": "Thu, 03 Dec 2026 14:00:46 GMT",
-      "source": "The Cut"
-    },
-    {
-      "title": "Are AI-enabled cyberattacks a risk to your personal finances? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHZ3ZENsZ0RlSmJUY29TZnJYU2FRYzBienlzX2lVUS1XZUhYb1VHMkJzX0JxR2hObGdhT1UxeVJKV29RSjl5bHNMWFhtcEZwaThZRGIyekp0YXgxeEdmVDFhUXlNUVhUdFMyb2ZrMWxWUFR6M3VlT19ON1dlYjBIcGdsSXlkdTZITjY1bDhIcENNTGxEcGcyd3NPa0ktRmJzOUhZejJpQXdTVUM0SDctbw?oc=5",
-      "published": "Fri, 04 Dec 2026 13:00:00 GMT",
-      "source": "The Globe and Mail"
-    },
-    {
-      "title": "The Opportunity Zone Map Is Officially Final: How to Tell if a Fund Sponsor Is Pitching You an Outdated Deal - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR21nd2ZFcGl5ME5HWlZzdFg5T3BBOXFqYlFrRXI2cnBaazVSdF9UaV9vM2ZSTTlaNGI2dmstWlVDLWVsRGpJWXE2bEtVcUlTNkZ6T0txZi1aa3B6bW1SWWlLZFd3NnBEaVl1OUx3dmFpNlhsd2VZMDd1ckx4cHBKVVZRbGMxTEdnVmFKdWIwNVY3SS00N0FGbkZaRk9wbXc?oc=5",
-      "published": "Sat, 05 Dec 2026 11:00:00 GMT",
-      "source": "Kiplinger"
-    },
-    {
-      "title": "‘It’s Not a Million, It’s Like 10 Million’: Dave Ramsey to Newlyweds With $85,000 in Debt - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDliRkR0emR1UWVXNWx5N1lpYm5Sa2stYWJoc3ZxOU9LQWRMc2NwYnVPNlhESTlKM3ZvUV94WFN2UXllb0pIb28tbWZjQlJuTkNFTmU2ajhYbXkzY0hxdlZ1Z3Q4ZVhVY3plS1FnMlk2aUtsV0ZNSWRjcURyVGRDNkRpbmp4UXoxZC1WbldQbm0wMFpoemVWZWJoNEVGd1FPQUVPRlRQcVBEMTFKd3dQTUFJM2JvcVZfdjh6Y01CWWN0VDlKUWhrNk9VMXI?oc=5",
-      "published": "Sat, 05 Dec 2026 09:46:00 GMT",
-      "source": "24/7 Wall St."
-    },
     {
       "title": "Inflation is a top concern for retirement savers. Yet fewer than 8% own physical gold or other precious metals - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOWdkdnlKM0xwRXFEamJlQi1LNHNBcGtIX2RfVy1ZSm9QTjJpWlEwWDktS0c5WFFiV3UxZDlLMVhSTk8yUXFMRy1yOUZTNWZQd2c1RDdfYTY5dXctUHYwZUVKMlZXQjkyYjZZcGNwbWM5eldQV2prSHdNMlczbXFUQW9ndUIzcXdmYlA1ZGZkNW0wTmk5d1NRRVNqaHNheXpmeG9LM1FaVkV1YXhv?oc=5",
       "published": "Fri, 04 Dec 2026 16:55:01 GMT",
       "source": "Yahoo Finance"
+    },
+    {
+      "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iaEdINTh6YVRzUi04TzFfLXNBOEZhWG9XanRKWkFidVZOSjNIdERNamx6YUZJaC1wbDJiV1gxczBtSnU1X0d0MnpsT3VEWUpzMUU4TjVVNDA1amxoSmZlRmFmTTZ2Q2VMUTRmeW1oOHdfNG80RzhydE1iSmZXUdIBgwFBVV95cUxQRFZfTzMtXy1EYUFJbnp3NEltZVMxWGFyUF8xbUVON21PX3N5aXR3aTh6bU9ZLTlaeHlnMHVJQkRuNy1tODhoVFB0U1dQdWg2M0dlNHRucWlKOE1oU2tZSkpUcm5EX1lHQVhtSDRvdWViQm10bUMyWmdidFQ5RExUcTZudw?oc=5",
+      "published": "Sun, 06 Dec 2026 14:30:02 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "These 2 Tax Deductions Changed for 2026. Check Them Before Year-End - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2RiX3RaS1Q5YTZCSHZvd2NsQzdXeENHSW5NMVNXdlcweHY3d2ExREgyM1E4WGJBeHJFTGk2anpMQV93dGVteHFkc1dGV3A5TXdFT2VHU0tDMDA2S0NaaW5DeGdSMFRyUmZCMm43cUF2TmtCX25mTkpMV2hnQkZ3djhROXhaZGV1ZEw0NGZzZGdKUTBIb0hkN0hOVVJYNkZ5VkZqUFhKdEhGc00?oc=5",
+      "published": "Sun, 06 Dec 2026 13:00:00 GMT",
+      "source": "Morningstar"
+    },
+    {
+      "title": "Rewards Apps That Can Help You Save on Gas and Groceries - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2w5V2hMM0h1Ukp0dE1mMlIwMmRpRTAwZWYxSmhvWVNCUUdUd0NiSno1UDh2MzlCemJiZVlndkZ6RnRjbVlYc1VVUlhOM0trU1hYT3hja21UM0JlOTlUdzlMQU1iZmZ3Q3pzbHk3TXR4dzFmME80T1JXc1RLM2RNMzNyWGEydDF3SU9ELXl3VzVKdV9KeUl2N0VjZGIydFdxd0Jrc3FySmplNlVXSWc?oc=5",
+      "published": "Sun, 06 Dec 2026 14:05:00 GMT",
+      "source": "Kiplinger"
+    },
+    {
+      "title": "They'll do anything to keep their 3% mortgage - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjlxaHBRRkgtUUhSZHU1Q3lHWEwzZ1YzRmJwY2FJUDNQUWMxaG5jTG9aY1BMZGVjU2lxSkd2eGU2VUJUVFYyUlgyZ2IzdHE4RlpsMjM2Tlk0TnlYRWpLNmRFaG5RYVk1ZldFZkVJM25BYlY1UVJEb0lRVDd3OGFaUzdJelBLSlRPc0d6bURxWjBuV0EzXzEzRFA1THBtNHVHZ3VrZXo0YXhtRWVobG9DWnRmcFQzMlZxOTR4cncwd0JGTHBsS0NN?oc=5",
+      "published": "Sun, 06 Dec 2026 10:06:00 GMT",
+      "source": "USA Today"
+    },
+    {
+      "title": "Liz Weston: How can I help my survivors avoid long waits to access my accounts? - OregonLive.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPclVHVXNlMjh3TmVHcjZGVUl2SWYtOXVjWmd0UzhRc0J5Y3UtOTBHNWktQjVDM1ItU1QwSk9Bb2lPQnVUTkhTQlZXQzRrOVlvd0ZzZ24weWJJZmFkTnF6WW9LMHl2WnZuVGhWcFFjdFRYRzVlQUIwNWFqRFVzWndiY2RWR0w4SURwc2VrZXp6cFRRb0NidEdaSmFlSktISXU1TU9ndmxnMHFTdDhlcXQ2eGZzY3lrbFNiYndDSzRWUE9HLW1T0gHYAUFVX3lxTE5CNjJIbjlQZnZscUtURVU1RWFTYWU3YkpqaVZsMHNUTzhaNGNvdHU4YnFEUl94VU9NVm1uRi1BMjJ6eE1lb2JCR1VraHF1WW9hbGNYdjRvOUZob3BscEtRV1lveVphY20xRXM3V2NJQUJkVGxkSFRmWE5IREdjODlzdl8yU0Y4dFQteW1zTGhZZV9vaEZGelJZbzdpbGFEbW9IdDVoQ1I5LTJRTWltaTlzQUd1RkZCUXNyMG5YaThEWGtRRHBuZ1JOdHJlTXlXV0VSZHR2Q2tlaw?oc=5",
+      "published": "Sat, 05 Dec 2026 15:00:00 GMT",
+      "source": "OregonLive.com"
+    },
+    {
+      "title": "Which U.S. States Tax Retirement Income in 2026? - Visual Capitalist",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjRVS0lsTHBfSEJaZUZtVlp1Q0I1c1ZZYmtwREFNTk5aRFo3MXZySk1ycHdSOExJcGtoQTlHYV9WNUdYVlpsWDRtUUFWTXF1M25QNlhFeThaWVJraTVJR3lEQ2xjNHNtbUN5emM4VHpKTXcwU20wdGVDWlM3cFBtOFBFbDVxaGM?oc=5",
+      "published": "Fri, 04 Dec 2026 13:07:10 GMT",
+      "source": "Visual Capitalist"
+    },
+    {
+      "title": "Opinion | Massachusetts shouldn’t shortchange students on financial literacy - The Boston Globe",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVWEwNXdxOFRxVGFNZW9XZTlPV1JJMEhfVU13dU9qVHNyeTJaMlJGUTVZV2ZDc3hfYmp0MWtsbGVlY2JhY2tLQkpzdnFEdVR6Q041Mko3RzVDZ1RmVHVUZlduaDQ1WW5GN0xxMjJjeGhzd3dyVGhEN0xmSmxVczJZWlVR?oc=5",
+      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
+      "source": "The Boston Globe"
+    },
+    {
+      "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3cwTE9WWjNkWTNaTG1JdmtyRXJjVVB1dVJSekI3elhNbDIwRnRpYTVjc3RncXI4RG5UNFFKRWlXbUlSVVFrdDJpTGlqN2k5dVdXZ1ZkZ3Q3dkRQOHhRcGQ5Z21uWkJ6eUtJNnZBb1pPcXlnQ1FubUF1U19RWFFNc2pGLWttZzl4TnB3dFhnMlhDV3ZJbXVZS1picF9MQQ?oc=5",
+      "published": "Wed, 02 Dec 2026 15:51:08 GMT",
+      "source": "BG Independent News"
     },
     {
       "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
@@ -140,40 +146,30 @@
       "source": "Farm and Dairy"
     },
     {
+      "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
+      "published": "Sat, 05 Dec 2026 15:00:00 GMT",
+      "source": "Money Crashers"
+    },
+    {
       "title": "Money-saving tips for your winter trip, according to Expedia data - Stacker",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXdQWFFiMHVnU2J5RW9ndnNRZmZZZmhmMFo4TGpmT3F6eFNyeGdDcFJEajZ0NUg0YlBZdmpJRG5Hc2ZsYmNlYm9RR3lESjhYTEdMQjI5d3hTekNoNE52VnhNWTlibkw0YTJqYVppVTBHdXpZQkxOVG5SOERmb3Z6MHdCNEFsM0k1cWliTmgzNWl6bElCLVl3?oc=5",
       "published": "Thu, 03 Dec 2026 15:24:00 GMT",
       "source": "Stacker"
-    },
-    {
-      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - Rio Grande Guardian",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWFaM0tvNVI1SjB3M3VEU1FGZkZKTllXVk56NnBJT1R6M0RLLUF1Q2tqaWc1QXRSRVM4NE9EaTBHTmF6azFZcXdKcTFBU2NzYTlndDJJTGs5VmI1MFZsd19JcjNHNnlteXdaYkNDemR3Tl9vU3NQdEt0VWFNSXpoR0NSbmE1NnRfa2c5a3hrMzAtN09uaDdqcm9DdG5RUGZkQU1TQ192SUNYakRZY3VaOXJjZzlnY2ZsVjgyZElQQVhtYlNO?oc=5",
-      "published": "Wed, 02 Dec 2026 14:00:09 GMT",
-      "source": "Rio Grande Guardian"
-    },
-    {
-      "title": "Will gas prices continue going down? Colorado expert speaks on budgeting tips for the holidays - KKTV",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1dHOG5qTnVURGhBeGlROVlnTGx2TFp0d2ZhZzFEdndmUXZmaFdmVmVMdXhaYlNJWllUcDRKclpWRHFDRGRiY3VldThqTTN5UkxJVDZoZVdzX1NmaXE0a0R4SElHOVBEbjgtb1BxeVF2bFQ0OTRBcWZBWG1ERERINzJqQ2ZhNDFURG5yQkNPeHJIM25PeGZHSGRPYU9TQ2thQmlaSXJPQ0t6T1RkU2E4NjFHa1hEWG9zZ3Nj?oc=5",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "KKTV"
     }
   ],
   "hn_stories": [
     {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 630,
-      "comments": 420,
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "score": 170,
+      "comments": 45,
       "source": "Hacker News"
     }
   ],
   "trending_searches": [
     {
-      "term": "abc secret savings today",
-      "source": "Google Trends US"
-    },
-    {
-      "term": "bill belichick",
+      "term": "goldman sachs nvidia stock rating",
       "source": "Google Trends US"
     }
   ],
