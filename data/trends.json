@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T15:05:12Z",
+  "fetched_at": "2026-12-07T18:14:13Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -8,65 +8,63 @@
   ],
   "topics": [
     {
-      "keyword": "tips",
-      "mentions": 8
-    },
-    {
       "keyword": "money",
       "mentions": 8
     },
     {
       "keyword": "holiday",
-      "mentions": 7
+      "mentions": 8
+    },
+    {
+      "keyword": "tips",
+      "mentions": 8
     },
     {
       "keyword": "budgeting",
-      "mentions": 6
-    },
-    {
-      "keyword": "saving",
       "mentions": 5
     },
     {
-      "keyword": "help",
+      "keyword": "saving",
       "mentions": 4
     },
     {
-      "keyword": "save",
-      "mentions": 4
-    },
-    {
-      "keyword": "keep",
+      "keyword": "finance",
       "mentions": 3
     },
     {
-      "keyword": "retirement",
+      "keyword": "save",
+      "mentions": 3
+    },
+    {
+      "keyword": "off",
       "mentions": 2
     },
     {
-      "keyword": "first",
+      "keyword": "yahoo",
       "mentions": 2
     },
     {
-      "keyword": "tax",
+      "keyword": "opinion",
       "mentions": 2
     },
     {
-      "keyword": "gas",
+      "keyword": "financial",
+      "mentions": 2
+    },
+    {
+      "keyword": "literacy",
       "mentions": 2
     }
   ],
   "questions": [],
-  "discussion_highlights": [
-    {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "source": "Hacker News",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "score": 170,
-      "comments": 45
-    }
-  ],
+  "discussion_highlights": [],
   "news": [
+    {
+      "title": "Improving Your Finances: Are Dividend ETF Investors Biting Off More Than They Can Chew? - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXpCRmNxYlotdU53Qk1EUWRiS3VacWZEWlpZMC02WUZKYnNXSlhUWWZqYl9OU1Q2MWhJOExXTXlzV3IzZ3NlZzRKdFp0UWtlWmQ1eF9zX1JLRDVUdnNDTlBOek14WldxRlpQc1VNcXREaDJLM18wa0tyaWszWlJKYV9mZ0NjN2kzZHB1VHJCNkRRRmxFOFZaN3F5THp0b0xZYndHS3gyMXZtVFdxcWpEc2pfTDFtZERkZWNISG1QbVFaUmN5QmttNzRB?oc=5",
+      "published": "Sun, 06 Dec 2026 14:00:00 GMT",
+      "source": "Morningstar"
+    },
     {
       "title": "Inflation is a top concern for retirement savers. Yet fewer than 8% own physical gold or other precious metals - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOWdkdnlKM0xwRXFEamJlQi1LNHNBcGtIX2RfVy1ZSm9QTjJpWlEwWDktS0c5WFFiV3UxZDlLMVhSTk8yUXFMRy1yOUZTNWZQd2c1RDdfYTY5dXctUHYwZUVKMlZXQjkyYjZZcGNwbWM5eldQV2prSHdNMlczbXFUQW9ndUIzcXdmYlA1ZGZkNW0wTmk5d1NRRVNqaHNheXpmeG9LM1FaVkV1YXhv?oc=5",
@@ -74,27 +72,27 @@
       "source": "Yahoo Finance"
     },
     {
-      "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iaEdINTh6YVRzUi04TzFfLXNBOEZhWG9XanRKWkFidVZOSjNIdERNamx6YUZJaC1wbDJiV1gxczBtSnU1X0d0MnpsT3VEWUpzMUU4TjVVNDA1amxoSmZlRmFmTTZ2Q2VMUTRmeW1oOHdfNG80RzhydE1iSmZXUdIBgwFBVV95cUxQRFZfTzMtXy1EYUFJbnp3NEltZVMxWGFyUF8xbUVON21PX3N5aXR3aTh6bU9ZLTlaeHlnMHVJQkRuNy1tODhoVFB0U1dQdWg2M0dlNHRucWlKOE1oU2tZSkpUcm5EX1lHQVhtSDRvdWViQm10bUMyWmdidFQ5RExUcTZudw?oc=5",
-      "published": "Sun, 06 Dec 2026 14:30:02 GMT",
-      "source": "CNBC"
+      "title": "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG04TEM5SzdOdnlUdzFXZE5GemdONGFUYVUxdzlwdFFfOGFfd2FTUXdJN280RnU2TGtlOFJ4MGRDTUxTRHhxTzhnZWUxdng2TW9veWlnQjQ5b3VzbzFTUW4yaVJQMHloVkI1bFFSZFVwaGpTMkRxNlFIV01XcmVRWk9LTEQzVlJuT0ZGcW9xSGM4WWRf?oc=5",
+      "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "These 2 Tax Deductions Changed for 2026. Check Them Before Year-End - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2RiX3RaS1Q5YTZCSHZvd2NsQzdXeENHSW5NMVNXdlcweHY3d2ExREgyM1E4WGJBeHJFTGk2anpMQV93dGVteHFkc1dGV3A5TXdFT2VHU0tDMDA2S0NaaW5DeGdSMFRyUmZCMm43cUF2TmtCX25mTkpMV2hnQkZ3djhROXhaZGV1ZEw0NGZzZGdKUTBIb0hkN0hOVVJYNkZ5VkZqUFhKdEhGc00?oc=5",
-      "published": "Sun, 06 Dec 2026 13:00:00 GMT",
-      "source": "Morningstar"
+      "title": "Opinion | Massachusetts shouldn’t shortchange students on financial literacy - The Boston Globe",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVWEwNXdxOFRxVGFNZW9XZTlPV1JJMEhfVU13dU9qVHNyeTJaMlJGUTVZV2ZDc3hfYmp0MWtsbGVlY2JhY2tLQkpzdnFEdVR6Q041Mko3RzVDZ1RmVHVUZlduaDQ1WW5GN0xxMjJjeGhzd3dyVGhEN0xmSmxVczJZWlVR?oc=5",
+      "published": "Sun, 06 Dec 2026 09:01:27 GMT",
+      "source": "The Boston Globe"
     },
     {
-      "title": "Rewards Apps That Can Help You Save on Gas and Groceries - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2w5V2hMM0h1Ukp0dE1mMlIwMmRpRTAwZWYxSmhvWVNCUUdUd0NiSno1UDh2MzlCemJiZVlndkZ6RnRjbVlYc1VVUlhOM0trU1hYT3hja21UM0JlOTlUdzlMQU1iZmZ3Q3pzbHk3TXR4dzFmME80T1JXc1RLM2RNMzNyWGEydDF3SU9ELXl3VzVKdV9KeUl2N0VjZGIydFdxd0Jrc3FySmplNlVXSWc?oc=5",
-      "published": "Sun, 06 Dec 2026 14:05:00 GMT",
-      "source": "Kiplinger"
+      "title": "OPB’s First Look: D&D for personal finance - Oregon Public Broadcasting - OPB",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFlUMGJ4U25ZbWtGY2hfZFduNVN3UGVLZnl3UVhiRlFVdTJzcE9YUzdneERtaTdQNmNGNmZpdmwycDEzVmExMDdFWG1WRzd2NkozdFdkQlZjQXhXUWFNQXVpdk9jMjFRbGpIRng4MjhqMFN2Z2NCN1RZR2lNRkZaUTROZmt3cXVTM012bXF1dFZMZw?oc=5",
+      "published": "Mon, 07 Dec 2026 15:32:10 GMT",
+      "source": "Oregon Public Broadcasting - OPB"
     },
     {
-      "title": "They'll do anything to keep their 3% mortgage - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjlxaHBRRkgtUUhSZHU1Q3lHWEwzZ1YzRmJwY2FJUDNQUWMxaG5jTG9aY1BMZGVjU2lxSkd2eGU2VUJUVFYyUlgyZ2IzdHE4RlpsMjM2Tlk0TnlYRWpLNmRFaG5RYVk1ZldFZkVJM25BYlY1UVJEb0lRVDd3OGFaUzdJelBLSlRPc0d6bURxWjBuV0EzXzEzRFA1THBtNHVHZ3VrZXo0YXhtRWVobG9DWnRmcFQzMlZxOTR4cncwd0JGTHBsS0NN?oc=5",
-      "published": "Sun, 06 Dec 2026 10:06:00 GMT",
+      "title": "SNL's 'Sister' caregivers need life insurance so family isn't next - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEhCb0JwZGl1LTA0YktzMzVhaEdMV2FuVjFMaHNCb1M5amxXSkVqR3BsUFZKeGJvQndHcHZyaVBucWRXejBuQTh4REtIMm9mblk5N1JaNUdZV0NkQVBzNWZwZjZFeUNPRFQ1ZDFDdXR3UlN1dENqVWJoODVMc2hSYjVFRFV6YzMyMVFvdTB2SkV1YmhSdXVxUjdEUUlYM0x1LUx6dUt4UHVuNEtoUHdLYk5WdTBpb1BSY2dSVjV0QQ?oc=5",
+      "published": "Sun, 06 Dec 2026 15:25:00 GMT",
       "source": "USA Today"
     },
     {
@@ -104,16 +102,16 @@
       "source": "OregonLive.com"
     },
     {
-      "title": "Which U.S. States Tax Retirement Income in 2026? - Visual Capitalist",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjRVS0lsTHBfSEJaZUZtVlp1Q0I1c1ZZYmtwREFNTk5aRFo3MXZySk1ycHdSOExJcGtoQTlHYV9WNUdYVlpsWDRtUUFWTXF1M25QNlhFeThaWVJraTVJR3lEQ2xjNHNtbUN5emM4VHpKTXcwU20wdGVDWlM3cFBtOFBFbDVxaGM?oc=5",
-      "published": "Fri, 04 Dec 2026 13:07:10 GMT",
-      "source": "Visual Capitalist"
+      "title": "They Retired to Washington Because It Has No Income Tax. Washington Takes 10% to 20% of Everything Above $3 Million When They Die, and a Paid-Off Seattle-Area House Plus Two IRAs Gets a Couple There - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPZjhLamlqbzlwRjUxMEd5YnhzMmdhelpmclJ0VXoyWXJnYUVtSFh6c25haC1fbEh3cmplLXo4X0F4dDRpZnRuZzhRb24zLXF3djF4NEhpbDBCNzVrczU2T2o0ZGxreEpfMmotbWE2ZEZYU0kxbXhtWTM3NlV2R0ZReWI2bmFDaXNKQjlmU0paNjBhQlVuZWt3RTN3NjZ4ejFEY0lrTnY0ZlpKQTkwYmZodGlBX1hOcDU3RWpuWDUtbjIzNkhsNFpGaUV1XzNGN3BJNGF6dmV3dHdBWGVLWXFCVXozb1Z5Tk1mSFJMUG12Mi1YT1RsSl9abjVPeUdVMHR4YmdXeDFlNWloV2ZhN2o5TXZEUUh4eHg5eldRN045UE1nNTJWNHZ1WnRXUTVZeVM5NEIzSHBPZi1lVnJaRm9QcnYxUUNhakYzZU5FSDVEWjc0ZnM2d1RDMWtMNU05TTk4OEE?oc=5",
+      "published": "Mon, 07 Dec 2026 11:18:00 GMT",
+      "source": "24/7 Wall St."
     },
     {
-      "title": "Opinion | Massachusetts shouldn’t shortchange students on financial literacy - The Boston Globe",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVWEwNXdxOFRxVGFNZW9XZTlPV1JJMEhfVU13dU9qVHNyeTJaMlJGUTVZV2ZDc3hfYmp0MWtsbGVlY2JhY2tLQkpzdnFEdVR6Q041Mko3RzVDZ1RmVHVUZlduaDQ1WW5GN0xxMjJjeGhzd3dyVGhEN0xmSmxVczJZWlVR?oc=5",
-      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
-      "source": "The Boston Globe"
+      "title": "Holiday budgeting tips from a thrift influencer - CBC",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWtFMUk4MThtVGRSRnJoVDhXUWp3Rlp3ZjZXMkNoTGs2bUlybUFHaTUxOE1PVE15UDNvVWFrTWZhS09qYkd5MUVvZExDa3dLRFdZRW1RSk9Xdw?oc=5",
+      "published": "Mon, 07 Dec 2026 10:00:00 GMT",
+      "source": "CBC"
     },
     {
       "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
@@ -122,22 +120,10 @@
       "source": "BG Independent News"
     },
     {
-      "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-      "published": "Thu, 26 Nov 2026 12:00:00 GMT",
-      "source": "WBBJ-TV"
-    },
-    {
       "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFhieVBZaDBPQmhSYjNNR2MxcHYtRkJqV1djR1B6RzVfWDhBNDNWb09FUDVtekpINUhvUlpWaXJQVTVrSnR1SXd3TC1kNThxZHBialkwdGFxRGpnUDYzbUZxMkxQYVQ5Tm9hRVJLeWxmY2thd3lWRzU3TktrUnd3QjUxTWJRZXFuaHhHOG52TUh1YjRMd2lmZmVCc3BmSWNiYlFrSHZjSl8?oc=5",
       "published": "Fri, 04 Dec 2026 00:23:22 GMT",
       "source": "KUTV"
-    },
-    {
-      "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-      "published": "Fri, 27 Nov 2026 18:30:00 GMT",
-      "source": "Spectrum News"
     },
     {
       "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
@@ -152,27 +138,20 @@
       "source": "Money Crashers"
     },
     {
+      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - ABC17NEWS",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSTNQbGFEd1I2TjlRM2dzMWg1NW92akh4eUVuZHdCVHFZRlowaWtWVWJOUjFqTFgzaW5Db3Bac0cwc2FmYlRQODR0VGVZODN6eDJNcXBMd2g4dFJrRjhrUFN4SjZLMDVaRTkzYUdVX1R6QjV5bEtLYUNOYjNUdUdIOS1iN3J1clRBSTZtSEpQNXZtdWlrWkJhMnIxZlhPaGVqZWRJaV84bEpCVklCZnNhMXlyaW00SzJZWWdCN3Jna2NucGREUmY1bGxKclcyTHM?oc=5",
+      "published": "Thu, 03 Dec 2026 06:07:53 GMT",
+      "source": "ABC17NEWS"
+    },
+    {
       "title": "Money-saving tips for your winter trip, according to Expedia data - Stacker",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXdQWFFiMHVnU2J5RW9ndnNRZmZZZmhmMFo4TGpmT3F6eFNyeGdDcFJEajZ0NUg0YlBZdmpJRG5Hc2ZsYmNlYm9RR3lESjhYTEdMQjI5d3hTekNoNE52VnhNWTlibkw0YTJqYVppVTBHdXpZQkxOVG5SOERmb3Z6MHdCNEFsM0k1cWliTmgzNWl6bElCLVl3?oc=5",
       "published": "Thu, 03 Dec 2026 15:24:00 GMT",
       "source": "Stacker"
     }
   ],
-  "hn_stories": [
-    {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "score": 170,
-      "comments": 45,
-      "source": "Hacker News"
-    }
-  ],
-  "trending_searches": [
-    {
-      "term": "goldman sachs nvidia stock rating",
-      "source": "Google Trends US"
-    }
-  ],
+  "hn_stories": [],
+  "trending_searches": [],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
     "reddit r/financialindependence: HTTP Error 403: Blocked"

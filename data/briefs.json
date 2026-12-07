@@ -1,55 +1,10 @@
 {
-  "generated_at": "2026-12-06T15:05:12Z",
+  "generated_at": "2026-12-07T18:14:13Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
     {
       "id": "t-0",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Tips, explained in plain English",
-        "What you should actually know about tips",
-        "Tips: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What tips means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)",
-        "Holiday budgeting tips to help avoid unwanted debt - KUTV (KUTV)",
-        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
-      ],
-      "sources": [
-        {
-          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-          "source": "WBBJ-TV"
-        },
-        {
-          "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFhieVBZaDBPQmhSYjNNR2MxcHYtRkJqV1djR1B6RzVfWDhBNDNWb09FUDVtekpINUhvUlpWaXJQVTVrSnR1SXd3TC1kNThxZHBialkwdGFxRGpnUDYzbUZxMkxQYVQ5Tm9hRVJLeWxmY2thd3lWRzU3TktrUnd3QjUxTWJRZXFuaHhHOG52TUh1YjRMd2lmZmVCc3BmSWNiYlFrSHZjSl8?oc=5",
-          "source": "KUTV"
-        },
-        {
-          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-          "source": "Spectrum News"
-        },
-        {
-          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-          "source": "Farm and Dairy"
-        }
-      ]
-    },
-    {
-      "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
         "Money, explained in plain English",
@@ -65,10 +20,16 @@
         "Sensible next steps"
       ],
       "key_points": [
+        "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That - Yahoo Finance (Yahoo Finance)",
         "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers (Money Crashers)",
         "Money-saving tips for your winter trip, according to Expedia data - Stacker (Stacker)"
       ],
       "sources": [
+        {
+          "title": "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG04TEM5SzdOdnlUdzFXZE5GemdONGFUYVUxdzlwdFFfOGFfd2FTUXdJN280RnU2TGtlOFJ4MGRDTUxTRHhxTzhnZWUxdng2TW9veWlnQjQ5b3VzbzFTUW4yaVJQMHloVkI1bFFSZFVwaGpTMkRxNlFIV01XcmVRWk9LTEQzVlJuT0ZGcW9xSGM4WWRf?oc=5",
+          "source": "Yahoo Finance"
+        },
         {
           "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
@@ -82,7 +43,7 @@
       ]
     },
     {
-      "id": "t-2",
+      "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
         "Holiday, explained in plain English",
@@ -98,21 +59,21 @@
         "Sensible next steps"
       ],
       "key_points": [
+        "Holiday budgeting tips from a thrift influencer - CBC (CBC)",
         "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News (BG Independent News)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)",
         "Holiday budgeting tips to help avoid unwanted debt - KUTV (KUTV)",
-        "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News (Spectrum News)"
+        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
       ],
       "sources": [
+        {
+          "title": "Holiday budgeting tips from a thrift influencer - CBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWtFMUk4MThtVGRSRnJoVDhXUWp3Rlp3ZjZXMkNoTGs2bUlybUFHaTUxOE1PVE15UDNvVWFrTWZhS09qYkd5MUVvZExDa3dLRFdZRW1RSk9Xdw?oc=5",
+          "source": "CBC"
+        },
         {
           "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3cwTE9WWjNkWTNaTG1JdmtyRXJjVVB1dVJSekI3elhNbDIwRnRpYTVjc3RncXI4RG5UNFFKRWlXbUlSVVFrdDJpTGlqN2k5dVdXZ1ZkZ3Q3dkRQOHhRcGQ5Z21uWkJ6eUtJNnZBb1pPcXlnQ1FubUF1U19RWFFNc2pGLWttZzl4TnB3dFhnMlhDV3ZJbXVZS1picF9MQQ?oc=5",
           "source": "BG Independent News"
-        },
-        {
-          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-          "source": "WBBJ-TV"
         },
         {
           "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
@@ -120,9 +81,54 @@
           "source": "KUTV"
         },
         {
-          "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
-          "source": "Spectrum News"
+          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
+          "source": "Farm and Dairy"
+        }
+      ]
+    },
+    {
+      "id": "t-2",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Tips, explained in plain English",
+        "What you should actually know about tips",
+        "Tips: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What tips means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Holiday budgeting tips from a thrift influencer - CBC (CBC)",
+        "Holiday budgeting tips to help avoid unwanted debt - KUTV (KUTV)",
+        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)",
+        "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers (Money Crashers)"
+      ],
+      "sources": [
+        {
+          "title": "Holiday budgeting tips from a thrift influencer - CBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWtFMUk4MThtVGRSRnJoVDhXUWp3Rlp3ZjZXMkNoTGs2bUlybUFHaTUxOE1PVE15UDNvVWFrTWZhS09qYkd5MUVvZExDa3dLRFdZRW1RSk9Xdw?oc=5",
+          "source": "CBC"
+        },
+        {
+          "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFhieVBZaDBPQmhSYjNNR2MxcHYtRkJqV1djR1B6RzVfWDhBNDNWb09FUDVtekpINUhvUlpWaXJQVTVrSnR1SXd3TC1kNThxZHBialkwdGFxRGpnUDYzbUZxMkxQYVQ5Tm9hRVJLeWxmY2thd3lWRzU3TktrUnd3QjUxTWJRZXFuaHhHOG52TUh1YjRMd2lmZmVCc3BmSWNiYlFrSHZjSl8?oc=5",
+          "source": "KUTV"
+        },
+        {
+          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
+          "source": "Farm and Dairy"
+        },
+        {
+          "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
+          "source": "Money Crashers"
         }
       ]
     }
