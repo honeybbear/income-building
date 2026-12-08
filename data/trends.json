@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T18:14:13Z",
+  "fetched_at": "2026-12-08T17:33:46Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -8,51 +8,51 @@
   ],
   "topics": [
     {
+      "keyword": "tips",
+      "mentions": 8
+    },
+    {
       "keyword": "money",
       "mentions": 8
     },
     {
       "keyword": "holiday",
-      "mentions": 8
-    },
-    {
-      "keyword": "tips",
-      "mentions": 8
+      "mentions": 7
     },
     {
       "keyword": "budgeting",
-      "mentions": 5
+      "mentions": 4
     },
     {
       "keyword": "saving",
       "mentions": 4
     },
     {
-      "keyword": "finance",
+      "keyword": "more",
       "mentions": 3
     },
     {
-      "keyword": "save",
+      "keyword": "savings",
       "mentions": 3
     },
     {
-      "keyword": "off",
+      "keyword": "budget",
+      "mentions": 3
+    },
+    {
+      "keyword": "finances",
       "mentions": 2
     },
     {
-      "keyword": "yahoo",
+      "keyword": "help",
       "mentions": 2
     },
     {
-      "keyword": "opinion",
+      "keyword": "says",
       "mentions": 2
     },
     {
-      "keyword": "financial",
-      "mentions": 2
-    },
-    {
-      "keyword": "literacy",
+      "keyword": "here",
       "mentions": 2
     }
   ],
@@ -66,58 +66,58 @@
       "source": "Morningstar"
     },
     {
-      "title": "Inflation is a top concern for retirement savers. Yet fewer than 8% own physical gold or other precious metals - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOWdkdnlKM0xwRXFEamJlQi1LNHNBcGtIX2RfVy1ZSm9QTjJpWlEwWDktS0c5WFFiV3UxZDlLMVhSTk8yUXFMRy1yOUZTNWZQd2c1RDdfYTY5dXctUHYwZUVKMlZXQjkyYjZZcGNwbWM5eldQV2prSHdNMlczbXFUQW9ndUIzcXdmYlA1ZGZkNW0wTmk5d1NRRVNqaHNheXpmeG9LM1FaVkV1YXhv?oc=5",
-      "published": "Fri, 04 Dec 2026 16:55:01 GMT",
+      "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2FFcUxReWNybVBHRi1GUjV1Sm92Y2Rkakc2UncwWjNUNzF6MU9CREYxSXhIbmV4Wms1MHBZNUtWbFZHdXZOYUxaWW9vVlZBSmdFUm05bTU2THZydFlZR2NEanRtY29VenZnTS1SSjc0RnQ1N1p5Q0lGTmdFOWZEbFozRW1zLVNhUk9aYXl5VWR4aG8zREpkUzVjLWhQcy1keVUzSkVYcW_SAa4BQVVfeXFMUDJ5MTV4cnBWR1pBOUdYU0NxeFRodEY3VUFjUkJfeHdya1NvT2d2T181WlNLaFlmV0pzaG9jSGdXU1lNRjVDSnJPcnBCNkQtb29rRkNMVUZrNENKSE9wQTk1c19HaHg4VElscFQ4enZkTTVxQ0Vzb2VfMVpiY2FrRFVYZVQ0ajVLY094WjA5UlE1WGxkVy1zXzc4Rm5rTG1RanZhR1BfNEE3SmJSdmVR?oc=5",
+      "published": "Tue, 08 Dec 2026 15:15:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Here’s who you really need to tip this holiday season — and exactly how much - San Francisco Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnliZXczN0JCamdxRUNySlNkUHVpOW9lcFIzZ3E4SlhvVUZkOEJULTZTRndIUGNsUjVQeVBuaWRuV1dQRkhlam53YWlxQjFvMEVnMjdhYkhCNFNZcktsTzdxZEpnb2x2VE9IdVFCNHdqcFAyNElqZnJ1QWxidFFGSTc3Q0gtNWVIaDJqdzZKRWZDRmRjWktDbExBS1I?oc=5",
+      "published": "Tue, 08 Dec 2026 14:01:59 GMT",
+      "source": "San Francisco Chronicle"
+    },
+    {
+      "title": "Year-end tax moves: What to do before Dec. 31 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekFhUVBySkVsR0trUXNqSHJTbzJ1TGxENnM1cm9vUlJOV0h5VkZIV3g4WE1zRWROSmtwVzQxZ2RZNzdxM205ZDVoSnliN0FuNlVKU0k5Z3VnVDJUMlRoZld4OGFxS1JpRktMaEN5dFktOW9JWUNQazVNNWV1ZGh3bU1DWDlwR1k3Wkx3cFJSNkJUVUFtSnNDWVhLUUxCYktRUWc3cnpMZEE0Mm5LMWFzbXdDWTBRQQ?oc=5",
+      "published": "Tue, 08 Dec 2026 15:05:54 GMT",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG04TEM5SzdOdnlUdzFXZE5GemdONGFUYVUxdzlwdFFfOGFfd2FTUXdJN280RnU2TGtlOFJ4MGRDTUxTRHhxTzhnZWUxdng2TW9veWlnQjQ5b3VzbzFTUW4yaVJQMHloVkI1bFFSZFVwaGpTMkRxNlFIV01XcmVRWk9LTEQzVlJuT0ZGcW9xSGM4WWRf?oc=5",
-      "published": "Mon, 07 Dec 2026 13:30:00 GMT",
-      "source": "Yahoo Finance"
+      "title": "Think Inflation Only Hurts Your Finances? Here’s How You Can Actually Come Out on Top - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTBrUS1yUVhMX1lUM2F1My15M3dsQ19sOUJ2ZG5xN1d1cHlSTzVqTjlWYi1lcjVwTkZzTUdDUTRfYzljd2F4VllmLVAyNTYzejY1OUF3RklmcTFJUmtDVlZZa2UwQVo4NWo3UlUydEJZaVVxZF9aU241REppOTU3Q21CdEFKQUREX011QWFIZDBFTmpXcHRv?oc=5",
+      "published": "Sun, 06 Dec 2026 14:00:00 GMT",
+      "source": "Kiplinger"
+    },
+    {
+      "title": "Credit cards: Should rates be capped? - The Week",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbURweHZfWmxibTNDc0ZhZTdfemlXNXl3S1M4cDNfZXpscjY2TUFidWNqMlpEYnBzOHNjdTNrVlMyRFhVVjNTRWxpc1JlamVjdUhoMl9wbGZVdEt1Rk9kekxqWldRR2VqcF9QMTZQeE9DcGJ0OFRRcUk5REU?oc=5",
+      "published": "Tue, 08 Dec 2026 16:56:24 GMT",
+      "source": "The Week"
     },
     {
       "title": "Opinion | Massachusetts shouldn’t shortchange students on financial literacy - The Boston Globe",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVWEwNXdxOFRxVGFNZW9XZTlPV1JJMEhfVU13dU9qVHNyeTJaMlJGUTVZV2ZDc3hfYmp0MWtsbGVlY2JhY2tLQkpzdnFEdVR6Q041Mko3RzVDZ1RmVHVUZlduaDQ1WW5GN0xxMjJjeGhzd3dyVGhEN0xmSmxVczJZWlVR?oc=5",
-      "published": "Sun, 06 Dec 2026 09:01:27 GMT",
+      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
       "source": "The Boston Globe"
     },
     {
-      "title": "OPB’s First Look: D&D for personal finance - Oregon Public Broadcasting - OPB",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFlUMGJ4U25ZbWtGY2hfZFduNVN3UGVLZnl3UVhiRlFVdTJzcE9YUzdneERtaTdQNmNGNmZpdmwycDEzVmExMDdFWG1WRzd2NkozdFdkQlZjQXhXUWFNQXVpdk9jMjFRbGpIRng4MjhqMFN2Z2NCN1RZR2lNRkZaUTROZmt3cXVTM012bXF1dFZMZw?oc=5",
-      "published": "Mon, 07 Dec 2026 15:32:10 GMT",
-      "source": "Oregon Public Broadcasting - OPB"
+      "title": "I am ‘Sister.’ Let me tell you about the financial hit of caregiving and how to prepare - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVk5oaVM4Z0htcG5RVG1MM1V4TlNMSXZ5UWRhQ0xfdUVHUVBCd2laRXdONEljM25jQXFWMlFBXzRoZDhHd19XTlVFZXFYR3Z0b0xjd21fUVJqZW9pSXA2OEV6YlQ1VENaQTUxOHVQUmpaMW9JTGoyY3Z6bzh3YmtsQ0VHUUxhOEpDRmpNcGU3dnhjLXN5T09LRnRYa1hJdWhkUFlYVTVzUFpHUnNRRzg5ZVVLU1FXeXRWckZCRTVpV3BEZUdfcW1QT3hRVWZpYUNvWHRz?oc=5",
+      "published": "Mon, 07 Dec 2026 11:00:00 GMT",
+      "source": "The Globe and Mail"
     },
     {
-      "title": "SNL's 'Sister' caregivers need life insurance so family isn't next - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEhCb0JwZGl1LTA0YktzMzVhaEdMV2FuVjFMaHNCb1M5amxXSkVqR3BsUFZKeGJvQndHcHZyaVBucWRXejBuQTh4REtIMm9mblk5N1JaNUdZV0NkQVBzNWZwZjZFeUNPRFQ1ZDFDdXR3UlN1dENqVWJoODVMc2hSYjVFRFV6YzMyMVFvdTB2SkV1YmhSdXVxUjdEUUlYM0x1LUx6dUt4UHVuNEtoUHdLYk5WdTBpb1BSY2dSVjV0QQ?oc=5",
-      "published": "Sun, 06 Dec 2026 15:25:00 GMT",
-      "source": "USA Today"
+      "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
+      "published": "Tue, 08 Dec 2026 16:08:33 GMT",
+      "source": "WXYZ Channel 7"
     },
     {
-      "title": "Liz Weston: How can I help my survivors avoid long waits to access my accounts? - OregonLive.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPclVHVXNlMjh3TmVHcjZGVUl2SWYtOXVjWmd0UzhRc0J5Y3UtOTBHNWktQjVDM1ItU1QwSk9Bb2lPQnVUTkhTQlZXQzRrOVlvd0ZzZ24weWJJZmFkTnF6WW9LMHl2WnZuVGhWcFFjdFRYRzVlQUIwNWFqRFVzWndiY2RWR0w4SURwc2VrZXp6cFRRb0NidEdaSmFlSktISXU1TU9ndmxnMHFTdDhlcXQ2eGZzY3lrbFNiYndDSzRWUE9HLW1T0gHYAUFVX3lxTE5CNjJIbjlQZnZscUtURVU1RWFTYWU3YkpqaVZsMHNUTzhaNGNvdHU4YnFEUl94VU9NVm1uRi1BMjJ6eE1lb2JCR1VraHF1WW9hbGNYdjRvOUZob3BscEtRV1lveVphY20xRXM3V2NJQUJkVGxkSFRmWE5IREdjODlzdl8yU0Y4dFQteW1zTGhZZV9vaEZGelJZbzdpbGFEbW9IdDVoQ1I5LTJRTWltaTlzQUd1RkZCUXNyMG5YaThEWGtRRHBuZ1JOdHJlTXlXV0VSZHR2Q2tlaw?oc=5",
-      "published": "Sat, 05 Dec 2026 15:00:00 GMT",
-      "source": "OregonLive.com"
-    },
-    {
-      "title": "They Retired to Washington Because It Has No Income Tax. Washington Takes 10% to 20% of Everything Above $3 Million When They Die, and a Paid-Off Seattle-Area House Plus Two IRAs Gets a Couple There - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPZjhLamlqbzlwRjUxMEd5YnhzMmdhelpmclJ0VXoyWXJnYUVtSFh6c25haC1fbEh3cmplLXo4X0F4dDRpZnRuZzhRb24zLXF3djF4NEhpbDBCNzVrczU2T2o0ZGxreEpfMmotbWE2ZEZYU0kxbXhtWTM3NlV2R0ZReWI2bmFDaXNKQjlmU0paNjBhQlVuZWt3RTN3NjZ4ejFEY0lrTnY0ZlpKQTkwYmZodGlBX1hOcDU3RWpuWDUtbjIzNkhsNFpGaUV1XzNGN3BJNGF6dmV3dHdBWGVLWXFCVXozb1Z5Tk1mSFJMUG12Mi1YT1RsSl9abjVPeUdVMHR4YmdXeDFlNWloV2ZhN2o5TXZEUUh4eHg5eldRN045UE1nNTJWNHZ1WnRXUTVZeVM5NEIzSHBPZi1lVnJaRm9QcnYxUUNhakYzZU5FSDVEWjc0ZnM2d1RDMWtMNU05TTk4OEE?oc=5",
-      "published": "Mon, 07 Dec 2026 11:18:00 GMT",
-      "source": "24/7 Wall St."
-    },
-    {
-      "title": "Holiday budgeting tips from a thrift influencer - CBC",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWtFMUk4MThtVGRSRnJoVDhXUWp3Rlp3ZjZXMkNoTGs2bUlybUFHaTUxOE1PVE15UDNvVWFrTWZhS09qYkd5MUVvZExDa3dLRFdZRW1RSk9Xdw?oc=5",
-      "published": "Mon, 07 Dec 2026 10:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3cwTE9WWjNkWTNaTG1JdmtyRXJjVVB1dVJSekI3elhNbDIwRnRpYTVjc3RncXI4RG5UNFFKRWlXbUlSVVFrdDJpTGlqN2k5dVdXZ1ZkZ3Q3dkRQOHhRcGQ5Z21uWkJ6eUtJNnZBb1pPcXlnQ1FubUF1U19RWFFNc2pGLWttZzl4TnB3dFhnMlhDV3ZJbXVZS1picF9MQQ?oc=5",
-      "published": "Wed, 02 Dec 2026 15:51:08 GMT",
-      "source": "BG Independent News"
+      "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
+      "published": "Mon, 07 Dec 2026 19:29:21 GMT",
+      "source": "KSL"
     },
     {
       "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
@@ -132,22 +132,22 @@
       "source": "Farm and Dairy"
     },
     {
+      "title": "Holiday budgeting tips from a thrift influencer - CBC",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWtFMUk4MThtVGRSRnJoVDhXUWp3Rlp3ZjZXMkNoTGs2bUlybUFHaTUxOE1PVE15UDNvVWFrTWZhS09qYkd5MUVvZExDa3dLRFdZRW1RSk9Xdw?oc=5",
+      "published": "Mon, 07 Dec 2026 11:32:59 GMT",
+      "source": "CBC"
+    },
+    {
       "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
       "published": "Sat, 05 Dec 2026 15:00:00 GMT",
       "source": "Money Crashers"
     },
     {
-      "title": "Sleigh your holiday spending: 12 tips for a budget-friendly season - ABC17NEWS",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSTNQbGFEd1I2TjlRM2dzMWg1NW92akh4eUVuZHdCVHFZRlowaWtWVWJOUjFqTFgzaW5Db3Bac0cwc2FmYlRQODR0VGVZODN6eDJNcXBMd2g4dFJrRjhrUFN4SjZLMDVaRTkzYUdVX1R6QjV5bEtLYUNOYjNUdUdIOS1iN3J1clRBSTZtSEpQNXZtdWlrWkJhMnIxZlhPaGVqZWRJaV84bEpCVklCZnNhMXlyaW00SzJZWWdCN3Jna2NucGREUmY1bGxKclcyTHM?oc=5",
-      "published": "Thu, 03 Dec 2026 06:07:53 GMT",
-      "source": "ABC17NEWS"
-    },
-    {
-      "title": "Money-saving tips for your winter trip, according to Expedia data - Stacker",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXdQWFFiMHVnU2J5RW9ndnNRZmZZZmhmMFo4TGpmT3F6eFNyeGdDcFJEajZ0NUg0YlBZdmpJRG5Hc2ZsYmNlYm9RR3lESjhYTEdMQjI5d3hTekNoNE52VnhNWTlibkw0YTJqYVppVTBHdXpZQkxOVG5SOERmb3Z6MHdCNEFsM0k1cWliTmgzNWl6bElCLVl3?oc=5",
-      "published": "Thu, 03 Dec 2026 15:24:00 GMT",
-      "source": "Stacker"
+      "title": "Will gas prices continue going down? Colorado expert speaks on budgeting tips for the holidays - KKTV",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1dHOG5qTnVURGhBeGlROVlnTGx2TFp0d2ZhZzFEdndmUXZmaFdmVmVMdXhaYlNJWllUcDRKclpWRHFDRGRiY3VldThqTTN5UkxJVDZoZVdzX1NmaXE0a0R4SElHOVBEbjgtb1BxeVF2bFQ0OTRBcWZBWG1ERERINzJqQ2ZhNDFURG5yQkNPeHJIM25PeGZHSGRPYU9TQ2thQmlaSXJPQ0t6T1RkU2E4NjFHa1hEWG9zZ3Nj?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "KKTV"
     }
   ],
   "hn_stories": [],

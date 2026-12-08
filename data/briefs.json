@@ -1,94 +1,10 @@
 {
-  "generated_at": "2026-12-07T18:14:13Z",
+  "generated_at": "2026-12-08T17:33:46Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
     {
       "id": "t-0",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Money, explained in plain English",
-        "What you should actually know about money",
-        "Money: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What money means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That - Yahoo Finance (Yahoo Finance)",
-        "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers (Money Crashers)",
-        "Money-saving tips for your winter trip, according to Expedia data - Stacker (Stacker)"
-      ],
-      "sources": [
-        {
-          "title": "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG04TEM5SzdOdnlUdzFXZE5GemdONGFUYVUxdzlwdFFfOGFfd2FTUXdJN280RnU2TGtlOFJ4MGRDTUxTRHhxTzhnZWUxdng2TW9veWlnQjQ5b3VzbzFTUW4yaVJQMHloVkI1bFFSZFVwaGpTMkRxNlFIV01XcmVRWk9LTEQzVlJuT0ZGcW9xSGM4WWRf?oc=5",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
-          "source": "Money Crashers"
-        },
-        {
-          "title": "Money-saving tips for your winter trip, according to Expedia data - Stacker",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXdQWFFiMHVnU2J5RW9ndnNRZmZZZmhmMFo4TGpmT3F6eFNyeGdDcFJEajZ0NUg0YlBZdmpJRG5Hc2ZsYmNlYm9RR3lESjhYTEdMQjI5d3hTekNoNE52VnhNWTlibkw0YTJqYVppVTBHdXpZQkxOVG5SOERmb3Z6MHdCNEFsM0k1cWliTmgzNWl6bElCLVl3?oc=5",
-          "source": "Stacker"
-        }
-      ]
-    },
-    {
-      "id": "t-1",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Holiday, explained in plain English",
-        "What you should actually know about holiday",
-        "Holiday: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What holiday means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Holiday budgeting tips from a thrift influencer - CBC (CBC)",
-        "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News (BG Independent News)",
-        "Holiday budgeting tips to help avoid unwanted debt - KUTV (KUTV)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
-      ],
-      "sources": [
-        {
-          "title": "Holiday budgeting tips from a thrift influencer - CBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWtFMUk4MThtVGRSRnJoVDhXUWp3Rlp3ZjZXMkNoTGs2bUlybUFHaTUxOE1PVE15UDNvVWFrTWZhS09qYkd5MUVvZExDa3dLRFdZRW1RSk9Xdw?oc=5",
-          "source": "CBC"
-        },
-        {
-          "title": "Ohio Department of Commerce provides free holiday budgeting guide - BG Independent News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3cwTE9WWjNkWTNaTG1JdmtyRXJjVVB1dVJSekI3elhNbDIwRnRpYTVjc3RncXI4RG5UNFFKRWlXbUlSVVFrdDJpTGlqN2k5dVdXZ1ZkZ3Q3dkRQOHhRcGQ5Z21uWkJ6eUtJNnZBb1pPcXlnQ1FubUF1U19RWFFNc2pGLWttZzl4TnB3dFhnMlhDV3ZJbXVZS1picF9MQQ?oc=5",
-          "source": "BG Independent News"
-        },
-        {
-          "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFhieVBZaDBPQmhSYjNNR2MxcHYtRkJqV1djR1B6RzVfWDhBNDNWb09FUDVtekpINUhvUlpWaXJQVTVrSnR1SXd3TC1kNThxZHBialkwdGFxRGpnUDYzbUZxMkxQYVQ5Tm9hRVJLeWxmY2thd3lWRzU3TktrUnd3QjUxTWJRZXFuaHhHOG52TUh1YjRMd2lmZmVCc3BmSWNiYlFrSHZjSl8?oc=5",
-          "source": "KUTV"
-        },
-        {
-          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-          "source": "Farm and Dairy"
-        }
-      ]
-    },
-    {
-      "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
         "Tips, explained in plain English",
@@ -104,16 +20,21 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "Holiday budgeting tips from a thrift influencer - CBC (CBC)",
+        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)",
+        "Skip the January money stress. Tips to build your holiday budget - KSL (KSL)",
         "Holiday budgeting tips to help avoid unwanted debt - KUTV (KUTV)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)",
-        "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers (Money Crashers)"
+        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
       ],
       "sources": [
         {
-          "title": "Holiday budgeting tips from a thrift influencer - CBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWtFMUk4MThtVGRSRnJoVDhXUWp3Rlp3ZjZXMkNoTGs2bUlybUFHaTUxOE1PVE15UDNvVWFrTWZhS09qYkd5MUVvZExDa3dLRFdZRW1RSk9Xdw?oc=5",
-          "source": "CBC"
+          "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
+          "source": "WXYZ Channel 7"
+        },
+        {
+          "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
+          "source": "KSL"
         },
         {
           "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
@@ -124,11 +45,84 @@
           "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
           "source": "Farm and Dairy"
+        }
+      ]
+    },
+    {
+      "id": "t-1",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Money, explained in plain English",
+        "What you should actually know about money",
+        "Money: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What money means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Skip the January money stress. Tips to build your holiday budget - KSL (KSL)",
+        "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers (Money Crashers)"
+      ],
+      "sources": [
+        {
+          "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
+          "source": "KSL"
         },
         {
           "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
           "source": "Money Crashers"
+        }
+      ]
+    },
+    {
+      "id": "t-2",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Holiday, explained in plain English",
+        "What you should actually know about holiday",
+        "Holiday: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What holiday means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Here’s who you really need to tip this holiday season — and exactly how much - San Francisco Chronicle (San Francisco Chronicle)",
+        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)",
+        "Skip the January money stress. Tips to build your holiday budget - KSL (KSL)",
+        "Holiday budgeting tips to help avoid unwanted debt - KUTV (KUTV)"
+      ],
+      "sources": [
+        {
+          "title": "Here’s who you really need to tip this holiday season — and exactly how much - San Francisco Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnliZXczN0JCamdxRUNySlNkUHVpOW9lcFIzZ3E4SlhvVUZkOEJULTZTRndIUGNsUjVQeVBuaWRuV1dQRkhlam53YWlxQjFvMEVnMjdhYkhCNFNZcktsTzdxZEpnb2x2VE9IdVFCNHdqcFAyNElqZnJ1QWxidFFGSTc3Q0gtNWVIaDJqdzZKRWZDRmRjWktDbExBS1I?oc=5",
+          "source": "San Francisco Chronicle"
+        },
+        {
+          "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
+          "source": "WXYZ Channel 7"
+        },
+        {
+          "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
+          "source": "KSL"
+        },
+        {
+          "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFhieVBZaDBPQmhSYjNNR2MxcHYtRkJqV1djR1B6RzVfWDhBNDNWb09FUDVtekpINUhvUlpWaXJQVTVrSnR1SXd3TC1kNThxZHBialkwdGFxRGpnUDYzbUZxMkxQYVQ5Tm9hRVJLeWxmY2thd3lWRzU3TktrUnd3QjUxTWJRZXFuaHhHOG52TUh1YjRMd2lmZmVCc3BmSWNiYlFrSHZjSl8?oc=5",
+          "source": "KUTV"
         }
       ]
     }
