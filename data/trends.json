@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T19:52:41Z",
+  "fetched_at": "2026-12-10T21:51:42Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,30 +9,26 @@
   "topics": [
     {
       "keyword": "money",
-      "mentions": 9
-    },
-    {
-      "keyword": "tips",
       "mentions": 8
     },
     {
       "keyword": "holiday",
-      "mentions": 7
+      "mentions": 6
+    },
+    {
+      "keyword": "tips",
+      "mentions": 6
+    },
+    {
+      "keyword": "save",
+      "mentions": 5
     },
     {
       "keyword": "budgeting",
-      "mentions": 5
-    },
-    {
-      "keyword": "saving",
-      "mentions": 5
-    },
-    {
-      "keyword": "budget",
       "mentions": 4
     },
     {
-      "keyword": "more",
+      "keyword": "finance",
       "mentions": 3
     },
     {
@@ -40,56 +36,72 @@
       "mentions": 3
     },
     {
-      "keyword": "finances",
-      "mentions": 2
+      "keyword": "yahoo",
+      "mentions": 3
     },
     {
-      "keyword": "faces",
-      "mentions": 2
+      "keyword": "million",
+      "mentions": 3
     },
     {
-      "keyword": "protect",
-      "mentions": 2
+      "keyword": "shares",
+      "mentions": 3
     },
     {
-      "keyword": "retirement",
-      "mentions": 2
+      "keyword": "budget",
+      "mentions": 3
+    },
+    {
+      "keyword": "debt",
+      "mentions": 3
     }
   ],
   "questions": [],
   "discussion_highlights": [
     {
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
       "source": "Hacker News",
-      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-      "score": 65,
-      "comments": 28
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "score": 129,
+      "comments": 104
     }
   ],
   "news": [
     {
-      "title": "Improving Your Finances: Are Dividend ETF Investors Biting Off More Than They Can Chew? - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXpCRmNxYlotdU53Qk1EUWRiS3VacWZEWlpZMC02WUZKYnNXSlhUWWZqYl9OU1Q2MWhJOExXTXlzV3IzZ3NlZzRKdFp0UWtlWmQ1eF9zX1JLRDVUdnNDTlBOek14WldxRlpQc1VNcXREaDJLM18wa0tyaWszWlJKYV9mZ0NjN2kzZHB1VHJCNkRRRmxFOFZaN3F5THp0b0xZYndHS3gyMXZtVFdxcWpEc2pfTDFtZERkZWNISG1QbVFaUmN5QmttNzRB?oc=5",
-      "published": "Sun, 06 Dec 2026 14:00:00 GMT",
-      "source": "Morningstar"
+      "title": "Personal Finance App Rocket Money Settles With FTC Over Inflated Savings Claims - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdmVtaVowTFZDMS1hUHhoMG44OVFTajlGenZiQXRQM1ZUZEsyeVhMTE9qT1dENXk3akJ3STdiNldqME4zcW5lcTlhOFROM01vQjc5QUp3UU1FS0tYMFlobEJiQXY5Zloxd3RwSjc5UmEzQ1ZtYjlrT1J1VkJwcEZkcGtVSWNEVEE0SG9LYlFOSUhxdzAtajlEZ3JVNnZWMVNOeVgxcHBGbHdkNS1BQ0xacXJFY2RERDJpbmxOelljM0lxRl9UUGJiSHdIODRfTml2Mll2cQ?oc=5",
+      "published": "Thu, 10 Dec 2026 21:39:58 GMT",
+      "source": "Forbes"
     },
     {
-      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05ekpNaWZpdHpJTFNFUEM1WlpOT0s4aGY2S0l5MTBtUG4yLVpXczgzUVNqYjZkSmVnOEdjR09ZRkNiX0QtcFk3VV9TaEZua01yZDJmT2ZXdWljNDJXaW9jUnJoakxZbXI5Z1dCV1VBTm1LVmljb0JiUU40MTbSAYIBQVVfeXFMTk1BMlFsaW1GUDBQNWpfSllDUWh2QXZRbU1TNGtWSTFxZXBZZXRkZjFIQ2dWcFVLVGpfSkp6Z3RwajZjWVdPV2pFMWJWX3JrcUhldVh5MkF1aDBQMkhKOGcyN1VsSzNrQ21rR0MxQ1R2eWFGVGdVdUdHOWVRQlBmQ1p5UQ?oc=5",
-      "published": "Mon, 07 Dec 2026 22:27:44 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRmI0cnh0clcwd1ZNOVJBZTRXQUxidXA5ZFk0Q05CVkZZTzgyaTJDYk9fVWJ0NmZWMXh6SlpEVmhJaEtELW5PUGRzenhDV09samZFOUFGNnNja2Fwc0xTbGVOYWJUZk5najFpTlFjSFd1WkUxdm80N2JOTmw5LUlXM2o1M2hzNnptM3M3M1k3emFiLXlFQW9BT29TT1VhdVUzdkR3WnhGRy1vdHhTMzdwM0NrS2xvTFpQb0VJbXFQNU5FQlItZjZkZVhCSjFUT3lzZzUwZ0RRcHFCUFczcndNcEhKZkQxVEY2RjBOaVRUQWpmdmZaNG9NVjd0M2ltU3M?oc=5",
-      "published": "Wed, 09 Dec 2026 19:02:04 GMT",
+      "title": "How to navigate crypto market turmoil: A guide for investors - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQjI4UmdnVjZUbFlVUXNZckhiWDZ4dllZdWdUbXhpajhaUXFSaVdpSTFXXzEtTG43Mm84TVZtb2ZSNlFfbE9mNWthWUxfSTZ4R1VaZFk4MHlTcFNaaDNiX2NhZmNrNlRCOUNOSWRjOUhsVlp1cEUtNnQtbHVqWi03TERmVkMzUk9RdXkwODc5eWdHTXhLVTBXS2FNRWFvTlR5d0wzSFlDcGszbWNPNzFieWpfMDhOejdJeWVKcWRldGdHcEx2NWJ2Rl9BYzVQamZr?oc=5",
+      "published": "Thu, 10 Dec 2026 15:42:09 GMT",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Here’s who you really need to tip this holiday season — and exactly how much - San Francisco Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnliZXczN0JCamdxRUNySlNkUHVpOW9lcFIzZ3E4SlhvVUZkOEJULTZTRndIUGNsUjVQeVBuaWRuV1dQRkhlam53YWlxQjFvMEVnMjdhYkhCNFNZcktsTzdxZEpnb2x2VE9IdVFCNHdqcFAyNElqZnJ1QWxidFFGSTc3Q0gtNWVIaDJqdzZKRWZDRmRjWktDbExBS1I?oc=5",
-      "published": "Tue, 08 Dec 2026 14:01:59 GMT",
-      "source": "San Francisco Chronicle"
+      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXR3QzNvNEJ1Sm1UT0kzYWhZYWcwUlAyMllnTXBneHhEWDNlNHFRUnFHa0JXMW5UclNGaDhLRmNZWHBUVDAtMG5YWWREcXZ1SUU1bHZUTVBIcEtUSDBoWUxheW50OEFOajk5VFQwZ1J5dF9wUmY3b25aQTdOWXU4M0hSUdIBiAFBVV95cUxNQnJkZ0I2YlZmMUk5c0pvWlROa2N3MTlNNE1pMWdNY2xPdUxseTQydVVoTF9FX2ZRaDRTVy1FN3dfdkdMYkRMRDZ0QVpXNlV5d3BwTnpQc3l5aTJBZHZXeGViQ1NLR0dTSkZHZ1FseFBMMnp2cWhQU3Z6WFBHckhEQ1JTWUxyM2pw?oc=5",
+      "published": "Wed, 09 Dec 2026 19:01:20 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "‘I Make $300,000 a Year and Still Dropped My Health Insurance’ - The Cut",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aSERhcm1pTGVwUDRUMmQ3ZHotejhtTkswUDFXVHNmQkJ5Y2E4R2pCQkZLR205NVZ6cG9xbWp4dlNPbXlCSUkzdEFsTkNGc0REOTZ0RXc2S2t3NEJ0T1p3dkZLVDVsUjVqaHJRZGJfYjR3ZlppcWhSZnd2Yw?oc=5",
+      "published": "Thu, 10 Dec 2026 13:00:21 GMT",
+      "source": "The Cut"
+    },
+    {
+      "title": "Labor Department changes alternative investment rule for 401(k)s - Morning Brew",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGhMeUV4QnVrMWs3Wk52UkRkSzNoaEFkVWNkR0RFYzVlZVByYkplY3JZLVdOSl82TlJDREFQQ2ZNdGswYkpTd3ZNbUZCeHIyQ1phcW9XQkl0d3VyVE1XVXJaZXhRcFF3NGJRaXIxN21nbkJDRzc5ZUVQVEZDQmxYbWFSU0Qwak15cDJV?oc=5",
+      "published": "Wed, 09 Dec 2026 06:14:00 GMT",
+      "source": "Morning Brew"
+    },
+    {
+      "title": "Locked Out of Your Principal 401(k)? Take These 3 Steps Before Systems Come Back Online - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2JEbFd2UXU1eTlNM0owcmlrbFlPcTY3Ul9na00yUGdleldfZjVwemllYnFvTGhCRDZCNG5NQ3VaUUw4ZjJ5Uk9rQVpSeUNDa1V6cjU1YkpzLWJOS190blRmTUpSbWxOU1U4cHJnc05wVFpQOHcyWXlaWmlxUi1yem9OYWw4Umx1blc0S0Y2akxvNER1NnF4djN4YTNLaDdlSkRNNnExV2Y0NHlmQVNmRm1aQlZxNk9FaDFYUW0yN2U3c044NTF2WU9hcU43ZlVaLVJTX2lpc1JKQjg?oc=5",
+      "published": "Wed, 09 Dec 2026 19:30:24 GMT",
+      "source": "Kiplinger"
     },
     {
       "title": "How Many Americans Have a Net Worth of $5 Million or More? - Investopedia",
@@ -98,28 +110,34 @@
       "source": "Investopedia"
     },
     {
-      "title": "Here's what higher interest rates mean for your finances - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXlmd0dZdTBpZ0R2T0wtaGU1X2ZmNzhfeHBNOXE3c0tfOFNkUTE2LV9kMVhIOWtDRTFQZmMzeG94ZGt1VjhDYU4zRnhEcS1HRUEwSkRocGRvQngwR2hYMU0wa29PaXdUSHVpeTlQb3o2UW1NT1gxLU1ydHNnd2VTcjZsa0ZzM0tHYnVibUtZbElpdkt1cHlFZDhNX1ZDLUdmRnBWcHhqeDhQaExPWmtpSDVod1V4ZVZsM0hkNFVCdkFSQmNKNUlGLVdSUmlHQkJq?oc=5",
-      "published": "Wed, 09 Dec 2026 19:07:00 GMT",
-      "source": "USA Today"
+      "title": "I needed a rug. I got a hilarious display of Gemini’s strengths and Claude’s weaknesses - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDVJU2VpUUJzdi1QWGtiSHFWRE1fek1vMVMtZDFzcm1OM0N3S055ZEVKeGhKbGpfUmNSRmdiUnN3VTN1V2p3dlluSlJPb0d4UnJmMlBRRTJvM2JEcnRfZHdkVDJqMS1EZW5GRm9Yak11M0FxUEUwZVA1dEFiWTh1c3BPWUl2MmJTX1o3cmxZcDc0SEtvckpuMHR1UFh3bDZHYUtEUThtcENySklmUm5IcW4wd2pIWEdlMkJwcFU2NnpHSTlyZnVtOWYzbWg2QQ?oc=5",
+      "published": "Thu, 10 Dec 2026 18:15:03 GMT",
+      "source": "The Globe and Mail"
     },
     {
-      "title": "How a Simple Donor-Advised Fund Strategy Can Protect Your Charitable Tax Breaks - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa25qTm02Y1VmVXRmMFVXblluMm9QdUhfQ2RhTnpTa3BlYTBCd0h1UVlkdDRTTzc5TXN5b0FoNXRnV2JQR1lJRTJLTHV5bnNYZXQ4YjJlT1lvZmNSN3c5WUZkdjVzdWswcEV2c1pLRjlTOE1ubW5FcDEySFkzRFFmQUZQZ2l1bUd6Zmt0a29OZVZmU2hIblAxZW1GcGxPSFk?oc=5",
-      "published": "Wed, 09 Dec 2026 15:00:00 GMT",
-      "source": "Kiplinger"
-    },
-    {
-      "title": "Opinion | Massachusetts shouldn’t shortchange students on financial literacy - The Boston Globe",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVWEwNXdxOFRxVGFNZW9XZTlPV1JJMEhfVU13dU9qVHNyeTJaMlJGUTVZV2ZDc3hfYmp0MWtsbGVlY2JhY2tLQkpzdnFEdVR6Q041Mko3RzVDZ1RmVHVUZlduaDQ1WW5GN0xxMjJjeGhzd3dyVGhEN0xmSmxVczJZWlVR?oc=5",
-      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
-      "source": "The Boston Globe"
+      "title": "Financial adviser shares holiday budgeting tips - WILX",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+      "published": "Thu, 10 Dec 2026 04:23:00 GMT",
+      "source": "WILX"
     },
     {
       "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN?oc=5",
       "published": "Tue, 08 Dec 2026 20:15:00 GMT",
       "source": "WABI"
+    },
+    {
+      "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
+      "published": "Thu, 10 Dec 2026 03:10:00 GMT",
+      "source": "Yahoo"
+    },
+    {
+      "title": "What Is a Budget? How to Start and Why It Matters - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PV0tya2lObWhzLXVzYjFJbmNZdC1vNjNsazZrVmQ5NFkzZndNaFRxejhqbGlSWkxsRWhxY3BfYXJSQzZ1eEFLQnRRdlAtTFVuOEJSMF9ZN196aTRiVkQ1TlpwNTVJS3Iz?oc=5",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "source": "NerdWallet"
     },
     {
       "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
@@ -138,38 +156,24 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
       "published": "Mon, 07 Dec 2026 19:29:21 GMT",
       "source": "KSL"
-    },
-    {
-      "title": "Holiday budgeting tips to help avoid unwanted debt - KUTV",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFhieVBZaDBPQmhSYjNNR2MxcHYtRkJqV1djR1B6RzVfWDhBNDNWb09FUDVtekpINUhvUlpWaXJQVTVrSnR1SXd3TC1kNThxZHBialkwdGFxRGpnUDYzbUZxMkxQYVQ5Tm9hRVJLeWxmY2thd3lWRzU3TktrUnd3QjUxTWJRZXFuaHhHOG52TUh1YjRMd2lmZmVCc3BmSWNiYlFrSHZjSl8?oc=5",
-      "published": "Fri, 04 Dec 2026 00:23:22 GMT",
-      "source": "KUTV"
-    },
-    {
-      "title": "Will gas prices continue going down? Colorado expert speaks on budgeting tips for the holidays - KKTV",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1dHOG5qTnVURGhBeGlROVlnTGx2TFp0d2ZhZzFEdndmUXZmaFdmVmVMdXhaYlNJWllUcDRKclpWRHFDRGRiY3VldThqTTN5UkxJVDZoZVdzX1NmaXE0a0R4SElHOVBEbjgtb1BxeVF2bFQ0OTRBcWZBWG1ERERINzJqQ2ZhNDFURG5yQkNPeHJIM25PeGZHSGRPYU9TQ2thQmlaSXJPQ0t6T1RkU2E4NjFHa1hEWG9zZ3Nj?oc=5",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "KKTV"
-    },
-    {
-      "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
-      "published": "Sat, 05 Dec 2026 15:00:00 GMT",
-      "source": "Money Crashers"
     }
   ],
   "hn_stories": [
     {
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
-      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-      "score": 65,
-      "comments": 28,
+      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "score": 129,
+      "comments": 104,
       "source": "Hacker News"
     }
   ],
   "trending_searches": [
     {
-      "term": "mortgage rates",
+      "term": "cost stock",
+      "source": "Google Trends US"
+    },
+    {
+      "term": "rh stock",
       "source": "Google Trends US"
     }
   ],

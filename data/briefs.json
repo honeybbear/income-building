@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:52:41Z",
+  "generated_at": "2026-12-10T21:51:42Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -20,69 +20,24 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "Skip the January money stress. Tips to build your holiday budget - KSL (KSL)",
-        "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers (Money Crashers)"
+        "Personal Finance App Rocket Money Settles With FTC Over Inflated Savings Claims - Forbes (Forbes)",
+        "Skip the January money stress. Tips to build your holiday budget - KSL (KSL)"
       ],
       "sources": [
+        {
+          "title": "Personal Finance App Rocket Money Settles With FTC Over Inflated Savings Claims - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdmVtaVowTFZDMS1hUHhoMG44OVFTajlGenZiQXRQM1ZUZEsyeVhMTE9qT1dENXk3akJ3STdiNldqME4zcW5lcTlhOFROM01vQjc5QUp3UU1FS0tYMFlobEJiQXY5Zloxd3RwSjc5UmEzQ1ZtYjlrT1J1VkJwcEZkcGtVSWNEVEE0SG9LYlFOSUhxdzAtajlEZ3JVNnZWMVNOeVgxcHBGbHdkNS1BQ0xacXJFY2RERDJpbmxOelljM0lxRl9UUGJiSHdIODRfTml2Mll2cQ?oc=5",
+          "source": "Forbes"
+        },
         {
           "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
           "source": "KSL"
-        },
-        {
-          "title": "Holiday Tips Run Up to One Visit’s or One Week’s Pay – Budget Them First - Money Crashers",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMzN1SUhNaWV4emNxSHF1dnRiWkNOS0NaOG9JY3M2SUNiQzhIaXQtWXZQeDRxR043b2tMWTRPS2xqU1lNQ0Q2am9XTEQ5c1BjRHI0d0kzakhRQlJmQU9sT1hHdw?oc=5",
-          "source": "Money Crashers"
         }
       ]
     },
     {
       "id": "t-1",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Tips, explained in plain English",
-        "What you should actually know about tips",
-        "Tips: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What tips means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)",
-        "Skip the January money stress. Tips to build your holiday budget - KSL (KSL)"
-      ],
-      "sources": [
-        {
-          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN?oc=5",
-          "source": "WABI"
-        },
-        {
-          "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
-          "source": "WXYZ Channel 7"
-        },
-        {
-          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-          "source": "Farm and Dairy"
-        },
-        {
-          "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
-          "source": "KSL"
-        }
-      ]
-    },
-    {
-      "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
         "Holiday, explained in plain English",
@@ -98,16 +53,16 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "Here’s who you really need to tip this holiday season — and exactly how much - San Francisco Chronicle (San Francisco Chronicle)",
+        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
         "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)",
-        "Keep holiday spending under control with practical budgeting tips - Farm and Dairy (Farm and Dairy)"
+        "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo (Yahoo)",
+        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)"
       ],
       "sources": [
         {
-          "title": "Here’s who you really need to tip this holiday season — and exactly how much - San Francisco Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnliZXczN0JCamdxRUNySlNkUHVpOW9lcFIzZ3E4SlhvVUZkOEJULTZTRndIUGNsUjVQeVBuaWRuV1dQRkhlam53YWlxQjFvMEVnMjdhYkhCNFNZcktsTzdxZEpnb2x2VE9IdVFCNHdqcFAyNElqZnJ1QWxidFFGSTc3Q0gtNWVIaDJqdzZKRWZDRmRjWktDbExBS1I?oc=5",
-          "source": "San Francisco Chronicle"
+          "title": "Financial adviser shares holiday budgeting tips - WILX",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+          "source": "WILX"
         },
         {
           "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
@@ -115,14 +70,59 @@
           "source": "WABI"
         },
         {
+          "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
+          "source": "Yahoo"
+        },
+        {
           "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
           "source": "WXYZ Channel 7"
+        }
+      ]
+    },
+    {
+      "id": "t-2",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Tips, explained in plain English",
+        "What you should actually know about tips",
+        "Tips: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What tips means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
+        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
+        "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo (Yahoo)",
+        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)"
+      ],
+      "sources": [
+        {
+          "title": "Financial adviser shares holiday budgeting tips - WILX",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+          "source": "WILX"
         },
         {
-          "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-          "source": "Farm and Dairy"
+          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN?oc=5",
+          "source": "WABI"
+        },
+        {
+          "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
+          "source": "WXYZ Channel 7"
         }
       ]
     }
