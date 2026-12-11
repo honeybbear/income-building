@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T21:51:42Z",
+  "fetched_at": "2026-12-11T22:46:01Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,7 +9,11 @@
   "topics": [
     {
       "keyword": "money",
-      "mentions": 8
+      "mentions": 9
+    },
+    {
+      "keyword": "save",
+      "mentions": 6
     },
     {
       "keyword": "holiday",
@@ -17,79 +21,63 @@
     },
     {
       "keyword": "tips",
-      "mentions": 6
-    },
-    {
-      "keyword": "save",
       "mentions": 5
     },
     {
-      "keyword": "budgeting",
+      "keyword": "yahoo",
       "mentions": 4
     },
     {
-      "keyword": "finance",
-      "mentions": 3
-    },
-    {
-      "keyword": "savings",
-      "mentions": 3
-    },
-    {
-      "keyword": "yahoo",
-      "mentions": 3
-    },
-    {
-      "keyword": "million",
-      "mentions": 3
+      "keyword": "insurance",
+      "mentions": 4
     },
     {
       "keyword": "shares",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "budget",
+      "mentions": 4
+    },
+    {
+      "keyword": "principal",
       "mentions": 3
     },
     {
-      "keyword": "debt",
+      "keyword": "financial",
+      "mentions": 3
+    },
+    {
+      "keyword": "retirement",
+      "mentions": 3
+    },
+    {
+      "keyword": "finance",
       "mentions": 3
     }
   ],
   "questions": [],
   "discussion_highlights": [
     {
-      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "title": "What insurance claims say about Waymo safety",
       "source": "Hacker News",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "score": 129,
-      "comments": 104
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "score": 163,
+      "comments": 150
     }
   ],
   "news": [
     {
-      "title": "Personal Finance App Rocket Money Settles With FTC Over Inflated Savings Claims - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdmVtaVowTFZDMS1hUHhoMG44OVFTajlGenZiQXRQM1ZUZEsyeVhMTE9qT1dENXk3akJ3STdiNldqME4zcW5lcTlhOFROM01vQjc5QUp3UU1FS0tYMFlobEJiQXY5Zloxd3RwSjc5UmEzQ1ZtYjlrT1J1VkJwcEZkcGtVSWNEVEE0SG9LYlFOSUhxdzAtajlEZ3JVNnZWMVNOeVgxcHBGbHdkNS1BQ0xacXJFY2RERDJpbmxOelljM0lxRl9UUGJiSHdIODRfTml2Mll2cQ?oc=5",
-      "published": "Thu, 10 Dec 2026 21:39:58 GMT",
-      "source": "Forbes"
-    },
-    {
-      "title": "How to navigate crypto market turmoil: A guide for investors - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQjI4UmdnVjZUbFlVUXNZckhiWDZ4dllZdWdUbXhpajhaUXFSaVdpSTFXXzEtTG43Mm84TVZtb2ZSNlFfbE9mNWthWUxfSTZ4R1VaZFk4MHlTcFNaaDNiX2NhZmNrNlRCOUNOSWRjOUhsVlp1cEUtNnQtbHVqWi03TERmVkMzUk9RdXkwODc5eWdHTXhLVTBXS2FNRWFvTlR5d0wzSFlDcGszbWNPNzFieWpfMDhOejdJeWVKcWRldGdHcEx2NWJ2Rl9BYzVQamZr?oc=5",
-      "published": "Thu, 10 Dec 2026 15:42:09 GMT",
+      "title": "Principal Financial Group outage: Is your retirement money safe? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGpaMnd4bmhxNWFIMGVzYkRWMHlEY2ZaUm96T1V4OGpFVGpaUTNxR1ozTHIwdHhWV2trX3hSRlNYZDBoLVhxRzRyOG0tNlIwWDg1a3VTS3RzVENKR3VwV0VfR3Jmb1V6UXhNZnAzMmZIdlltMENDdWFtbjdLWlJRVnMzRV9BSkdKZkZVVGtjWWNDZm1Hck5TODF4NTJvRWFGdTNzRVBCbkg4UVRmd2EtSWZaRlhVbEVnXzRSY0lHbVg2T0JPNGhrVFpjdl9MQUFXRWRxSw?oc=5",
+      "published": "Fri, 11 Dec 2026 19:21:27 GMT",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXR3QzNvNEJ1Sm1UT0kzYWhZYWcwUlAyMllnTXBneHhEWDNlNHFRUnFHa0JXMW5UclNGaDhLRmNZWHBUVDAtMG5YWWREcXZ1SUU1bHZUTVBIcEtUSDBoWUxheW50OEFOajk5VFQwZ1J5dF9wUmY3b25aQTdOWXU4M0hSUdIBiAFBVV95cUxNQnJkZ0I2YlZmMUk5c0pvWlROa2N3MTlNNE1pMWdNY2xPdUxseTQydVVoTF9FX2ZRaDRTVy1FN3dfdkdMYkRMRDZ0QVpXNlV5d3BwTnpQc3l5aTJBZHZXeGViQ1NLR0dTSkZHZ1FseFBMMnp2cWhQU3Z6WFBHckhEQ1JTWUxyM2pw?oc=5",
-      "published": "Wed, 09 Dec 2026 19:01:20 GMT",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vbE5CaE1wTEY0endlRXJHSWV5YVZhVVo3cHkzaTdLSDJKTXlneHRvc1pJT25MNV9QYXJja1QwT2V5em9SNDVpdF9hc1FGbGl0QlhCS05PNVpXWGtaQU9lTkh1WXhUN0dTN2d5dVJmVkw2MUhDemI2TXF3SWFscVHSAYQBQVVfeXFMUFhSX09Lb2VrMENjNW9Cc0dCbHFsMThxSWZBRFVnU0JDMU5hRmtselEyeml2MEltZ0JjYUhFVjdlc3R1blNqZ2s0QUhIbVJDQ3dQN3hVV1d2aXQ0QWp4NkVCYU5DQnhTTEV6MGJmZC1tUHJ3NFF5ODh3S2R1amMyWjNxbk5H?oc=5",
+      "published": "Fri, 11 Dec 2026 14:42:29 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "‘I Make $300,000 a Year and Still Dropped My Health Insurance’ - The Cut",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aSERhcm1pTGVwUDRUMmQ3ZHotejhtTkswUDFXVHNmQkJ5Y2E4R2pCQkZLR205NVZ6cG9xbWp4dlNPbXlCSUkzdEFsTkNGc0REOTZ0RXc2S2t3NEJ0T1p3dkZLVDVsUjVqaHJRZGJfYjR3ZlppcWhSZnd2Yw?oc=5",
-      "published": "Thu, 10 Dec 2026 13:00:21 GMT",
-      "source": "The Cut"
     },
     {
       "title": "Labor Department changes alternative investment rule for 401(k)s - Morning Brew",
@@ -104,16 +92,28 @@
       "source": "Kiplinger"
     },
     {
-      "title": "How Many Americans Have a Net Worth of $5 Million or More? - Investopedia",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVHJMOWhWb2ZKYmdiYzFsR21aSUR2ZlRBbkdWUVZXSHNzSEZTT0lhRGJlUmk2N0pmUlBmVkNTdzJSWjZXS25QbUE1RGw0M1VCdVNqd1FTdGVpUFBqUHZuSVdUUXMzc3pKU3J6M2taNDZUSWFTbTc3X1JmSTc0RmdVNTRiZnlDT1N0Rm9Mb3I5RVF6TFZHZUx1cGgyTnZhZw?oc=5",
-      "published": "Mon, 07 Dec 2026 23:26:00 GMT",
-      "source": "Investopedia"
+      "title": "401(k) provider found 'suspicious activity'. A week later, $600B+ still offline - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeXdtVm9sV2NCMnFKT2FvdnlIbVRRSUtWbEp0S2h3a1M0T0l5R1hJWGJMQVQwTjRMTlRrMEVkX0J6cXZsbDVSamdMczBkbjY2aWJRR1NKLVhSMEJLVHByR0NDWXBnN2pVYWlpWmVfYm9KajRKWHVGYl9QTWd6NFJPclhhVnEzMXR2ejJTbkNObjBVcV9zRmdsMElDM2xQUQ?oc=5",
+      "published": "Fri, 11 Dec 2026 20:56:57 GMT",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "I needed a rug. I got a hilarious display of Gemini’s strengths and Claude’s weaknesses - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDVJU2VpUUJzdi1QWGtiSHFWRE1fek1vMVMtZDFzcm1OM0N3S055ZEVKeGhKbGpfUmNSRmdiUnN3VTN1V2p3dlluSlJPb0d4UnJmMlBRRTJvM2JEcnRfZHdkVDJqMS1EZW5GRm9Yak11M0FxUEUwZVA1dEFiWTh1c3BPWUl2MmJTX1o3cmxZcDc0SEtvckpuMHR1UFh3bDZHYUtEUThtcENySklmUm5IcW4wd2pIWEdlMkJwcFU2NnpHSTlyZnVtOWYzbWg2QQ?oc=5",
-      "published": "Thu, 10 Dec 2026 18:15:03 GMT",
-      "source": "The Globe and Mail"
+      "title": "‘I Make $300,000 a Year and Still Dropped My Health Insurance’ - The Cut",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aSERhcm1pTGVwUDRUMmQ3ZHotejhtTkswUDFXVHNmQkJ5Y2E4R2pCQkZLR205NVZ6cG9xbWp4dlNPbXlCSUkzdEFsTkNGc0REOTZ0RXc2S2t3NEJ0T1p3dkZLVDVsUjVqaHJRZGJfYjR3ZlppcWhSZnd2Yw?oc=5",
+      "published": "Thu, 10 Dec 2026 13:00:21 GMT",
+      "source": "The Cut"
+    },
+    {
+      "title": "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWRuVU1mQ2ZfUG1WUk5DQzlLdlJUNmxaOTczNTl4Mno4VTF6YVlGYXgtSkgtR3Y3c0RqTU1mQ0RfZ2U2T2V1Wm40M3pLRFh2Q2N4U3ZSNzhtemlfbHdlMDM3RUpNcEFtc1Nadnp2MEZjOHAzVnlMMldtNm5SWWNpZmc2STRydEU?oc=5",
+      "published": "Thu, 10 Dec 2026 14:15:00 GMT",
+      "source": "Kiplinger"
+    },
+    {
+      "title": "Is StubHub Legit? Buyer Protection, Fees and Ticket Risks - HowStuffWorks",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3ZlJlTjAyWXZrY3RqM3FUNE1ZLThLalBHRkpXZk9mbHRZRldEN1NwaENueHBxVDlqUUYyWk9UU2dWUTgxNmMxV3Y4MWo4WGhST0dRVTUwWFVwckZMTXB4NFNvYmhCTTkzLXVHOU1oQlBlUFJSNEtEUA?oc=5",
+      "published": "Fri, 11 Dec 2026 15:12:01 GMT",
+      "source": "HowStuffWorks"
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -128,10 +128,10 @@
       "source": "WABI"
     },
     {
-      "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
-      "published": "Thu, 10 Dec 2026 03:10:00 GMT",
-      "source": "Yahoo"
+      "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
+      "published": "Fri, 11 Dec 2026 10:30:42 GMT",
+      "source": "LiveNOW from FOX"
     },
     {
       "title": "What Is a Budget? How to Start and Why It Matters - NerdWallet",
@@ -142,41 +142,32 @@
     {
       "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
-      "published": "Tue, 08 Dec 2026 14:01:00 GMT",
+      "published": "Tue, 08 Dec 2026 16:38:07 GMT",
       "source": "WXYZ Channel 7"
     },
     {
-      "title": "Keep holiday spending under control with practical budgeting tips - Farm and Dairy",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnU0dmNkV2lxSUFVb2pTWE1zMzk3WldDcU8wMXZuQ2NCU2lmOE1YS3BEUkdPNS1QRmFhcF9JLWVZd1ZLNFhTN2p5YkVTd3Q1SkM0UUF6VGVPS1FaYzAyVC1XNzlTRnV6YTV5aUQxVDEwY0lpSTRPNzltT1RDa3kxQml6dzlvdk0tSUdrVDFEU0hnMk5VRWtMT2N4RzBQQlBBNFpHZF9yWGplN3RCWDFLWA?oc=5",
-      "published": "Fri, 27 Nov 2026 16:26:59 GMT",
-      "source": "Farm and Dairy"
+      "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
+      "published": "Thu, 10 Dec 2026 03:10:00 GMT",
+      "source": "Yahoo"
     },
     {
-      "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
-      "published": "Mon, 07 Dec 2026 19:29:21 GMT",
-      "source": "KSL"
+      "title": "6 ways to stretch your shopping budget this holiday season - Inman Real Estate News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2tPZkdEa3pmNnR1S2JySFcwTm9PeVJvYV9pUE1jTnF5YUNqSkZfb1QwdGV4YnREa252TGJsWEFpby15YmJQaWQ4MndrRGdEZC1RdkQ5T1FzRUV0M29NVlR4cEk4MGRxR0JlWW5ycUFYWWhrcXBmVTlBVTFna3ppNkh0Tm1Ob0E4N25Dc0Fibm9DMThGX3R3?oc=5",
+      "published": "Thu, 10 Dec 2026 22:20:27 GMT",
+      "source": "Inman Real Estate News"
     }
   ],
   "hn_stories": [
     {
-      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "score": 129,
-      "comments": 104,
+      "title": "What insurance claims say about Waymo safety",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "score": 163,
+      "comments": 150,
       "source": "Hacker News"
     }
   ],
-  "trending_searches": [
-    {
-      "term": "cost stock",
-      "source": "Google Trends US"
-    },
-    {
-      "term": "rh stock",
-      "source": "Google Trends US"
-    }
-  ],
+  "trending_searches": [],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
     "reddit r/financialindependence: HTTP Error 403: Blocked"

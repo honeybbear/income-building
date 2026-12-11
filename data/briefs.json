@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:51:42Z",
+  "generated_at": "2026-12-11T22:46:01Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -20,24 +20,57 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "Personal Finance App Rocket Money Settles With FTC Over Inflated Savings Claims - Forbes (Forbes)",
-        "Skip the January money stress. Tips to build your holiday budget - KSL (KSL)"
+        "Principal Financial Group outage: Is your retirement money safe? - Yahoo Finance (Yahoo Finance)",
+        "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger (Kiplinger)",
+        "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)"
       ],
       "sources": [
         {
-          "title": "Personal Finance App Rocket Money Settles With FTC Over Inflated Savings Claims - Forbes",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdmVtaVowTFZDMS1hUHhoMG44OVFTajlGenZiQXRQM1ZUZEsyeVhMTE9qT1dENXk3akJ3STdiNldqME4zcW5lcTlhOFROM01vQjc5QUp3UU1FS0tYMFlobEJiQXY5Zloxd3RwSjc5UmEzQ1ZtYjlrT1J1VkJwcEZkcGtVSWNEVEE0SG9LYlFOSUhxdzAtajlEZ3JVNnZWMVNOeVgxcHBGbHdkNS1BQ0xacXJFY2RERDJpbmxOelljM0lxRl9UUGJiSHdIODRfTml2Mll2cQ?oc=5",
-          "source": "Forbes"
+          "title": "Principal Financial Group outage: Is your retirement money safe? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGpaMnd4bmhxNWFIMGVzYkRWMHlEY2ZaUm96T1V4OGpFVGpaUTNxR1ozTHIwdHhWV2trX3hSRlNYZDBoLVhxRzRyOG0tNlIwWDg1a3VTS3RzVENKR3VwV0VfR3Jmb1V6UXhNZnAzMmZIdlltMENDdWFtbjdLWlJRVnMzRV9BSkdKZkZVVGtjWWNDZm1Hck5TODF4NTJvRWFGdTNzRVBCbkg4UVRmd2EtSWZaRlhVbEVnXzRSY0lHbVg2T0JPNGhrVFpjdl9MQUFXRWRxSw?oc=5",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Skip the January money stress. Tips to build your holiday budget - KSL",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakJEQUdWRmpaNmgxZG9felBjQWJyaGZvMUJyMXhRUjJYVjdIM1hERlNYNFZwaWtXdHpIeWp4TzBNeVhPQlpwVW1yYTIwek5NMTZwTmZsNlBDbmhyT084RnNibE1lM1hhX0pkRDZmeUU0S2xZcGZFWVd3Y3gzQU5tYk12SHhGR0RsYTh0b002STlaLXF4U1l4RERfc2lTU3lJLXc?oc=5",
-          "source": "KSL"
+          "title": "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWRuVU1mQ2ZfUG1WUk5DQzlLdlJUNmxaOTczNTl4Mno4VTF6YVlGYXgtSkgtR3Y3c0RqTU1mQ0RfZ2U2T2V1Wm40M3pLRFh2Q2N4U3ZSNzhtemlfbHdlMDM3RUpNcEFtc1Nadnp2MEZjOHAzVnlMMldtNm5SWWNpZmc2STRydEU?oc=5",
+          "source": "Kiplinger"
+        },
+        {
+          "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
+          "source": "LiveNOW from FOX"
         }
       ]
     },
     {
       "id": "t-1",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Save, explained in plain English",
+        "What you should actually know about save",
+        "Save: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What save means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger (Kiplinger)"
+      ],
+      "sources": [
+        {
+          "title": "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWRuVU1mQ2ZfUG1WUk5DQzlLdlJUNmxaOTczNTl4Mno4VTF6YVlGYXgtSkgtR3Y3c0RqTU1mQ0RfZ2U2T2V1Wm40M3pLRFh2Q2N4U3ZSNzhtemlfbHdlMDM3RUpNcEFtc1Nadnp2MEZjOHAzVnlMMldtNm5SWWNpZmc2STRydEU?oc=5",
+          "source": "Kiplinger"
+        }
+      ]
+    },
+    {
+      "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
         "Holiday, explained in plain English",
@@ -55,7 +88,7 @@
       "key_points": [
         "Financial adviser shares holiday budgeting tips - WILX (WILX)",
         "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo (Yahoo)",
+        "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)",
         "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)"
       ],
       "sources": [
@@ -70,54 +103,9 @@
           "source": "WABI"
         },
         {
-          "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
-          "source": "WXYZ Channel 7"
-        }
-      ]
-    },
-    {
-      "id": "t-2",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Tips, explained in plain English",
-        "What you should actually know about tips",
-        "Tips: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What tips means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo (Yahoo)",
-        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)"
-      ],
-      "sources": [
-        {
-          "title": "Financial adviser shares holiday budgeting tips - WILX",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-          "source": "WILX"
-        },
-        {
-          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN?oc=5",
-          "source": "WABI"
-        },
-        {
-          "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
-          "source": "Yahoo"
+          "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
+          "source": "LiveNOW from FOX"
         },
         {
           "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
