@@ -63,6 +63,7 @@ TOPICS = {
     "buy-now-pay-later-black-friday": ["debt", "budgeting"],
     "retirees-afraid-to-spend-playbook": ["retirement", "budgeting"],
     "costco-without-membership-playbook": ["saving", "budgeting"],
+    "home-insurance-renewal-playbook-2027": ["saving", "budgeting"],
 }
 
 
