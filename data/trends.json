@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T22:46:01Z",
+  "fetched_at": "2026-12-12T21:27:45Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -12,7 +12,7 @@
       "mentions": 9
     },
     {
-      "keyword": "save",
+      "keyword": "savings",
       "mentions": 6
     },
     {
@@ -20,50 +20,50 @@
       "mentions": 6
     },
     {
-      "keyword": "tips",
+      "keyword": "financial",
       "mentions": 5
     },
     {
-      "keyword": "yahoo",
-      "mentions": 4
-    },
-    {
-      "keyword": "insurance",
-      "mentions": 4
-    },
-    {
       "keyword": "shares",
-      "mentions": 4
+      "mentions": 5
+    },
+    {
+      "keyword": "tips",
+      "mentions": 5
     },
     {
       "keyword": "budget",
       "mentions": 4
     },
     {
-      "keyword": "principal",
-      "mentions": 3
-    },
-    {
-      "keyword": "financial",
-      "mentions": 3
-    },
-    {
       "keyword": "retirement",
       "mentions": 3
     },
     {
+      "keyword": "yahoo",
+      "mentions": 3
+    },
+    {
       "keyword": "finance",
+      "mentions": 3
+    },
+    {
+      "keyword": "budgeting",
+      "mentions": 3
+    },
+    {
+      "keyword": "shopping",
       "mentions": 3
     }
   ],
   "questions": [],
   "discussion_highlights": [
     {
-      "title": "What insurance claims say about Waymo safety",
+      "title": "Which UK city leaves you with the most money after rent?",
       "source": "Hacker News",
-      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-      "score": 163,
-      "comments": 150
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "score": 66,
+      "comments": 79
     }
   ],
   "news": [
@@ -74,28 +74,34 @@
       "source": "Yahoo Finance"
     },
     {
-      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vbE5CaE1wTEY0endlRXJHSWV5YVZhVVo3cHkzaTdLSDJKTXlneHRvc1pJT25MNV9QYXJja1QwT2V5em9SNDVpdF9hc1FGbGl0QlhCS05PNVpXWGtaQU9lTkh1WXhUN0dTN2d5dVJmVkw2MUhDemI2TXF3SWFscVHSAYQBQVVfeXFMUFhSX09Lb2VrMENjNW9Cc0dCbHFsMThxSWZBRFVnU0JDMU5hRmtselEyeml2MEltZ0JjYUhFVjdlc3R1blNqZ2s0QUhIbVJDQ3dQN3hVV1d2aXQ0QWp4NkVCYU5DQnhTTEV6MGJmZC1tUHJ3NFF5ODh3S2R1amMyWjNxbk5H?oc=5",
-      "published": "Fri, 11 Dec 2026 14:42:29 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Labor Department changes alternative investment rule for 401(k)s - Morning Brew",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGhMeUV4QnVrMWs3Wk52UkRkSzNoaEFkVWNkR0RFYzVlZVByYkplY3JZLVdOSl82TlJDREFQQ2ZNdGswYkpTd3ZNbUZCeHIyQ1phcW9XQkl0d3VyVE1XVXJaZXhRcFF3NGJRaXIxN21nbkJDRzc5ZUVQVEZDQmxYbWFSU0Qwak15cDJV?oc=5",
-      "published": "Wed, 09 Dec 2026 06:14:00 GMT",
-      "source": "Morning Brew"
-    },
-    {
-      "title": "Locked Out of Your Principal 401(k)? Take These 3 Steps Before Systems Come Back Online - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2JEbFd2UXU1eTlNM0owcmlrbFlPcTY3Ul9na00yUGdleldfZjVwemllYnFvTGhCRDZCNG5NQ3VaUUw4ZjJ5Uk9rQVpSeUNDa1V6cjU1YkpzLWJOS190blRmTUpSbWxOU1U4cHJnc05wVFpQOHcyWXlaWmlxUi1yem9OYWw4Umx1blc0S0Y2akxvNER1NnF4djN4YTNLaDdlSkRNNnExV2Y0NHlmQVNmRm1aQlZxNk9FaDFYUW0yN2U3c044NTF2WU9hcU43ZlVaLVJTX2lpc1JKQjg?oc=5",
-      "published": "Wed, 09 Dec 2026 19:30:24 GMT",
+      "title": "Don't Leave Money on the Table: 5 Valuable Financial Moves Hiding in Your Year-End Paperwork - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemRnN3Y0aEZLTnhicGltM3p0YXBQM0VpcFVSeVBLaGczTXZWcEJyZGdzSzRrdGk5aTNwdWh6bHJjQ3pfU1VtWXZVamtYVjF4X0I4c1Y2RHJiYUNrOXdkOWpmQS1VS2EtT1d3OEFyZWVwZDZ0WW00b3h2OVA3WkVXVmVyN3gxODRnQWlDMkNHNzJGTXQ4dzRkWHNB?oc=5",
+      "published": "Sat, 12 Dec 2026 12:00:00 GMT",
       "source": "Kiplinger"
     },
     {
-      "title": "401(k) provider found 'suspicious activity'. A week later, $600B+ still offline - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeXdtVm9sV2NCMnFKT2FvdnlIbVRRSUtWbEp0S2h3a1M0T0l5R1hJWGJMQVQwTjRMTlRrMEVkX0J6cXZsbDVSamdMczBkbjY2aWJRR1NKLVhSMEJLVHByR0NDWXBnN2pVYWlpWmVfYm9KajRKWHVGYl9QTWd6NFJPclhhVnEzMXR2ejJTbkNObjBVcV9zRmdsMElDM2xQUQ?oc=5",
-      "published": "Fri, 11 Dec 2026 20:56:57 GMT",
-      "source": "Yahoo Finance"
+      "title": "Top States Where Retirees Can Make Their Savings Last on a Limited Income - Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkpLR25LbEFlZktmQW84akR6dmhYZjNZVFRuYmhFZ28wbkp4ejVQYTlRZmJ6RllDSFhXdnNaTFA0V2pXT0FuR2xRUFFJOVcteFE2ZXUxTE92Z2NDamY3RlFiTTZIUXRyNXN3RzUyU205MFU1V09uMnhmVm5EeHhMbHBJRDFDYWNQTlRfcGRIVXE4R3BfLU9zSElZdDhzZ19rRjFmdGFYQWFDdWpJVkI0?oc=5",
+      "published": "Sat, 12 Dec 2026 20:05:00 GMT",
+      "source": "Investopedia"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5",
+      "published": "Fri, 11 Dec 2026 15:58:58 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Claude Personal Finance Is Easy to Use. Is It Worth It? - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTQ2X3pINGl1VzBobFAwT200dU9jTFpVRWxYanZZWWRzcFpzRVlTN0YxdlhfbVFleFA4cUZPNXlNQW01Tk5KaUpMMDVXMUJDVUFNLXBSbXlzM0FjNkpLZkROUlNLVlVrNVg0UFAzMy0yRzNfcE5PQXY3Y1FsTkQzOTJlOWdCel9nS0JLa0dEaDdHa2lfVG5TNmNvOGpkZ0loVDZGOEVnNUhnaWk0bFViVnYtaktlRkhVa0Z2dVFQVDBLTzZQYmdXUg?oc=5",
+      "published": "Sat, 12 Dec 2026 13:01:01 GMT",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Liz Weston: What to look at when considering retirement community entrance fee contracts - OregonLive.com",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnc4a2dGQ0Zhekl2T0pfejJTUzd6aVJ1R1ZZZHV3azRsQWFuRFpaZW1kY3VycmZQT3puQVAtbU5NVDNnYUpFb2xQMUEtMW5Sd0FDQ1dJaGxWY0I4M25HZi1QMk5MWXhyX1hRem1NSzczbzQweTZfSHE5b1pBY3VwTGNHR21Jb1ZReXBvMHVxRzNWZjZPdUhmWEdFc0U5RDBQdWxENTBsWDlQbVdTaFlRMEJJZjJfSFNtQ3JiSTd4RzY2RXJkTE5JamNqbkRmZnJGVWfSAeYBQVVfeXFMUEhmZ0RPQ2czTXUwRklHdEY5Y3duOTZDRlVTdzlhaHYyeVhVdGl6Q0tDY09wNDYySklfUE1RWFFaQW9OdTF3aUp3MlpySHdJcFVkS1hIdDFMNF9rcU9tNDBlYUtLNUVWX2xQZWNFNXBZQnprYzlmMTZwV3BQcFlrR3c1RXU2Z1NNVUljOExoT3FfcHpmSF9VOUstTmY5R0U3UFZaSUNhVkJuVkx5blI3dU1FRkloWllRdHJKc00zYS03S1lIOHJjYTFkVU9ZNWtYdmFGMG1kdFhwOE5vZXpwMS1TQmctOEE?oc=5",
+      "published": "Sat, 12 Dec 2026 15:00:00 GMT",
+      "source": "OregonLive.com"
     },
     {
       "title": "‘I Make $300,000 a Year and Still Dropped My Health Insurance’ - The Cut",
@@ -104,16 +110,10 @@
       "source": "The Cut"
     },
     {
-      "title": "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWRuVU1mQ2ZfUG1WUk5DQzlLdlJUNmxaOTczNTl4Mno4VTF6YVlGYXgtSkgtR3Y3c0RqTU1mQ0RfZ2U2T2V1Wm40M3pLRFh2Q2N4U3ZSNzhtemlfbHdlMDM3RUpNcEFtc1Nadnp2MEZjOHAzVnlMMldtNm5SWWNpZmc2STRydEU?oc=5",
-      "published": "Thu, 10 Dec 2026 14:15:00 GMT",
-      "source": "Kiplinger"
-    },
-    {
-      "title": "Is StubHub Legit? Buyer Protection, Fees and Ticket Risks - HowStuffWorks",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3ZlJlTjAyWXZrY3RqM3FUNE1ZLThLalBHRkpXZk9mbHRZRldEN1NwaENueHBxVDlqUUYyWk9UU2dWUTgxNmMxV3Y4MWo4WGhST0dRVTUwWFVwckZMTXB4NFNvYmhCTTkzLXVHOU1oQlBlUFJSNEtEUA?oc=5",
-      "published": "Fri, 11 Dec 2026 15:12:01 GMT",
-      "source": "HowStuffWorks"
+      "title": "He'll Open a 529 for His Granddaughter, and Everyone Warns Him a Grandparent's Account Will Wreck Her Financial Aid. That Was True Until 2024. The FAFSA No Longer Asks About It, Though About 200 Private Colleges Still Do - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNNW5jZTNuTmpNa1dzaGVic0RkQTJReFZqNWVyeTZFeDAwMWxWU0lMM2JHcjhhSWFBMlZqTjVIemNncmdzMEFDRExEUG40V0lid254M0V2UHFVTG5lYUxDVnB0YU02WEtLRHo5YlQ5Q3JwcnA1Ry11WTFtLXhVSjd1ODJDQ2xwTGtoSExXRFlCdHpTQWZpZGhSNG9ma19BZWppbXlUTzd6Q2pjdmRvSWNWR0pzaGduQmUySHJlb2xHaVJXTWtKOXlCbmlGUzB3VTY3dk9hUTZvVjI5VlRhNUw1WV90b0tnOFVUOHVrZFRwNnMydjNvTldyS0x0QUdSbTFvRS1mNjJfMzQwSzAtaWlIS3pPSHRoSFNka0lVSUxpelVaQjF6NEN6QkZ0dF90Mmp6ZXVGTmxvR1hEWE51emVzRENvM2pNR3lOUzVUNC1mVlR5dFhUaElNTl9vTVpzVXpY?oc=5",
+      "published": "Fri, 11 Dec 2026 17:16:00 GMT",
+      "source": "24/7 Wall St."
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -128,16 +128,16 @@
       "source": "WABI"
     },
     {
-      "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
-      "published": "Fri, 11 Dec 2026 10:30:42 GMT",
-      "source": "LiveNOW from FOX"
-    },
-    {
       "title": "What Is a Budget? How to Start and Why It Matters - NerdWallet",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PV0tya2lObWhzLXVzYjFJbmNZdC1vNjNsazZrVmQ5NFkzZndNaFRxejhqbGlSWkxsRWhxY3BfYXJSQzZ1eEFLQnRRdlAtTFVuOEJSMF9ZN196aTRiVkQ1TlpwNTVJS3Iz?oc=5",
       "published": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "NerdWallet"
+    },
+    {
+      "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
+      "published": "Fri, 11 Dec 2026 10:30:42 GMT",
+      "source": "LiveNOW from FOX"
     },
     {
       "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
@@ -160,10 +160,10 @@
   ],
   "hn_stories": [
     {
-      "title": "What insurance claims say about Waymo safety",
-      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-      "score": 163,
-      "comments": 150,
+      "title": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "score": 66,
+      "comments": 79,
       "source": "Hacker News"
     }
   ],

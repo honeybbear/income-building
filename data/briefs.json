@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:46:01Z",
+  "generated_at": "2026-12-12T21:27:45Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -21,8 +21,9 @@
       ],
       "key_points": [
         "Principal Financial Group outage: Is your retirement money safe? - Yahoo Finance (Yahoo Finance)",
-        "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger (Kiplinger)",
-        "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)"
+        "Don't Leave Money on the Table: 5 Valuable Financial Moves Hiding in Your Year-End Paperwork - Kiplinger (Kiplinger)",
+        "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)",
+        "Which UK city leaves you with the most money after rent? (Hacker News)"
       ],
       "sources": [
         {
@@ -31,14 +32,19 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWRuVU1mQ2ZfUG1WUk5DQzlLdlJUNmxaOTczNTl4Mno4VTF6YVlGYXgtSkgtR3Y3c0RqTU1mQ0RfZ2U2T2V1Wm40M3pLRFh2Q2N4U3ZSNzhtemlfbHdlMDM3RUpNcEFtc1Nadnp2MEZjOHAzVnlMMldtNm5SWWNpZmc2STRydEU?oc=5",
+          "title": "Don't Leave Money on the Table: 5 Valuable Financial Moves Hiding in Your Year-End Paperwork - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemRnN3Y0aEZLTnhicGltM3p0YXBQM0VpcFVSeVBLaGczTXZWcEJyZGdzSzRrdGk5aTNwdWh6bHJjQ3pfU1VtWXZVamtYVjF4X0I4c1Y2RHJiYUNrOXdkOWpmQS1VS2EtT1d3OEFyZWVwZDZ0WW00b3h2OVA3WkVXVmVyN3gxODRnQWlDMkNHNzJGTXQ4dzRkWHNB?oc=5",
           "source": "Kiplinger"
         },
         {
           "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
           "source": "LiveNOW from FOX"
+        },
+        {
+          "title": "Which UK city leaves you with the most money after rent?",
+          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+          "source": "Hacker News"
         }
       ]
     },
@@ -46,26 +52,26 @@
       "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
-        "Save, explained in plain English",
-        "What you should actually know about save",
-        "Save: the honest beginner's guide"
+        "Savings, explained in plain English",
+        "What you should actually know about savings",
+        "Savings: the honest beginner's guide"
       ],
       "angle": "Evergreen explainer on a topic people are actively reading about.",
       "outline": [
-        "What save means in plain English",
+        "What savings means in plain English",
         "Why it matters for your budget",
         "What the current discussion is saying",
         "Common mistakes",
         "Sensible next steps"
       ],
       "key_points": [
-        "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger (Kiplinger)"
+        "Top States Where Retirees Can Make Their Savings Last on a Limited Income - Investopedia (Investopedia)"
       ],
       "sources": [
         {
-          "title": "5 Home Insurance Moves That Could Save You Money in 2027 - Kiplinger",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWRuVU1mQ2ZfUG1WUk5DQzlLdlJUNmxaOTczNTl4Mno4VTF6YVlGYXgtSkgtR3Y3c0RqTU1mQ0RfZ2U2T2V1Wm40M3pLRFh2Q2N4U3ZSNzhtemlfbHdlMDM3RUpNcEFtc1Nadnp2MEZjOHAzVnlMMldtNm5SWWNpZmc2STRydEU?oc=5",
-          "source": "Kiplinger"
+          "title": "Top States Where Retirees Can Make Their Savings Last on a Limited Income - Investopedia",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkpLR25LbEFlZktmQW84akR6dmhYZjNZVFRuYmhFZ28wbkp4ejVQYTlRZmJ6RllDSFhXdnNaTFA0V2pXT0FuR2xRUFFJOVcteFE2ZXUxTE92Z2NDamY3RlFiTTZIUXRyNXN3RzUyU205MFU1V09uMnhmVm5EeHhMbHBJRDFDYWNQTlRfcGRIVXE4R3BfLU9zSElZdDhzZ19rRjFmdGFYQWFDdWpJVkI0?oc=5",
+          "source": "Investopedia"
         }
       ]
     },
