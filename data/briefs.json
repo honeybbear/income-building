@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:27:45Z",
+  "generated_at": "2026-12-13T20:47:31Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -20,31 +20,25 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "Principal Financial Group outage: Is your retirement money safe? - Yahoo Finance (Yahoo Finance)",
         "Don't Leave Money on the Table: 5 Valuable Financial Moves Hiding in Your Year-End Paperwork - Kiplinger (Kiplinger)",
-        "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)",
-        "Which UK city leaves you with the most money after rent? (Hacker News)"
+        "Mom Quietly Gave a $930,000 House Near the Ocean to One Son. Her Other Child, Who Sends Her $1,500 a Month, Found Out While Looking for Money for Dad's Care Home - 24/7 Wall St. (24/7 Wall St.)",
+        "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)"
       ],
       "sources": [
-        {
-          "title": "Principal Financial Group outage: Is your retirement money safe? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGpaMnd4bmhxNWFIMGVzYkRWMHlEY2ZaUm96T1V4OGpFVGpaUTNxR1ozTHIwdHhWV2trX3hSRlNYZDBoLVhxRzRyOG0tNlIwWDg1a3VTS3RzVENKR3VwV0VfR3Jmb1V6UXhNZnAzMmZIdlltMENDdWFtbjdLWlJRVnMzRV9BSkdKZkZVVGtjWWNDZm1Hck5TODF4NTJvRWFGdTNzRVBCbkg4UVRmd2EtSWZaRlhVbEVnXzRSY0lHbVg2T0JPNGhrVFpjdl9MQUFXRWRxSw?oc=5",
-          "source": "Yahoo Finance"
-        },
         {
           "title": "Don't Leave Money on the Table: 5 Valuable Financial Moves Hiding in Your Year-End Paperwork - Kiplinger",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemRnN3Y0aEZLTnhicGltM3p0YXBQM0VpcFVSeVBLaGczTXZWcEJyZGdzSzRrdGk5aTNwdWh6bHJjQ3pfU1VtWXZVamtYVjF4X0I4c1Y2RHJiYUNrOXdkOWpmQS1VS2EtT1d3OEFyZWVwZDZ0WW00b3h2OVA3WkVXVmVyN3gxODRnQWlDMkNHNzJGTXQ4dzRkWHNB?oc=5",
           "source": "Kiplinger"
         },
         {
+          "title": "Mom Quietly Gave a $930,000 House Near the Ocean to One Son. Her Other Child, Who Sends Her $1,500 a Month, Found Out While Looking for Money for Dad's Care Home - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNUlCRHl6emlWLUJZYVByYTdpeHFndnhEWWRrSlMzWWRPOXRVRTJwd3lSMFBhYjhQMTNDMVYyTjNYZWZmVjJybHVVZkpUTmwyVzhlTUk3N2tTYkJJdVNPSE5YTHhrNlZ0dzdWQnY0X2VBZlRTNzNYUHZ1a2R6Tjc2ckNMRDZRZHBPYld1TTJvdG1IRmp4czlCb2c3WG8xM2tuZVJacVZkWnQza01yenB6cnZBc1NBOEhNaTdjd21nRS04T1ZpLVZlUkozUWJFclk1alNFRVVEZk1QU3ZHLVNmZ08yanZYY3UxT2JkNUIxYXJaVHp3U1Y1THE2RmJKMEdSdWtNNjJBbVdxN212QU5Xc0RNZmhOa2RBNUFMYVlMeU9JMkNTemd2emFsdlE?oc=5",
+          "source": "24/7 Wall St."
+        },
+        {
           "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
           "source": "LiveNOW from FOX"
-        },
-        {
-          "title": "Which UK city leaves you with the most money after rent?",
-          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-          "source": "Hacker News"
         }
       ]
     },
@@ -52,26 +46,44 @@
       "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
-        "Savings, explained in plain English",
-        "What you should actually know about savings",
-        "Savings: the honest beginner's guide"
+        "Tips, explained in plain English",
+        "What you should actually know about tips",
+        "Tips: the honest beginner's guide"
       ],
       "angle": "Evergreen explainer on a topic people are actively reading about.",
       "outline": [
-        "What savings means in plain English",
+        "What tips means in plain English",
         "Why it matters for your budget",
         "What the current discussion is saying",
         "Common mistakes",
         "Sensible next steps"
       ],
       "key_points": [
-        "Top States Where Retirees Can Make Their Savings Last on a Limited Income - Investopedia (Investopedia)"
+        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
+        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
+        "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)",
+        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
       ],
       "sources": [
         {
-          "title": "Top States Where Retirees Can Make Their Savings Last on a Limited Income - Investopedia",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkpLR25LbEFlZktmQW84akR6dmhYZjNZVFRuYmhFZ28wbkp4ejVQYTlRZmJ6RllDSFhXdnNaTFA0V2pXT0FuR2xRUFFJOVcteFE2ZXUxTE92Z2NDamY3RlFiTTZIUXRyNXN3RzUyU205MFU1V09uMnhmVm5EeHhMbHBJRDFDYWNQTlRfcGRIVXE4R3BfLU9zSElZdDhzZ19rRjFmdGFYQWFDdWpJVkI0?oc=5",
-          "source": "Investopedia"
+          "title": "Financial adviser shares holiday budgeting tips - WILX",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+          "source": "WILX"
+        },
+        {
+          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN?oc=5",
+          "source": "WABI"
+        },
+        {
+          "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
+          "source": "LiveNOW from FOX"
+        },
+        {
+          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+          "source": "WBBJ-TV"
         }
       ]
     },
@@ -95,7 +107,7 @@
         "Financial adviser shares holiday budgeting tips - WILX (WILX)",
         "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
         "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX (LiveNOW from FOX)",
-        "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7 (WXYZ Channel 7)"
+        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
       ],
       "sources": [
         {
@@ -114,9 +126,9 @@
           "source": "LiveNOW from FOX"
         },
         {
-          "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
-          "source": "WXYZ Channel 7"
+          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+          "source": "WBBJ-TV"
         }
       ]
     }
