@@ -64,6 +64,7 @@ TOPICS = {
     "retirees-afraid-to-spend-playbook": ["retirement", "budgeting"],
     "costco-without-membership-playbook": ["saving", "budgeting"],
     "home-insurance-renewal-playbook-2027": ["saving", "budgeting"],
+    "grandparent-529-fafsa-playbook": ["saving", "family"],
 }
 
 
