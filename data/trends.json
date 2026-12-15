@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T20:47:31Z",
+  "fetched_at": "2026-12-15T00:15:52Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -8,16 +8,28 @@
   ],
   "topics": [
     {
+      "keyword": "holiday",
+      "mentions": 9
+    },
+    {
       "keyword": "money",
-      "mentions": 11
+      "mentions": 8
     },
     {
       "keyword": "tips",
       "mentions": 7
     },
     {
-      "keyword": "holiday",
-      "mentions": 6
+      "keyword": "finance",
+      "mentions": 5
+    },
+    {
+      "keyword": "com",
+      "mentions": 5
+    },
+    {
+      "keyword": "financial",
+      "mentions": 4
     },
     {
       "keyword": "shares",
@@ -28,36 +40,39 @@
       "mentions": 4
     },
     {
-      "keyword": "financial",
-      "mentions": 3
-    },
-    {
-      "keyword": "savings",
-      "mentions": 3
-    },
-    {
-      "keyword": "budget",
-      "mentions": 3
-    },
-    {
       "keyword": "saving",
+      "mentions": 4
+    },
+    {
+      "keyword": "yahoo",
       "mentions": 3
     },
     {
-      "keyword": "nerdwallet",
+      "keyword": "personal",
       "mentions": 3
     },
     {
-      "keyword": "save",
+      "keyword": "spending",
       "mentions": 3
-    },
-    {
-      "keyword": "year",
-      "mentions": 2
     }
   ],
   "questions": [],
-  "discussion_highlights": [],
+  "discussion_highlights": [
+    {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "source": "Hacker News",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "score": 89,
+      "comments": 14
+    },
+    {
+      "title": "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
+      "source": "Hacker News",
+      "url": "https://ieeexplore.ieee.org/document/11839121",
+      "score": 27,
+      "comments": 8
+    }
+  ],
   "news": [
     {
       "title": "Don't Leave Money on the Table: 5 Valuable Financial Moves Hiding in Your Year-End Paperwork - Kiplinger",
@@ -66,22 +81,22 @@
       "source": "Kiplinger"
     },
     {
-      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vbE5CaE1wTEY0endlRXJHSWV5YVZhVVo3cHkzaTdLSDJKTXlneHRvc1pJT25MNV9QYXJja1QwT2V5em9SNDVpdF9hc1FGbGl0QlhCS05PNVpXWGtaQU9lTkh1WXhUN0dTN2d5dVJmVkw2MUhDemI2TXF3SWFscVHSAYQBQVVfeXFMUFhSX09Lb2VrMENjNW9Cc0dCbHFsMThxSWZBRFVnU0JDMU5hRmtselEyeml2MEltZ0JjYUhFVjdlc3R1blNqZ2s0QUhIbVJDQ3dQN3hVV1d2aXQ0QWp4NkVCYU5DQnhTTEV6MGJmZC1tUHJ3NFF5ODh3S2R1amMyWjNxbk5H?oc=5",
-      "published": "Fri, 11 Dec 2026 14:42:29 GMT",
+      "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12U0hBYmRIcUlyakc5ZEtiU3VwRFlVd05KTUtvSk9fLUNEYmgwLTF6VEtXdXhVSk5NTkVra09vaU9sbkN0ZW8xRTRqMUEzQlNzaTg5c1FLaW5QelZ4UURqY0doRjN4OVFGRWfSAW9BVV95cUxPUkRHUW9WV2IyVWsybU5iRFJ6V3pfNEtCa0xENTQ4NUsxLTJoY2RfTXFZNWdyLTFHSC1kQVE4a0JWcUpCU0Z5eDYyMzNmMGgtRzRzRmdGdHVUb25uRVl6bVViV2xta0pQUU1naWt6anc?oc=5",
+      "published": "Mon, 14 Dec 2026 16:02:55 GMT",
       "source": "CNBC"
     },
     {
-      "title": "Here's how much new retirees can safely withdraw from savings next year - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbzlER1BBUlh1TF9qenotRld0YXUwcGc0V3NGRXJ1NTVyTkpuOXMwQWtvZFlWUVhLcm80TENLZEZadG1ZTHFsLTAxVlRjOS1xeHhIRy1nU2VLWTRGVzl2c29EbFdTSzd1U09Bb001QkhzRFV6cm9FN21Xc0FmWjRFckJPTzRVSVU0NVBPa1lUdk1tcHZUYUpJRG9pOWsxcWo2Zmw1NEV0WnQ5aWwzcWh2S19FTHc2bkZLTWZPVmYxNVRiSFdZdGc?oc=5",
-      "published": "Sat, 12 Dec 2026 14:35:26 GMT",
+      "title": "Principal Financial Group outage: Is your retirement money safe? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGpaMnd4bmhxNWFIMGVzYkRWMHlEY2ZaUm96T1V4OGpFVGpaUTNxR1ozTHIwdHhWV2trX3hSRlNYZDBoLVhxRzRyOG0tNlIwWDg1a3VTS3RzVENKR3VwV0VfR3Jmb1V6UXhNZnAzMmZIdlltMENDdWFtbjdLWlJRVnMzRV9BSkdKZkZVVGtjWWNDZm1Hck5TODF4NTJvRWFGdTNzRVBCbkg4UVRmd2EtSWZaRlhVbEVnXzRSY0lHbVg2T0JPNGhrVFpjdl9MQUFXRWRxSw?oc=5",
+      "published": "Mon, 14 Dec 2026 21:25:23 GMT",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Bond funds keep losing value. Do they still belong in your 401(k)? - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlJnWkM4bjl0OXNOWjlCV3FNTkNZcTlKeG5qa1JZNUZabEo3ZEIyZWZ5ZGVmTE9VUzZwdmNtWTNjWng3WVlQLWZESHc2RGFTM1E4TDVWLUFaeDFob2NFMWNVbHNway1udWV1dTZneWtuRmRWdHFRNHJsby0yY0pCSmxnbHhSRTdxell6c2d3QjJHSGdCbG1VT2pyOTlUZUthZmF1UEoyRFlERXU5M3ozaXdHYk1wQzg?oc=5",
-      "published": "Sun, 13 Dec 2026 10:05:00 GMT",
-      "source": "USA Today"
+      "title": "Claude Personal Finance Is Easy to Use. Is It Worth It? - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FNOE5hdjVGMm9IWWtEY1JSWU5DX1BDNzA3TzhhUlZ1UEIxUm5XeE5scW5mUjctb00wNG9zMkt0a2Y2Q09MUHBtUXl0Nmdsb0JLQlpyekUwOUF2d1l1Y2E3aWlBNVp6ZHhWNmVzWC1kNkFvVGlwc3RzUEE0R3lrdndVN1dramY1SFZfaDlTRlVZanA1NjEtUDNYSVNxVmRjbHlkZzZXUkphSlE?oc=5",
+      "published": "Sat, 12 Dec 2026 13:01:01 GMT",
+      "source": "Bloomberg.com"
     },
     {
       "title": "Spend your FSA cash on these surprisingly eligible expenses before your funds disappear - San Francisco Chronicle",
@@ -90,22 +105,28 @@
       "source": "San Francisco Chronicle"
     },
     {
-      "title": "Liz Weston: How will our home’s tax basis be affected after insurance wildfire payout? - OregonLive.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeFQwYWJoSmFsUFZnR2p0Q3ROa0tIYWV4YXZ0end0UXZhZ0l3MnZlcEI1NklPYmw4dE1EZmkzYWZxRUR5N1ZZTElHS09Jc1FJUF9YbERmUHM1MFo2X2ZsOUhGMUM2YlpyWGNaWnVLS0FWdm5XNlBDM21VT1RsM28yU0phd3E1QWtkSWpBNDNHZ0NRZ3dyVHBHQ1pkdy1Bd29nNUpCa3UzWTdmS2JkNVpNczJZSGV1WGZhckpTZWU4MmNqb3M3UkR0YlBZWjjSAeABQVVfeXFMT1VQaU1JWjBkTF9PampIQ2xzTnZTNG1TTno0VVF3RkU3RGxqTm9qcko1bUk1bFNocHlDWDFHQ2czdnE5b2hDanVyTFQwZHlaVjIzelVqWTdRNjMwMEdzQ29fSmtGNXd3VGZTNG9WNmlQdlNlS1VZZ08zQ0w3c3k1YURDNC0zZVMzczB5a01lYXRTRjBSSTZBREN4aGdzcmJ0aE9IOWUwQ1BpUGJlRDVXM09GRFpvUTR0WnJwMjNMaXFxbmhTRzNGR1cyeUwwNkQ0VTAxNTRKVTRWVDNxVXNxNFg?oc=5",
-      "published": "Sun, 13 Dec 2026 15:00:00 GMT",
+      "title": "All the Key Personal Finance Numbers for 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2hCcXlLQUJ3X3NISHJpV3JFYXFodnhzQ2ljZW1kdk91R21QemQtdXE4RWh3bUFDZDUya1lYQUZpZm5hYS1zdVdKWkl0V3MtYzZrOFVqeHh1RDVGSDNSTG9VSkVLRDRKQ3N1R0FHWnIzUnN6QlRBdFJReU5qYlNrRHRJSW9wYmFxWkFhcUNWSzN4Zw?oc=5",
+      "published": "Mon, 14 Dec 2026 20:31:02 GMT",
+      "source": "The Motley Fool"
+    },
+    {
+      "title": "Editorial: Tam District personal finance class an opportunity for public-private partnership - Marin Independent Journal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOC1Sc3ctZnQzT19fc0pmM3otMko4dmxLTEttdFotRWZyTTUwRXVqODRKRS1xQmlJMmlkUXB5WW9fSFhiMTZIRDA0RmlRVTlQeF9tc0JyS3RFczV2cS1OcWVXUmo4MHpMOWVmTnlDdE5FeXdySk9RMFJjdXJzaEZzR3oxbnZGWTlwRnc0bGpmeDVNUnc2c2tqSjhvS3kxTVVZWENwMGltYmxhWlh5WGFNOENseWtZb3p3eE5nX3JUZ0llUzBlcUE?oc=5",
+      "published": "Mon, 14 Dec 2026 21:00:11 GMT",
+      "source": "Marin Independent Journal"
+    },
+    {
+      "title": "Liz Weston: What to look at when considering retirement community entrance fee contracts - OregonLive.com",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnc4a2dGQ0Zhekl2T0pfejJTUzd6aVJ1R1ZZZHV3azRsQWFuRFpaZW1kY3VycmZQT3puQVAtbU5NVDNnYUpFb2xQMUEtMW5Sd0FDQ1dJaGxWY0I4M25HZi1QMk5MWXhyX1hRem1NSzczbzQweTZfSHE5b1pBY3VwTGNHR21Jb1ZReXBvMHVxRzNWZjZPdUhmWEdFc0U5RDBQdWxENTBsWDlQbVdTaFlRMEJJZjJfSFNtQ3JiSTd4RzY2RXJkTE5JamNqbkRmZnJGVWfSAeYBQVVfeXFMUEhmZ0RPQ2czTXUwRklHdEY5Y3duOTZDRlVTdzlhaHYyeVhVdGl6Q0tDY09wNDYySklfUE1RWFFaQW9OdTF3aUp3MlpySHdJcFVkS1hIdDFMNF9rcU9tNDBlYUtLNUVWX2xQZWNFNXBZQnprYzlmMTZwV3BQcFlrR3c1RXU2Z1NNVUljOExoT3FfcHpmSF9VOUstTmY5R0U3UFZaSUNhVkJuVkx5blI3dU1FRkloWllRdHJKc00zYS03S1lIOHJjYTFkVU9ZNWtYdmFGMG1kdFhwOE5vZXpwMS1TQmctOEE?oc=5",
+      "published": "Sat, 12 Dec 2026 15:00:00 GMT",
       "source": "OregonLive.com"
     },
     {
-      "title": "The IRA Mistakes You Can’t Always Undo - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDBxUUpYcnFwTVE2M1o4MjJhTzBIaUxaa2YxTEFoNmM1OE5WTTZETjJEYzRCdWhCMnRNX3hhaVcwSjRGUVlMX3N5bHhiUTZvVm9MVEF1Zm9yb1N4V2RpOUM4T2tNQ2w3YXVkY0M4eFNxMkZlSUlMUzhxUFZ4STI3UkZlam8?oc=5",
-      "published": "Sun, 13 Dec 2026 15:00:00 GMT",
-      "source": "Morningstar"
-    },
-    {
-      "title": "Mom Quietly Gave a $930,000 House Near the Ocean to One Son. Her Other Child, Who Sends Her $1,500 a Month, Found Out While Looking for Money for Dad's Care Home - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNUlCRHl6emlWLUJZYVByYTdpeHFndnhEWWRrSlMzWWRPOXRVRTJwd3lSMFBhYjhQMTNDMVYyTjNYZWZmVjJybHVVZkpUTmwyVzhlTUk3N2tTYkJJdVNPSE5YTHhrNlZ0dzdWQnY0X2VBZlRTNzNYUHZ1a2R6Tjc2ckNMRDZRZHBPYld1TTJvdG1IRmp4czlCb2c3WG8xM2tuZVJacVZkWnQza01yenB6cnZBc1NBOEhNaTdjd21nRS04T1ZpLVZlUkozUWJFclk1alNFRVVEZk1QU3ZHLVNmZ08yanZYY3UxT2JkNUIxYXJaVHp3U1Y1THE2RmJKMEdSdWtNNjJBbVdxN212QU5Xc0RNZmhOa2RBNUFMYVlMeU9JMkNTemd2emFsdlE?oc=5",
-      "published": "Sun, 13 Dec 2026 08:22:00 GMT",
-      "source": "24/7 Wall St."
+      "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS17.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
+      "published": "Mon, 14 Dec 2026 17:27:32 GMT",
+      "source": "CBS17.com"
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -114,16 +135,16 @@
       "source": "WILX"
     },
     {
+      "title": "Smart ways to stretch your holiday budget - WCPO 9 News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0t6Z0otWUVySXMtcV9SdGhHSHZrMF9paE1uR2hmcDdUZFlHbGVhVVhDMFVCYWtTQThub1ZVX3pRRE5JRjJ1dm5iTWg3Q0w4emg5dXhLS2Z2RTYwVWhXUnA3bUxTLVlsOTAxNFIyVjVCQ3dFSHktUFhpQlhqVnVwdGthQ1RIa1VlbTBRQjVCdVF3cmc?oc=5",
+      "published": "Mon, 14 Dec 2026 13:43:00 GMT",
+      "source": "WCPO 9 News"
+    },
+    {
       "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN?oc=5",
       "published": "Tue, 08 Dec 2026 20:15:00 GMT",
       "source": "WABI"
-    },
-    {
-      "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
-      "published": "Fri, 11 Dec 2026 10:30:42 GMT",
-      "source": "LiveNOW from FOX"
     },
     {
       "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
@@ -132,25 +153,34 @@
       "source": "WBBJ-TV"
     },
     {
+      "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
+      "published": "Fri, 11 Dec 2026 10:30:42 GMT",
+      "source": "LiveNOW from FOX"
+    },
+    {
       "title": "Holiday shopping on a budget: Metro Detroiters share tips to avoid debt - WXYZ Channel 7",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE5GZHJIdzhHTGkxRV9DdFhBVTJ1X0VTbmJoSlVSeFp4NHRFRm5IeWl4eFp0c1I5TlBXd19JMXhtMlpDRTBnRUlULTRuUUg0MDlxMUxMaHBNNzhEb2gwNXFuaS1YaXBjRmtTMzhMWUQzUWNTVUV4SlViVzNYWW96a3RJdUkzcjlCMlNWNUdYMm1RY3RXYUczZktBTVo?oc=5",
       "published": "Tue, 08 Dec 2026 16:38:07 GMT",
       "source": "WXYZ Channel 7"
-    },
-    {
-      "title": "Nerdwallet shares budgeting tips for managing holiday expenses - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSC1DTkwzMlBsNUprV0dIY2RMV28wVVQ1cXY3LWZjMVBMOUVfZUoxMG42Yk94dmZlM2x6TmNlY0JGSGpEajU3eVpZaVpDVmFPSUo1eHA2Sm5QdFd6bXJYd2xLdV9EaElUMzJrTEdueThZbUhkTEc3azBDbVg1SkxZQzZPTU9XWjByYW9VbkY3cVBnOXdh?oc=5",
-      "published": "Thu, 10 Dec 2026 03:10:00 GMT",
-      "source": "Yahoo"
-    },
-    {
-      "title": "What Is a Budget? How to Start and Why It Matters - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PV0tya2lObWhzLXVzYjFJbmNZdC1vNjNsazZrVmQ5NFkzZndNaFRxejhqbGlSWkxsRWhxY3BfYXJSQzZ1eEFLQnRRdlAtTFVuOEJSMF9ZN196aTRiVkQ1TlpwNTVJS3Iz?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "NerdWallet"
     }
   ],
-  "hn_stories": [],
+  "hn_stories": [
+    {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "score": 89,
+      "comments": 14,
+      "source": "Hacker News"
+    },
+    {
+      "title": "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
+      "url": "https://ieeexplore.ieee.org/document/11839121",
+      "score": 27,
+      "comments": 8,
+      "source": "Hacker News"
+    }
+  ],
   "trending_searches": [],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
