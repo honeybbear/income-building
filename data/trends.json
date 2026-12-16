@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T01:50:10Z",
+  "fetched_at": "2026-12-16T16:37:50Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,38 +9,42 @@
   "topics": [
     {
       "keyword": "holiday",
-      "mentions": 9
+      "mentions": 8
     },
     {
       "keyword": "tips",
-      "mentions": 9
+      "mentions": 7
     },
     {
       "keyword": "money",
-      "mentions": 5
+      "mentions": 6
     },
     {
       "keyword": "budgeting",
       "mentions": 5
     },
     {
-      "keyword": "spending",
+      "keyword": "gen",
       "mentions": 4
+    },
+    {
+      "keyword": "save",
+      "mentions": 3
+    },
+    {
+      "keyword": "year",
+      "mentions": 3
+    },
+    {
+      "keyword": "financial",
+      "mentions": 3
     },
     {
       "keyword": "savings",
-      "mentions": 4
-    },
-    {
-      "keyword": "yahoo",
       "mentions": 3
     },
     {
-      "keyword": "finance",
-      "mentions": 3
-    },
-    {
-      "keyword": "more",
+      "keyword": "budget",
       "mentions": 3
     },
     {
@@ -48,16 +52,20 @@
       "mentions": 3
     },
     {
-      "keyword": "season",
-      "mentions": 3
-    },
-    {
-      "keyword": "saving",
-      "mentions": 3
+      "keyword": "end",
+      "mentions": 2
     }
   ],
   "questions": [],
-  "discussion_highlights": [],
+  "discussion_highlights": [
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "source": "Hacker News",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 396,
+      "comments": 244
+    }
+  ],
   "news": [
     {
       "title": "Half of retirees say they didn't save enough: 5 things that caught them off guard - Yahoo Finance",
@@ -66,40 +74,28 @@
       "source": "Yahoo Finance"
     },
     {
-      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW5rUGt0WkcyWmVFTDExX0gyR0xLbGhGR1VPSnA4ZFE0QlI1eGxIaVhxY2JZa291SXV3NUpLVUlqMHA1cFlLVDEwSWVRTnRGR2RhRzRKOG55RDRFN2U4R1YwMXpEQ25URlhtQ2NJN0JUdkl1OHZ1LWdSU0dkZDhDZkNHc2hjN2UtMVp3QjJ1MNIBlAFBVV95cUxPMUtFNFpVNlc5dUYxMTBxTXp1aWdGZlNjd3REWm9Zb2ZrOHk5bjhHcFplcGZROEVzR1pXS3FuV01TQmU4dUdyTWczZ2FJN0xRMk1fVlFudFVMd0lxMlBvS0VGWlFGR21EcWJsOUlNajJ6ODNXV0RaZXZqRmZ1YjNTN1NLbXZlQ1dmeUVESnIzU09fTm1o?oc=5",
-      "published": "Tue, 15 Dec 2026 13:42:48 GMT",
+      "title": "6 year-end financial moves for a more successful 2027 - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQkVXX2dIRE1iNGU4OUNrMnREU3o1LTEtUmhoemdadEtXcl9ORGNQd0w0TWpHRFItZ0lvUHd3ejEzYTl2clZkZFpFWk1ONUh4LU5Ob1JLamVycV9leFRRVjkzZU9yb0NpTXNyUnBSbV9HSHh6WFlJcWhhQWlDWDFWRXJuajRYbTA?oc=5",
+      "published": "Wed, 16 Dec 2026 16:02:24 GMT",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPaUQzWnVuS2RCWW5jQVlBOV95Zkh5clZ0azNmMjhKTkZMUnJfNzNtblc2alVvUDZrbVVQd3pMTUF4SmpHcTZhWnlpMkdWRWtYallXaUVqcU11d3FINGJ3ekNmOWZBM2dUc2t6Y01nZUdYa0J5MEt4UkxtcGnSAYIBQVVfeXFMT09DYUVtVENXaGJQZE9TbF9NNXppaGlYNUtjYUJQVXFUQ0hhZUxzUVRTVUU2M3F1QTE4S0Nmb185Zk9EMXZlTTk3UzZUd2pnbWFZR1ZLb2NXdEw1NDF4aUQ3bUZ4VzVrUDJCWkJKZlhyTWZSZDhvQ0ZyY3BsU1RralZpdw?oc=5",
+      "published": "Tue, 15 Dec 2026 19:13:23 GMT",
       "source": "CNBC"
     },
     {
-      "title": "He Never Earned More Than $11 an Hour at a New Jersey Glass Mill, Bought His Clothes at Thrift Shops and Didn't Own a Phone or a TV. At 78, He Gave $2 Million to Two Local Schools - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQaFJ3VWo1Z1VFYmEzN0tLblZnLTRyb3JYd3VPU3FMVjcxc2otQ29iOE5sSS0yRW4tRlhwSHVsX3hqSmVUWlhua0VqSzlUNEdQOVRuTUVpMVZOZDlWUnJRM3MyVE93NjExdUcyeGdoT0R6ZXU1ZnJzS05MUnlaNEZXVUhjSjlxRnAxcDJFVVQxamlJVzlZci1seUFaWnBiVmUyVU54aDNveUxGNjZvWEd3Vi0tOXdFNEFtenlJQlhkOWl5OXh2cGZzYjc3V3VRZU9rQXpDYU96NUdhWFRSc0x3LVBweUc1cTAwZEhuVXpoRVhabEp6QUNlcldBSk5iNUlUeDhaaVI0cV9yMFZwdnpBNXFwZExmLWZwcTltU1ltT2RpbTVEZUpLaUhDUkxGY2d0NGlWYlUtZ2JYbnkxR2FyUk1vZHA3ZWM?oc=5",
-      "published": "Tue, 15 Dec 2026 19:06:00 GMT",
-      "source": "24/7 Wall St."
+      "title": "Mapped: How Much You Need to Retire Comfortably in Each State - Visual Capitalist",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjNWV0dUaWloNE1rQ0JrUm1idUpSNVlIVEVGeEp3YVAtSHRmMGJ0MWpUQkpkTFpyZWl6d0NCb2N5MVZnQ1ltbVR4RWFuQTFoWHBvTnVKM0FWdHZ3N0lzZ19tbmh2bkh3WVAzMDBPX3dHVUNVckV1dnF2eVJ6czJXZjUxMXhPLTQ2TWt1WHVaRElFdkFSandvekpB?oc=5",
+      "published": "Wed, 16 Dec 2026 12:57:10 GMT",
+      "source": "Visual Capitalist"
     },
     {
-      "title": "Claude Personal Finance Is Easy to Use. Is It Worth It? - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FNOE5hdjVGMm9IWWtEY1JSWU5DX1BDNzA3TzhhUlZ1UEIxUm5XeE5scW5mUjctb00wNG9zMkt0a2Y2Q09MUHBtUXl0Nmdsb0JLQlpyekUwOUF2d1l1Y2E3aWlBNVp6ZHhWNmVzWC1kNkFvVGlwc3RzUEE0R3lrdndVN1dramY1SFZfaDlTRlVZanA1NjEtUDNYSVNxVmRjbHlkZzZXUkphSlE?oc=5",
-      "published": "Sat, 12 Dec 2026 13:01:01 GMT",
-      "source": "Bloomberg.com"
-    },
-    {
-      "title": "Spend your FSA cash on these surprisingly eligible expenses before your funds disappear - San Francisco Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2kxSHZaYVdfQjRtamlIWk9BN0swSF8wWVZUUjh4YXRyNnNVMlhjaTdhRWNEMHo3YUZQNXRNeE9WMHBsYkFNdTJuSHlZT3pSMmNySmJURXlyRzI2QVhrRll6cHlwbll3ME4zSm9lYnhwUGtUVWw3dU41Sm1sNHVCSXZSaEhVM182bVdTZlFaZE5Xc1JIVVN0YUMtSFY?oc=5",
-      "published": "Sun, 13 Dec 2026 12:06:58 GMT",
-      "source": "San Francisco Chronicle"
-    },
-    {
-      "title": "All the Key Personal Finance Numbers for 2027 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2hCcXlLQUJ3X3NISHJpV3JFYXFodnhzQ2ljZW1kdk91R21QemQtdXE4RWh3bUFDZDUya1lYQUZpZm5hYS1zdVdKWkl0V3MtYzZrOFVqeHh1RDVGSDNSTG9VSkVLRDRKQ3N1R0FHWnIzUnN6QlRBdFJReU5qYlNrRHRJSW9wYmFxWkFhcUNWSzN4Zw?oc=5",
-      "published": "Mon, 14 Dec 2026 20:31:02 GMT",
-      "source": "The Motley Fool"
-    },
-    {
-      "title": "The Top Places You Got More for Your Money in 2026 - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlJkb2pwaWpjQjZZRTdjMEQzUGNKSmROS2VkejFGcVJITEhFTm5fcl9WNllGMFlRYlBtVExYQzJfNWtaLVRMLWlmOTBaMUlMdlduQU10eTFld0U3cjU3X0I4QlB5QTdwRnRLZmhPNmxncVVxM1F4UGFVb3AycExzX1BJcjRnamdyZGN1b21IckZ0MXZ4TFhOcl9VbVRQWFk?oc=5",
-      "published": "Tue, 15 Dec 2026 22:00:00 GMT",
-      "source": "Kiplinger"
+      "title": "3 in 10 Gen Zers and Millennials Have Hidden Debt From Their Parents - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYzl2ZFBQS1RZTlNNdTJXVHhmdEo1ZVdSblNWWHNkRngxdzVaTThDZDlKQnQ5VVdRSEwzVGlXREJpZ0Z2MnR5SWNlVjZEaDVLRk83a2FQU3ZHTDB4ZlBHUlVvU0lKQU9ZeVE0N2ROdVdBejYzTFMySDNUcVk3RWZLajlIaDRLeVZIZWo3UjVLSWp1LTE0ajA0YXdObTBlUQ?oc=5",
+      "published": "Wed, 16 Dec 2026 15:31:00 GMT",
+      "source": "Business Insider"
     },
     {
       "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
@@ -108,16 +104,34 @@
       "source": "Fortune"
     },
     {
+      "title": "Our Parents Are Pulling $800,000 Out of Their Retirement Savings to Buy My Sister's Husband Out of Their House and Her Dental Practice - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTEtnQmlhODhlajZNMWxDeFRLSU1IX2dWU3loY1BJUlgtdGcxVW12NWFsR2ozTGItb3Uwd24wQlgwbWhWb2dOSzVsdE5QQ3NzRXFEaDR0aFBJa2tkdGg4MlUxOENsZEFjZjVuVFF2SC1tdl9qdUljUjZlQlFUQ2RzRkpBSUxzRU9YNWlCWWRtaVFrOFdMbkJXcVR6enYzVldlWmpmaUVJSWtRZFdUbDROdHVnclk2ZGNEYURTUlJnTzZlemJlTVR0VnhWaDk5MTYzZEE0WHg4UEVvbU5veTVQeThfVkVjR3p5WXV0YXlzNzFNUHZlOHdCOVgzNFNUM2IxbDNqa0pkdVl2bUVJbWhv?oc=5",
+      "published": "Wed, 16 Dec 2026 10:27:00 GMT",
+      "source": "24/7 Wall St."
+    },
+    {
+      "title": "Gen Z Is Investing Earlier, But Are Young Indians Taking Too Much Risk? - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0FFcjFUVlpiNzdOdGN4MjR6V2dzLTUySWpzdzJUUTlrRGFDS1NKQlNMejY5ZUMyam1hSlhOeS1rYlNaODh2OE1qSkx2TlRmYlQ0M0VOSUhSa0s2SDVBWF9TZDNRNmh5UnhLeDZRV05aUFFCVzQtWC1jQzJMLXJYcmtPd3dSaVNGelh2NUtTdzJkM2R0Q2ZjTGNSdU9Wb3BvLVhtVjJiZWxidWpvWDhremt1TUNlRWNnOHNFZXBCUFVzQmtzeC1BT0pR0gHSAUFVX3lxTE1FcHFRckxuQlBfZTJDRXZVaXR0M3pkWV82VTVsakJZNlVvSTB5bnJCTzhKLTFDSWlpakpyOGY4eXItZFloOTBBY3dMU0QyM0RNa2VpSjFZd280cVpEeUFhODB2akpJNlpzRGZsQkFxVjNJTU15WkdTR3VzbzZVM3ctZjd5eDZQQ1d6OVZOd0RYaW9rX2oxQXhQOWV6dG1aRFNSbnFfQmxRNG15M3ZhbEh4Q256aDFsQzJOOVNKTU5vSWVESHlaQzQ5aHhfSFZGTnQxQQ?oc=5",
+      "published": "Wed, 16 Dec 2026 10:57:18 GMT",
+      "source": "NDTV"
+    },
+    {
+      "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUNldzUtMTNxS25oVmFMT3VOX1RIanZDYkwzYm1lcHNReHN2NTQ0eHhYMFpTZzBzbzlhNS0zQkNjVENIbmZ4VE00SlZYNldoTHpDeWVwelNfOGJLRktSM29zSmtFZm53MFBrZ08zU1ZTa1ZXVUVaazVhSnZ1WllDc0p1dWhKQzNoQ0FxZWpwUU05RkFnR3ktZC1WTEttb2VCZFBQVWs4OWVsRFpGbm5ldUVIVkVaVkI1T2V6aHI4ZkxkdmtlYTFOZVBaYlI?oc=5",
+      "published": "Wed, 16 Dec 2026 12:00:05 GMT",
+      "source": "WGME"
+    },
+    {
+      "title": "Holiday shopping: tips for sticking to your budget - CBS 17",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUEZnTUV1N3MxVE9tSEFEYXZPbEJpNVdNZUdhTEhqZmVBZHV3bkRDQU5YOXEwZm5OampvTHZiREItRlRUbEZnSE92Yktfb0p2RFpqbHVvTUU2cWI5ZDN2MFgzOVdqMUF2WVM5Y3N3NVh1YThqdVNuZnlZT3ZFYl9lX2tNY9IBiAFBVV95cUxOTW04VlVkYVNUZU12dGlrcEVSOS1UTlJCRUJwR2JvZmxnUmNqaHpNTmNfUjlXcVkwZ2lLU242bXd1S0dfVlBsMFJoYlYtX0R2SERaUXN3cUhZb1JnNUlYU1Flc2l5N0Y3VzlKWHRDYTd3SFMwclJYWEhPYU0xTHhCOFR5MU9MdlNK?oc=5",
+      "published": "Wed, 16 Dec 2026 09:57:10 GMT",
+      "source": "CBS 17"
+    },
+    {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
       "published": "Thu, 10 Dec 2026 04:23:00 GMT",
       "source": "WILX"
-    },
-    {
-      "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
-      "published": "Mon, 14 Dec 2026 17:27:32 GMT",
-      "source": "CBS 17"
     },
     {
       "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
@@ -132,12 +146,6 @@
       "source": "WBBJ-TV"
     },
     {
-      "title": "Holiday shopping on a budget: Financial educator shares key money-saving tips - LiveNOW from FOX",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dUNiSXJQdlBpS194RDJkWExRWUd5TTlOUWdzb0k4TzRmRmtYYTVPZHpGcWpBaWlPWnZwSHJ3bHVVaVBvY200TjZ0WC1Dbzh3LUE4M2dwY0FNUUVWc2R2Qms4WdIBaEFVX3lxTFBDM05vUnJvN2dZV1FuMlhIMnRUNHI0VTIwWGZNYVhJUy1TTlBuYzl3Z3JlMVZxNjNsendVMTR3S2MtVFFSdGk2elpUaGlYZjZ6TW1DX3k1b3djUVBGb2xIT1Z4cjBKSUF1?oc=5",
-      "published": "Fri, 11 Dec 2026 10:30:42 GMT",
-      "source": "LiveNOW from FOX"
-    },
-    {
       "title": "Ohio Dept. of Commerce's tips for holiday budgeting - Spectrum News",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczR1VGY2UVRFUUdEaDItZVRDWFpyNkJiZ1NKZjVuQjVBdTRvWlBqam1Vb09uenVhc2tEc0wyTXI4a2EzUnpWaGxTYVNtbjF1TkRKdHgtVl8wZXNRT0l4YTI4Tnpic0tYWWhOcFZoTmJab3MtM2dFeTluWmNzVmZvdk9sR0toaFJoU2RzeG9hUkFkZ1dHcnRMSVBkVjJiZEVhUmhTS2VrYTNiN1pvSS1HZzVVU01pZw?oc=5",
       "published": "Fri, 27 Nov 2026 08:00:00 GMT",
@@ -150,8 +158,21 @@
       "source": "WCPO 9 Cincinnati"
     }
   ],
-  "hn_stories": [],
-  "trending_searches": [],
+  "hn_stories": [
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 396,
+      "comments": 244,
+      "source": "Hacker News"
+    }
+  ],
+  "trending_searches": [
+    {
+      "term": "nvidia stock price today",
+      "source": "Google Trends US"
+    }
+  ],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
     "reddit r/financialindependence: HTTP Error 403: Blocked"
