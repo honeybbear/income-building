@@ -1,55 +1,10 @@
 {
-  "generated_at": "2026-12-16T16:37:50Z",
+  "generated_at": "2026-12-17T12:15:03Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
     {
       "id": "t-0",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Holiday, explained in plain English",
-        "What you should actually know about holiday",
-        "Holiday: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What holiday means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
-        "Holiday shopping: tips for sticking to your budget - CBS 17 (CBS 17)",
-        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)"
-      ],
-      "sources": [
-        {
-          "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUNldzUtMTNxS25oVmFMT3VOX1RIanZDYkwzYm1lcHNReHN2NTQ0eHhYMFpTZzBzbzlhNS0zQkNjVENIbmZ4VE00SlZYNldoTHpDeWVwelNfOGJLRktSM29zSmtFZm53MFBrZ08zU1ZTa1ZXVUVaazVhSnZ1WllDc0p1dWhKQzNoQ0FxZWpwUU05RkFnR3ktZC1WTEttb2VCZFBQVWs4OWVsRFpGbm5ldUVIVkVaVkI1T2V6aHI4ZkxkdmtlYTFOZVBaYlI?oc=5",
-          "source": "WGME"
-        },
-        {
-          "title": "Holiday shopping: tips for sticking to your budget - CBS 17",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUEZnTUV1N3MxVE9tSEFEYXZPbEJpNVdNZUdhTEhqZmVBZHV3bkRDQU5YOXEwZm5OampvTHZiREItRlRUbEZnSE92Yktfb0p2RFpqbHVvTUU2cWI5ZDN2MFgzOVdqMUF2WVM5Y3N3NVh1YThqdVNuZnlZT3ZFYl9lX2tNY9IBiAFBVV95cUxOTW04VlVkYVNUZU12dGlrcEVSOS1UTlJCRUJwR2JvZmxnUmNqaHpNTmNfUjlXcVkwZ2lLU242bXd1S0dfVlBsMFJoYlYtX0R2SERaUXN3cUhZb1JnNUlYU1Flc2l5N0Y3VzlKWHRDYTd3SFMwclJYWEhPYU0xTHhCOFR5MU9MdlNK?oc=5",
-          "source": "CBS 17"
-        },
-        {
-          "title": "Financial adviser shares holiday budgeting tips - WILX",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-          "source": "WILX"
-        },
-        {
-          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
-          "source": "WABI"
-        }
-      ]
-    },
-    {
-      "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
         "Tips, explained in plain English",
@@ -66,30 +21,75 @@
       ],
       "key_points": [
         "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
-        "Holiday shopping: tips for sticking to your budget - CBS 17 (CBS 17)",
-        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)"
+        "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17 (CBS 17)",
+        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
+        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
       ],
       "sources": [
         {
           "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUNldzUtMTNxS25oVmFMT3VOX1RIanZDYkwzYm1lcHNReHN2NTQ0eHhYMFpTZzBzbzlhNS0zQkNjVENIbmZ4VE00SlZYNldoTHpDeWVwelNfOGJLRktSM29zSmtFZm53MFBrZ08zU1ZTa1ZXVUVaazVhSnZ1WllDc0p1dWhKQzNoQ0FxZWpwUU05RkFnR3ktZC1WTEttb2VCZFBQVWs4OWVsRFpGbm5ldUVIVkVaVkI1T2V6aHI4ZkxkdmtlYTFOZVBaYlI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
           "source": "WGME"
         },
         {
-          "title": "Holiday shopping: tips for sticking to your budget - CBS 17",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUEZnTUV1N3MxVE9tSEFEYXZPbEJpNVdNZUdhTEhqZmVBZHV3bkRDQU5YOXEwZm5OampvTHZiREItRlRUbEZnSE92Yktfb0p2RFpqbHVvTUU2cWI5ZDN2MFgzOVdqMUF2WVM5Y3N3NVh1YThqdVNuZnlZT3ZFYl9lX2tNY9IBiAFBVV95cUxOTW04VlVkYVNUZU12dGlrcEVSOS1UTlJCRUJwR2JvZmxnUmNqaHpNTmNfUjlXcVkwZ2lLU242bXd1S0dfVlBsMFJoYlYtX0R2SERaUXN3cUhZb1JnNUlYU1Flc2l5N0Y3VzlKWHRDYTd3SFMwclJYWEhPYU0xTHhCOFR5MU9MdlNK?oc=5",
+          "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
           "source": "CBS 17"
-        },
-        {
-          "title": "Financial adviser shares holiday budgeting tips - WILX",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-          "source": "WILX"
         },
         {
           "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
           "source": "WABI"
+        },
+        {
+          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+          "source": "WBBJ-TV"
+        }
+      ]
+    },
+    {
+      "id": "t-1",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Holiday, explained in plain English",
+        "What you should actually know about holiday",
+        "Holiday: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What holiday means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
+        "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17 (CBS 17)",
+        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
+        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
+      ],
+      "sources": [
+        {
+          "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
+          "source": "WGME"
+        },
+        {
+          "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
+          "source": "CBS 17"
+        },
+        {
+          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
+          "source": "WABI"
+        },
+        {
+          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+          "source": "WBBJ-TV"
         }
       ]
     },
@@ -111,20 +111,15 @@
       ],
       "key_points": [
         "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
-        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
         "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
+        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)",
+        "Financial adviser shares holiday budgeting tips - WILX (WILX)"
       ],
       "sources": [
         {
           "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUNldzUtMTNxS25oVmFMT3VOX1RIanZDYkwzYm1lcHNReHN2NTQ0eHhYMFpTZzBzbzlhNS0zQkNjVENIbmZ4VE00SlZYNldoTHpDeWVwelNfOGJLRktSM29zSmtFZm53MFBrZ08zU1ZTa1ZXVUVaazVhSnZ1WllDc0p1dWhKQzNoQ0FxZWpwUU05RkFnR3ktZC1WTEttb2VCZFBQVWs4OWVsRFpGbm5ldUVIVkVaVkI1T2V6aHI4ZkxkdmtlYTFOZVBaYlI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
           "source": "WGME"
-        },
-        {
-          "title": "Financial adviser shares holiday budgeting tips - WILX",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-          "source": "WILX"
         },
         {
           "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
@@ -135,6 +130,11 @@
           "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
           "source": "WBBJ-TV"
+        },
+        {
+          "title": "Financial adviser shares holiday budgeting tips - WILX",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVpNUmhRRXBiUmU0SmJEUzFvVGJBa01YT19ZQVhuMk1ibkY4MkxzcDBNdDNlVkUtMVhTcWlJZ0dHQUstVjVlS1FRUzhsX2oxejRUd2hvREE1NXdHSmVUNnRNU2l3T3hnMHdSU2NYaFRoOXRlMTVPQmhVcG1wa19LNUZKN3d4QzJ2cUo3UEN3NA?oc=5",
+          "source": "WILX"
         }
       ]
     }
