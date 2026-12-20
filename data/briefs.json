@@ -1,43 +1,10 @@
 {
-  "generated_at": "2026-12-19T11:24:06Z",
+  "generated_at": "2026-12-20T11:30:31Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
     {
       "id": "t-0",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Money, explained in plain English",
-        "What you should actually know about money",
-        "Money: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What money means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "What to Buy at Costco for the Holidays – and What to Buy Elsewhere - US News Money (US News Money)",
-        "How to use AI for budgeting, saving, and managing your money - Britannica (Britannica)"
-      ],
-      "sources": [
-        {
-          "title": "What to Buy at Costco for the Holidays – and What to Buy Elsewhere - US News Money",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYnF5ak83VGxqUkQ4dXp0UFhfMmlXekx6Vmc0ZnYxUm9fTnhMb0t4c2Q3Qk9BX3dsaVk2MTM3LUJicnhtWldRNDRya0FWRzZLT3dFSHppclQ1OWVEOFhORk5HVkpOWERtc05jY1pYR1lpV3c0eVhfbmtRc1RsYnh1d3B1QnhwMkNBakJzQkZXR2lxbWNuWU15bU5EQndvZnI3MVA5cjF0OXpheDI0SWYwN1dwNk5yS0thUXhBaGV3?oc=5",
-          "source": "US News Money"
-        },
-        {
-          "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
-          "source": "Britannica"
-        }
-      ]
-    },
-    {
-      "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
         "Tips, explained in plain English",
@@ -53,31 +20,58 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "Personal finance expert's tips to stretch holiday budgets during final week of Christmas shopping - 13newsnow.com (13newsnow.com)",
-        "'The Budget Girl' shares tips for $10 dollar chirstmas gifts - KBTX News 3 (KBTX News 3)",
         "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
-        "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17 (CBS 17)"
+        "'The Budget Girl' shares tips for $5 Christmas Gifts - KBTX News 3 (KBTX News 3)",
+        "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
+        "Financial adviser shares holiday budgeting tips - WILX (WILX)"
       ],
       "sources": [
-        {
-          "title": "Personal finance expert's tips to stretch holiday budgets during final week of Christmas shopping - 13newsnow.com",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYm5SLU11VGh0R01IVHRsd0VqQjJiUkEyWDlNa0VSLUVNU2tMSnQ0MW84VXNhTkhXSDZwaFRoeTJFMjAyQjNsSllkOGlqUkVvZFFfcjBsU0h3eGM1bGFHWUx6NEJUV0N3WDNObnB6R1M2VTJZWmttS2NXc1lYVHVleklDODhfRU9NSE9DMkc3Q3VVSUFINUpxcTZEc25yQmstZTJkdFlacmFmT0wwdWlLeFF0RzU5Qjk3RV9mUW9FQ25qdjMxdEI2dEU4TktiUG9ES3l4T2pqNmxqUTNGaTYxeElmc1hUVE1fbmcwOUFON3Q5eEg0NFdEN3FPY0kwRThSMnIwd1FORkt0TEdTdXVCWHB2cDk?oc=5",
-          "source": "13newsnow.com"
-        },
-        {
-          "title": "'The Budget Girl' shares tips for $10 dollar chirstmas gifts - KBTX News 3",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYzhrUDBvOVR3c09Gaml1UEJWX2RmZlYxbFJxa3RwajEwSWRtb2hJSDktcWpURDYtc2lldXNTX2J0ME1JLW5aR29NWnVlUGhyZGxwU2NuYm9yVkhYUDRjRVFSRHJ3Y1pjUFhpYXV3eGs4ZXhCWndXRUE1dnJPb3drTW4tMzlHODdwcEphZ09LVDN1YnV1YnRz?oc=5",
-          "source": "KBTX News 3"
-        },
         {
           "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
           "source": "WGME"
         },
         {
-          "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
-          "source": "CBS 17"
+          "title": "'The Budget Girl' shares tips for $5 Christmas Gifts - KBTX News 3",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTWZiczA3VW01R1BSVHlDUzlyUzJzQV9MaVBnZk1NRWhJeldQd0JHMFhtTUozMGNCbDBhOFR4bEl0Q2ZzVU1uMGExclpOTDFmSlhnMU5HbkJrS0QyenpBQzNCcG13bFlCR2piSkxkVVkzdGZFSEhnMmY0dEdVNXgtUE5HQmdsVEw4N2tjaA?oc=5",
+          "source": "KBTX News 3"
+        },
+        {
+          "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
+          "source": "OU Daily"
+        },
+        {
+          "title": "Financial adviser shares holiday budgeting tips - WILX",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+          "source": "WILX"
+        }
+      ]
+    },
+    {
+      "id": "t-1",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Money, explained in plain English",
+        "What you should actually know about money",
+        "Money: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What money means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "What to Buy at Costco for the Holidays – and What to Buy Elsewhere - US News Money (US News Money)"
+      ],
+      "sources": [
+        {
+          "title": "What to Buy at Costco for the Holidays – and What to Buy Elsewhere - US News Money",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYnF5ak83VGxqUkQ4dXp0UFhfMmlXekx6Vmc0ZnYxUm9fTnhMb0t4c2Q3Qk9BX3dsaVk2MTM3LUJicnhtWldRNDRya0FWRzZLT3dFSHppclQ1OWVEOFhORk5HVkpOWERtc05jY1pYR1lpV3c0eVhfbmtRc1RsYnh1d3B1QnhwMkNBakJzQkZXR2lxbWNuWU15bU5EQndvZnI3MVA5cjF0OXpheDI0SWYwN1dwNk5yS0thUXhBaGV3?oc=5",
+          "source": "US News Money"
         }
       ]
     },
@@ -85,44 +79,26 @@
       "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
-        "Holiday, explained in plain English",
-        "What you should actually know about holiday",
-        "Holiday: the honest beginner's guide"
+        "Saving, explained in plain English",
+        "What you should actually know about saving",
+        "Saving: the honest beginner's guide"
       ],
       "angle": "Evergreen explainer on a topic people are actively reading about.",
       "outline": [
-        "What holiday means in plain English",
+        "What saving means in plain English",
         "Why it matters for your budget",
         "What the current discussion is saying",
         "Common mistakes",
         "Sensible next steps"
       ],
       "key_points": [
-        "What to Buy at Costco for the Holidays – and What to Buy Elsewhere - US News Money (US News Money)",
-        "Personal finance expert's tips to stretch holiday budgets during final week of Christmas shopping - 13newsnow.com (13newsnow.com)",
-        "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
-        "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17 (CBS 17)"
+        "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table - CNBC (CNBC)"
       ],
       "sources": [
         {
-          "title": "What to Buy at Costco for the Holidays – and What to Buy Elsewhere - US News Money",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYnF5ak83VGxqUkQ4dXp0UFhfMmlXekx6Vmc0ZnYxUm9fTnhMb0t4c2Q3Qk9BX3dsaVk2MTM3LUJicnhtWldRNDRya0FWRzZLT3dFSHppclQ1OWVEOFhORk5HVkpOWERtc05jY1pYR1lpV3c0eVhfbmtRc1RsYnh1d3B1QnhwMkNBakJzQkZXR2lxbWNuWU15bU5EQndvZnI3MVA5cjF0OXpheDI0SWYwN1dwNk5yS0thUXhBaGV3?oc=5",
-          "source": "US News Money"
-        },
-        {
-          "title": "Personal finance expert's tips to stretch holiday budgets during final week of Christmas shopping - 13newsnow.com",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYm5SLU11VGh0R01IVHRsd0VqQjJiUkEyWDlNa0VSLUVNU2tMSnQ0MW84VXNhTkhXSDZwaFRoeTJFMjAyQjNsSllkOGlqUkVvZFFfcjBsU0h3eGM1bGFHWUx6NEJUV0N3WDNObnB6R1M2VTJZWmttS2NXc1lYVHVleklDODhfRU9NSE9DMkc3Q3VVSUFINUpxcTZEc25yQmstZTJkdFlacmFmT0wwdWlLeFF0RzU5Qjk3RV9mUW9FQ25qdjMxdEI2dEU4TktiUG9ES3l4T2pqNmxqUTNGaTYxeElmc1hUVE1fbmcwOUFON3Q5eEg0NFdEN3FPY0kwRThSMnIwd1FORkt0TEdTdXVCWHB2cDk?oc=5",
-          "source": "13newsnow.com"
-        },
-        {
-          "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
-          "source": "WGME"
-        },
-        {
-          "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
-          "source": "CBS 17"
+          "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hNm9ncXNJUWhyZHl0TUEtYTZrU3lhS3ZKSU1EV00zRnpSRFRtVVNqNHFrMnVfWVRueXN1TkU3RVI4em82U0ZTZXNPN2k1eUFYQzJRS19vWnVrbWtjQlUzNFNScHhMdGRlX21TdUtyb3Ayamh6TzNoTG5R0gF_QVVfeXFMUEtHUnZ4bHljUnUxeXlWQ0lieHNFQ055Z1NvN2Voa3VHU2RiVk5YQm9WN1dWa0xhNkJXalB5S2JrZUp1TWJXV2p1RHg0dm1GUmNzaWEyUG9aSkpkVnpvTGlNdlo3WFNMYlBwR0d0am5fZ2VrYncxdHNVUlRPaXpkYw?oc=5",
+          "source": "CNBC"
         }
       ]
     }
