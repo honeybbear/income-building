@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T11:30:30Z",
+  "fetched_at": "2026-12-21T14:01:15Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -8,157 +8,33 @@
   ],
   "topics": [
     {
-      "keyword": "tips",
-      "mentions": 10
+      "keyword": "meta",
+      "mentions": 1
     },
     {
-      "keyword": "money",
-      "mentions": 8
+      "keyword": "stock",
+      "mentions": 1
     },
     {
-      "keyword": "saving",
-      "mentions": 6
-    },
-    {
-      "keyword": "budgeting",
-      "mentions": 5
-    },
-    {
-      "keyword": "holiday",
-      "mentions": 5
-    },
-    {
-      "keyword": "news",
-      "mentions": 4
-    },
-    {
-      "keyword": "here",
-      "mentions": 3
-    },
-    {
-      "keyword": "com",
-      "mentions": 3
-    },
-    {
-      "keyword": "shares",
-      "mentions": 3
-    },
-    {
-      "keyword": "retirement",
-      "mentions": 2
-    },
-    {
-      "keyword": "savings",
-      "mentions": 2
-    },
-    {
-      "keyword": "signs",
-      "mentions": 2
+      "keyword": "price",
+      "mentions": 1
     }
   ],
   "questions": [],
   "discussion_highlights": [],
-  "news": [
-    {
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hNm9ncXNJUWhyZHl0TUEtYTZrU3lhS3ZKSU1EV00zRnpSRFRtVVNqNHFrMnVfWVRueXN1TkU3RVI4em82U0ZTZXNPN2k1eUFYQzJRS19vWnVrbWtjQlUzNFNScHhMdGRlX21TdUtyb3Ayamh6TzNoTG5R0gF_QVVfeXFMUEtHUnZ4bHljUnUxeXlWQ0lieHNFQ055Z1NvN2Voa3VHU2RiVk5YQm9WN1dWa0xhNkJXalB5S2JrZUp1TWJXV2p1RHg0dm1GUmNzaWEyUG9aSkpkVnpvTGlNdlo3WFNMYlBwR0d0am5fZ2VrYncxdHNVUlRPaXpkYw?oc=5",
-      "published": "Sat, 19 Dec 2026 14:30:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Humphrey Yang Says You're 'Crushing It Financially' if You Hit 3 of These 5 Signs. How Many Do You Have? - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTjZON1BLWHJWS1FJNUd1UmtqZmF2RU5xOXlaX2lqLVY1R3p1UVR4SHUwTzVHZ1VRdk93VFFIWnQtUFFpUC1zNU00eE80Y2tFY1hXUjZZdmUwWEdPSGI1aHZjYmItajBibGV3cE9tY0RPb2JybTBkLWNDaVpzRkQtTGF2M0tZLXdRcE5xOW80WFZib2tESmpLMmpvX0Q1OVp0WmZCMW9PWFo5SDBzWjBZRnN4VXROcHdEcENZZjVRV1BMeXdIM0YwdVVqaWpvMWZtUmRqOEhIWkZJU21fUnlIdnYwYllsbVBtRm5LcnZtV3hXOUo5NUs5bUN0aw?oc=5",
-      "published": "Thu, 17 Dec 2026 18:30:05 GMT",
-      "source": "Benzinga"
-    },
-    {
-      "title": "How to claim a free $1,000 for your 401(k) - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObnYycDZlS1liUDhuNEhoX2hhalh6My1MTHRXQUpIZDIyS1ZCWWxJd0xwZFNoS1h5Z3Y5YWRCQlZmcElLOW44Q1lqQ3Mxb3J4SWpKOHR0dnZKY1cxZ3hsSE1odDU1QjNzUDRQXzVOc1BRSHU3alpEblhLVzZJWUFrOWtaMEw2amRmUWlUZVpCQ1VLVEtIMFdxV1g5OXMzemVUd1BDZVVhdDJocVFRbEsyS0xualV1WkVmSXN3UQ?oc=5",
-      "published": "Sun, 20 Dec 2026 10:04:00 GMT",
-      "source": "USA Today"
-    },
-    {
-      "title": "42% of Americans lack financial literacy — here are 5 mundane signs you're already building real wealth - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGJ6VGl0X0puWHByLUZoOHBndmZNTXBod09wYXhuTC1ZMVU1dWF0T2Utb0NiQzZoeDVhX1pnY1RVVVFxcENpaHZodXlfTTdmVHowUmZMdU5FcDNzU3F5SUN5ajFMRHBTS3R0bnBnLXIwM2k3anZTaHVoN0NZLUh2VUtVeTQ4ZEdxdnlnekQ0aFBuSl9pMm1DTGVB?oc=5",
-      "published": "Sat, 19 Dec 2026 12:00:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Liz Weston: Thinking of taking the easy (cheap) way out in estate planning? Not so fast - OregonLive.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQl9mRUNMaElXdHNweHlRZWpsa1hyN3dkcnZyX3FxcUtoUUlsRXlvbnVTSC1hcjBMR0xGNGV2NGtKYmZoWFBBeWFKTWNiRkRFVXR3UVN6eklGUzZ2ekxQckFyazFGZjEtUUFmdFlIMnZqemt6SzVKcjFrVkxUTWxWaGp6dmJiajJ0TVNwUFRrS0xVZUNrVnkwZzFQOTFCUGg3SDBHaGpGeGgzOWtTLUJEbUpEUzNnX2pHbEZaUnRNR1RhNHhTanRncm9QRUPSAeABQVVfeXFMT25qUDV6ZTljdzRvUU4ySnk3M29CbFhfR0lTRUV3a1VHWDM3dGhtVmRzWEFHcjlySExvWWJGOV8zM0J6RkV4UnhneUFNTjFRUmhPS1VNbFMtVjMxYlNwbVFMNE5kSmVsNm9yTHlEVW5rY1JiR2ViRW5ETkFwY2wtNnF0eFo5TFZaMXlDMUEwV1FnZDN6ZjlZNDRpM05CU0l5NDhqanA1QlQ2Z1FGNV9ZUEs2V3F4ZERPVnpyaWZJNmIzUEtveTNYdVpocGk5bjdudnlTRktKajlFOHdhS2ZpVVE?oc=5",
-      "published": "Sat, 19 Dec 2026 15:00:00 GMT",
-      "source": "OregonLive.com"
-    },
-    {
-      "title": "Forced to Retire: How to Navigate a Sudden Exit in Your 50s or 60s - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2RzRkRPSmIxcDhxZzlBdVFyRnE4LTBic0hCLUxMVEEwcGVyNXJPOWdWYnlBN21YUks0X0RjR0VRTzRlUkdUMWMySkthakZQdVlQZzU3Vm1jazJDbVFGdW84czgwMlJEZ3FtWW5DSU9sYWFucDNHMHJxd2FZNDZMbUlfazFXVVYwTEF3MHFFZVVmdnV3T29LZVFBRFNFZm1XYVhNSVpQbmsyR0U0OGdLeEVEOE9GbTFCZ0RVaWZZVQ?oc=5",
-      "published": "Sat, 19 Dec 2026 14:30:00 GMT",
-      "source": "Kiplinger"
-    },
-    {
-      "title": "What to Buy at Costco for the Holidays – and What to Buy Elsewhere - US News Money",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYnF5ak83VGxqUkQ4dXp0UFhfMmlXekx6Vmc0ZnYxUm9fTnhMb0t4c2Q3Qk9BX3dsaVk2MTM3LUJicnhtWldRNDRya0FWRzZLT3dFSHppclQ1OWVEOFhORk5HVkpOWERtc05jY1pYR1lpV3c0eVhfbmtRc1RsYnh1d3B1QnhwMkNBakJzQkZXR2lxbWNuWU15bU5EQndvZnI3MVA5cjF0OXpheDI0SWYwN1dwNk5yS0thUXhBaGV3?oc=5",
-      "published": "Fri, 18 Dec 2026 14:59:00 GMT",
-      "source": "US News Money"
-    },
-    {
-      "title": "Pittsburgh is still blue-collar, but many workers here have built big nest eggs - Pittsburgh Post-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTXc2dnBEZWdBcTlJRnZ3VncyZzBtRG9MRjQ4eVRHVGVpcmtaa1lzaG50YjRPMGRuQWRUUFhoMVoycDltd2NuWnBEY1ItYkVwenhPbFExTDRCNXVRclNfZjNYSXZvYVExWnNfbkVRcHJEdXRqTVpGSmRoOTNOalFFMzNHbG40MWdfd0V6V0FUZGVKelJFV002bm5mSXJPYVZQQ2FwUXYtZVBGMUllNk4xS2MzUFNnS3IxU1NGdmtxN1U4cjV5eldWdw?oc=5",
-      "published": "Sun, 20 Dec 2026 09:00:00 GMT",
-      "source": "Pittsburgh Post-Gazette"
-    },
-    {
-      "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
-      "published": "Wed, 16 Dec 2026 12:00:05 GMT",
-      "source": "WGME"
-    },
-    {
-      "title": "'The Budget Girl' shares tips for $5 Christmas Gifts - KBTX News 3",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTWZiczA3VW01R1BSVHlDUzlyUzJzQV9MaVBnZk1NRWhJeldQd0JHMFhtTUozMGNCbDBhOFR4bEl0Q2ZzVU1uMGExclpOTDFmSlhnMU5HbkJrS0QyenpBQzNCcG13bFlCR2piSkxkVVkzdGZFSEhnMmY0dEdVNXgtUE5HQmdsVEw4N2tjaA?oc=5",
-      "published": "Sat, 19 Dec 2026 16:47:53 GMT",
-      "source": "KBTX News 3"
-    },
-    {
-      "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
-      "published": "Tue, 08 Dec 2026 21:32:08 GMT",
-      "source": "OU Daily"
-    },
-    {
-      "title": "Financial adviser shares holiday budgeting tips - WILX",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-      "published": "Thu, 10 Dec 2026 04:23:00 GMT",
-      "source": "WILX"
-    },
-    {
-      "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS 17",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
-      "published": "Mon, 14 Dec 2026 17:27:32 GMT",
-      "source": "CBS 17"
-    },
-    {
-      "title": "Personal finance expert's tips to stretch holiday budgets during final week of Christmas shopping - 13newsnow.com",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYm5SLU11VGh0R01IVHRsd0VqQjJiUkEyWDlNa0VSLUVNU2tMSnQ0MW84VXNhTkhXSDZwaFRoeTJFMjAyQjNsSllkOGlqUkVvZFFfcjBsU0h3eGM1bGFHWUx6NEJUV0N3WDNObnB6R1M2VTJZWmttS2NXc1lYVHVleklDODhfRU9NSE9DMkc3Q3VVSUFINUpxcTZEc25yQmstZTJkdFlacmFmT0wwdWlLeFF0RzU5Qjk3RV9mUW9FQ25qdjMxdEI2dEU4TktiUG9ES3l4T2pqNmxqUTNGaTYxeElmc1hUVE1fbmcwOUFON3Q5eEg0NFdEN3FPY0kwRThSMnIwd1FORkt0TEdTdXVCWHB2cDk?oc=5",
-      "published": "Fri, 18 Dec 2026 21:56:00 GMT",
-      "source": "13newsnow.com"
-    },
-    {
-      "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "WABI"
-    }
-  ],
+  "news": [],
   "hn_stories": [],
   "trending_searches": [
     {
-      "term": "retirement",
+      "term": "meta stock price",
       "source": "Google Trends US"
     }
   ],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
-    "reddit r/financialindependence: HTTP Error 403: Blocked"
+    "reddit r/financialindependence: HTTP Error 403: Blocked",
+    "google news 'personal finance': HTTP Error 429: Too Many Requests",
+    "google news 'budgeting tips': HTTP Error 429: Too Many Requests",
+    "google news 'saving money': HTTP Error 429: Too Many Requests"
   ]
 }
