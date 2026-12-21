@@ -67,6 +67,7 @@ TOPICS = {
     "grandparent-529-fafsa-playbook": ["saving", "family"],
     "gold-ira-playbook": ["retirement", "investing"],
     "federal-scholarship-tax-credit-2027-playbook": ["taxes", "family"],
+    "estate-planning-basics-playbook": ["family", "taxes"],
 }
 
 
