@@ -68,6 +68,7 @@ TOPICS = {
     "gold-ira-playbook": ["retirement", "investing"],
     "federal-scholarship-tax-credit-2027-playbook": ["taxes", "family"],
     "estate-planning-basics-playbook": ["family", "taxes"],
+    "sports-betting-budget-playbook": ["budgeting", "taxes"],
 }
 
 
