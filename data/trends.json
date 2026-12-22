@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T14:01:15Z",
+  "fetched_at": "2026-12-22T13:21:31Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -8,33 +8,173 @@
   ],
   "topics": [
     {
-      "keyword": "meta",
-      "mentions": 1
+      "keyword": "tips",
+      "mentions": 8
     },
     {
-      "keyword": "stock",
-      "mentions": 1
+      "keyword": "budgeting",
+      "mentions": 5
     },
     {
-      "keyword": "price",
-      "mentions": 1
+      "keyword": "today",
+      "mentions": 4
+    },
+    {
+      "keyword": "finance",
+      "mentions": 4
+    },
+    {
+      "keyword": "holiday",
+      "mentions": 4
+    },
+    {
+      "keyword": "money",
+      "mentions": 4
+    },
+    {
+      "keyword": "retirement",
+      "mentions": 3
+    },
+    {
+      "keyword": "here",
+      "mentions": 3
+    },
+    {
+      "keyword": "yahoo",
+      "mentions": 3
+    },
+    {
+      "keyword": "financial",
+      "mentions": 3
+    },
+    {
+      "keyword": "gold",
+      "mentions": 3
+    },
+    {
+      "keyword": "year",
+      "mentions": 3
     }
   ],
   "questions": [],
-  "discussion_highlights": [],
-  "news": [],
-  "hn_stories": [],
+  "discussion_highlights": [
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "source": "Hacker News",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "score": 241,
+      "comments": 39
+    }
+  ],
+  "news": [
+    {
+      "title": "Gen X is freaking out about retirement - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEM2cHBPRU1kd043ckM5SWZGOFc1UlFHOHEzZEh4SE0zdGltaVJOektvcllwTWZQYV93RmVtTHVmS196M2xjMXhRNzRITG5md1ZSdGdTYjVOaHp5c3RIaW1sZ0czeDFOSFdOR2JrcGVHTnNfOGRoZERXc00wNDd2RzhKdmtfUTlQT19fcVBHRVgzM1ZrZnB1LXBrMW9ZcFZncDJWRFR0MzdvMXJwUHBxME5vTXowTWs?oc=5",
+      "published": "Mon, 21 Dec 2026 23:12:00 GMT",
+      "source": "USA Today"
+    },
+    {
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hNm9ncXNJUWhyZHl0TUEtYTZrU3lhS3ZKSU1EV00zRnpSRFRtVVNqNHFrMnVfWVRueXN1TkU3RVI4em82U0ZTZXNPN2k1eUFYQzJRS19vWnVrbWtjQlUzNFNScHhMdGRlX21TdUtyb3Ayamh6TzNoTG5R0gF_QVVfeXFMUEtHUnZ4bHljUnUxeXlWQ0lieHNFQ055Z1NvN2Voa3VHU2RiVk5YQm9WN1dWa0xhNkJXalB5S2JrZUp1TWJXV2p1RHg0dm1GUmNzaWEyUG9aSkpkVnpvTGlNdlo3WFNMYlBwR0d0am5fZ2VrYncxdHNVUlRPaXpkYw?oc=5",
+      "published": "Sat, 19 Dec 2026 14:30:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Mortgage and refinance interest rates today, Tuesday, December 22, 2026: Mortgage rates all higher than week-ago levels - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMUJaZnlzRFFvV2tWQi1xcExQc09JVmVZb1hIWldQN25SdzhOM3ZlbDk3Yzg5b3hMaUNLdFpweFFoYWNxYm9SYVptMEwxYWtiMDlYYS0wTEFUSlFFaGQtTG9zWnVIN2FhZTRxaDFXYWltNVhUMUlmS1pBLVdSa0RGN1JEQVVoNDQ1U01sdC03czJlWEpwYV9WZU5wYkxpd3l1ZHRqUXl6b2F0Um91ZmU0UTRXSjV4SVFSUk5LX2tJZEthellpaDlReFAtZnRvUmh1WGZkLUgyMVZ6ZWQ4WWFOQWxUSkt1cV9VOFRxUnFuV0JfS21CTzlmdzh3TU05Qlloa1JiUTZjRUhSNV9MenVhaGFiOFhMN2tmYTVV?oc=5",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Dave Ramsey says Gen Z men are getting 'destroyed' by sports betting — what the numbers reveal about the financial risks - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZUJZYlRQN3cxczhucWEwX3ZENnVxVXB6eXU2VERBMXQxVkE5RU1sWWtFWTl0QndwUDhJOXF6dmlhMDZJNnBsMjF3ckRjVHV6NGoxWUZHaFNabjdyd1NYWVJLMno2SnNPbzJpVllXSFg1TVdqZmpOcTQtbW9Ta2VuVXVGRGpkb0ZHT2duQ2NGbTV5Wlg1eXc?oc=5",
+      "published": "Tue, 22 Dec 2026 12:30:00 GMT",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Gold price today, Tuesday, December 22, 2026: Gold is down nearly 17% in the past year as investors look to 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWDZWaDM5MU93QTFRN0N3MlAyM3p3N0JHVjB4aTVPajRRaGVERTBfTVd1VWpBZmJNc1BlV0ZNYXI1eVRMZ0FUUWt0MW9wcnlXWjE2Q1drR1E2QklhWHhvR21YbmFDRUt4RDNtNml5WFgxbDZ1TkV6NnBwQXk0ZFdISm1TR0hZOFJtSUswdEZINjBMX0VheHRnRzB5alRfd2xpVFFKM2wtWWJCNmFTNklncWpfT3pDOEZFMEktRjR6a2VFUmFkLVJxSjJKOVE3TjNMeXhwOTZXRnFxZGlTeWRCOExqd1VQMWN4RGs1dmtNT2VlaUhiRzJyc2ZDTXRCc2lxTVdHR2xjRGVJTWd3Y0FlUw?oc=5",
+      "published": "Tue, 22 Dec 2026 12:23:00 GMT",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "There’s still time to lower your 2026 tax bill. Here’s what to consider first - San Francisco Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREdEc1NJZmtYVWNNNWk4RVRFN1dWVWZKYnFXZFNMNGV6dXpiejJ2dTdQSHAxa01mVzBlVVIxQjl4ZGJmeGZRVzQ5SVV5alEwUEw2SmRYR1FVVFdYZnJfdlVWbXhITzliaUhUSTVIMEpXeUFuRkJrYnQ2cHlKT1Z1cFd3QmEzVmpxTHpGbEw5dw?oc=5",
+      "published": "Sun, 20 Dec 2026 14:38:58 GMT",
+      "source": "San Francisco Chronicle"
+    },
+    {
+      "title": "He Inherited A House In Normandy, And Found 100 Kilos Of Gold Hidden Inside. He Reportedly Owed France 45%. Here's What The IRS Would Take If An American Heir Found The Stash In Florida - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQanpWSmdTOHBKTVBjdW5MeHNGLXFwMW0teWFobUFTQW85bXBDdTRqR24tNjVTZW9PUWR6aXZzRVZ2WThRUzJ2LWE4UUlLbEphUEoyOUd4OFJFWmNtN3ZmdE5wN3JsSVhCb01QNGFMVmtncG1oUkk5amtsUW5mbWliTEs4LWppc0NKMzQ5UDJzTE1JWmd1ZGN4am9xWlRYa25lZ1Z3SjlZOXBFSFRtMUhCN2NaQnRuWTRtMF9SdjBLWHpiQ0lmQURJbXpBelRoMTRqLTFKdGtmVDhnYjM3NkJFYWVzbVhuTEh6eXJ5TzlLWHVzVHFLelRrZkVKOGhtbFZpa0VMd0FoOHJtN0tPOEtqSHdKNktCMDUyMEY3WkVvdjRYSlplYmZCeHlhd3M3X2NMRktvVlp0WEx1ME11dWNzbm5fVUNFaUY3REJIT2gtdVc?oc=5",
+      "published": "Tue, 22 Dec 2026 01:51:00 GMT",
+      "source": "24/7 Wall St."
+    },
+    {
+      "title": "CaixaBank to buy BNP Paribas' personal finance business in Portugal - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTVwcEluWEtjSWsza2dMVURXdEpGcmxBOXlHX3IzTjcyOGVaMjFuV1VWclJ2MDBRdFNIZGFxRmo5OXpWT0VYUEEyZ3Uwak5jSFhkZkdicVR1bFA2bXpKcnRsZFhGNnNlSW9TekRwaGV0SjNjMTZEN21HMG1LQlFWLVlSTktHY1U2VDBWTXU2TlI4WnBocEJfMlJqR2pIVXVLNjllZk52Z29TVU5EazYyeWpQbw?oc=5",
+      "published": "Mon, 21 Dec 2026 06:58:48 GMT",
+      "source": "Reuters"
+    },
+    {
+      "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
+      "published": "Tue, 08 Dec 2026 21:32:08 GMT",
+      "source": "OU Daily"
+    },
+    {
+      "title": "Financial adviser shares holiday budgeting tips - WILX",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+      "published": "Thu, 10 Dec 2026 04:23:00 GMT",
+      "source": "WILX"
+    },
+    {
+      "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
+      "published": "Wed, 16 Dec 2026 12:00:05 GMT",
+      "source": "WGME"
+    },
+    {
+      "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "WABI"
+    },
+    {
+      "title": "'The Budget Girl' shares tips for $5 Christmas Gifts - KBTX News 3",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTWZiczA3VW01R1BSVHlDUzlyUzJzQV9MaVBnZk1NRWhJeldQd0JHMFhtTUozMGNCbDBhOFR4bEl0Q2ZzVU1uMGExclpOTDFmSlhnMU5HbkJrS0QyenpBQzNCcG13bFlCR2piSkxkVVkzdGZFSEhnMmY0dEdVNXgtUE5HQmdsVEw4N2tjaA?oc=5",
+      "published": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "source": "KBTX News 3"
+    },
+    {
+      "title": "Holiday shopping: tips for sticking to your budget - CBS17.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUEZnTUV1N3MxVE9tSEFEYXZPbEJpNVdNZUdhTEhqZmVBZHV3bkRDQU5YOXEwZm5OampvTHZiREItRlRUbEZnSE92Yktfb0p2RFpqbHVvTUU2cWI5ZDN2MFgzOVdqMUF2WVM5Y3N3NVh1YThqdVNuZnlZT3ZFYl9lX2tNY9IBiAFBVV95cUxOTW04VlVkYVNUZU12dGlrcEVSOS1UTlJCRUJwR2JvZmxnUmNqaHpNTmNfUjlXcVkwZ2lLU242bXd1S0dfVlBsMFJoYlYtX0R2SERaUXN3cUhZb1JnNUlYU1Flc2l5N0Y3VzlKWHRDYTd3SFMwclJYWEhPYU0xTHhCOFR5MU9MdlNK?oc=5",
+      "published": "Wed, 16 Dec 2026 09:57:10 GMT",
+      "source": "CBS17.com"
+    },
+    {
+      "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "WBBJ-TV"
+    }
+  ],
+  "hn_stories": [
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "score": 241,
+      "comments": 39,
+      "source": "Hacker News"
+    }
+  ],
   "trending_searches": [
     {
-      "term": "meta stock price",
+      "term": "bill gates",
       "source": "Google Trends US"
     }
   ],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
-    "reddit r/financialindependence: HTTP Error 403: Blocked",
-    "google news 'personal finance': HTTP Error 429: Too Many Requests",
-    "google news 'budgeting tips': HTTP Error 429: Too Many Requests",
-    "google news 'saving money': HTTP Error 429: Too Many Requests"
+    "reddit r/financialindependence: HTTP Error 403: Blocked"
   ]
 }
