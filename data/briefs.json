@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:21:31Z",
+  "generated_at": "2026-12-23T12:59:34Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -21,8 +21,8 @@
       ],
       "key_points": [
         "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
+        "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black (Word In Black)",
         "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
         "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)"
       ],
       "sources": [
@@ -32,14 +32,14 @@
           "source": "OU Daily"
         },
         {
+          "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
+          "source": "Word In Black"
+        },
+        {
           "title": "Financial adviser shares holiday budgeting tips - WILX",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
           "source": "WILX"
-        },
-        {
-          "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
-          "source": "WGME"
         },
         {
           "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
@@ -50,6 +50,51 @@
     },
     {
       "id": "t-1",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Holiday, explained in plain English",
+        "What you should actually know about holiday",
+        "Holiday: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What holiday means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "6 Financial Gifts to Spoil Your Grandkids This Holiday Season - Kiplinger (Kiplinger)",
+        "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black (Word In Black)",
+        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
+        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)"
+      ],
+      "sources": [
+        {
+          "title": "6 Financial Gifts to Spoil Your Grandkids This Holiday Season - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWDJwVXJaR3NaTmM4ZWpJdVh6dTFrSy1teV9jMHlURFZFWjBuQzFxdUVzczA0NzhBWWpKYlppQVRxZ3IzSDM1bVVQaUMzeFM5bHJNNlVJZFVPbzFCb0QwLTZHaDNGZDNJVXdKVlJzbGxFeVNkanNMb2syV2tTTWZMeFpPRFBmZEIyNC1iUENKM1FxeWtjVzZsNGVyU1I?oc=5",
+          "source": "Kiplinger"
+        },
+        {
+          "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
+          "source": "Word In Black"
+        },
+        {
+          "title": "Financial adviser shares holiday budgeting tips - WILX",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+          "source": "WILX"
+        },
+        {
+          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
+          "source": "WABI"
+        }
+      ]
+    },
+    {
+      "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
         "Budgeting, explained in plain English",
@@ -67,8 +112,8 @@
       "key_points": [
         "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
         "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)"
+        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
+        "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME (WGME)"
       ],
       "sources": [
         {
@@ -82,53 +127,14 @@
           "source": "WILX"
         },
         {
-          "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
-          "source": "WGME"
-        },
-        {
           "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
           "source": "WABI"
-        }
-      ]
-    },
-    {
-      "id": "t-2",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Today, explained in plain English",
-        "What you should actually know about today",
-        "Today: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What today means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "Gen X is freaking out about retirement - USA Today (USA Today)",
-        "Mortgage and refinance interest rates today, Tuesday, December 22, 2026: Mortgage rates all higher than week-ago levels - Yahoo Finance (Yahoo Finance)",
-        "Gold price today, Tuesday, December 22, 2026: Gold is down nearly 17% in the past year as investors look to 2027 - Yahoo Finance (Yahoo Finance)"
-      ],
-      "sources": [
-        {
-          "title": "Gen X is freaking out about retirement - USA Today",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEM2cHBPRU1kd043ckM5SWZGOFc1UlFHOHEzZEh4SE0zdGltaVJOektvcllwTWZQYV93RmVtTHVmS196M2xjMXhRNzRITG5md1ZSdGdTYjVOaHp5c3RIaW1sZ0czeDFOSFdOR2JrcGVHTnNfOGRoZERXc00wNDd2RzhKdmtfUTlQT19fcVBHRVgzM1ZrZnB1LXBrMW9ZcFZncDJWRFR0MzdvMXJwUHBxME5vTXowTWs?oc=5",
-          "source": "USA Today"
         },
         {
-          "title": "Mortgage and refinance interest rates today, Tuesday, December 22, 2026: Mortgage rates all higher than week-ago levels - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMUJaZnlzRFFvV2tWQi1xcExQc09JVmVZb1hIWldQN25SdzhOM3ZlbDk3Yzg5b3hMaUNLdFpweFFoYWNxYm9SYVptMEwxYWtiMDlYYS0wTEFUSlFFaGQtTG9zWnVIN2FhZTRxaDFXYWltNVhUMUlmS1pBLVdSa0RGN1JEQVVoNDQ1U01sdC03czJlWEpwYV9WZU5wYkxpd3l1ZHRqUXl6b2F0Um91ZmU0UTRXSjV4SVFSUk5LX2tJZEthellpaDlReFAtZnRvUmh1WGZkLUgyMVZ6ZWQ4WWFOQWxUSkt1cV9VOFRxUnFuV0JfS21CTzlmdzh3TU05Qlloa1JiUTZjRUhSNV9MenVhaGFiOFhMN2tmYTVV?oc=5",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Gold price today, Tuesday, December 22, 2026: Gold is down nearly 17% in the past year as investors look to 2027 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWDZWaDM5MU93QTFRN0N3MlAyM3p3N0JHVjB4aTVPajRRaGVERTBfTVd1VWpBZmJNc1BlV0ZNYXI1eVRMZ0FUUWt0MW9wcnlXWjE2Q1drR1E2QklhWHhvR21YbmFDRUt4RDNtNml5WFgxbDZ1TkV6NnBwQXk0ZFdISm1TR0hZOFJtSUswdEZINjBMX0VheHRnRzB5alRfd2xpVFFKM2wtWWJCNmFTNklncWpfT3pDOEZFMEktRjR6a2VFUmFkLVJxSjJKOVE3TjNMeXhwOTZXRnFxZGlTeWRCOExqd1VQMWN4RGs1dmtNT2VlaUhiRzJyc2ZDTXRCc2lxTVdHR2xjRGVJTWd3Y0FlUw?oc=5",
-          "source": "Yahoo Finance"
+          "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
+          "source": "WGME"
         }
       ]
     }
