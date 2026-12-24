@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T12:59:34Z",
+  "fetched_at": "2026-12-24T13:06:35Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -12,15 +12,19 @@
       "mentions": 7
     },
     {
-      "keyword": "holiday",
-      "mentions": 5
-    },
-    {
       "keyword": "budgeting",
       "mentions": 5
     },
     {
-      "keyword": "financial",
+      "keyword": "holiday",
+      "mentions": 5
+    },
+    {
+      "keyword": "savings",
+      "mentions": 4
+    },
+    {
+      "keyword": "news",
       "mentions": 4
     },
     {
@@ -28,31 +32,27 @@
       "mentions": 4
     },
     {
-      "keyword": "money",
-      "mentions": 4
-    },
-    {
-      "keyword": "today",
+      "keyword": "have",
       "mentions": 3
     },
     {
-      "keyword": "business",
+      "keyword": "financial",
       "mentions": 3
     },
     {
-      "keyword": "first",
+      "keyword": "her",
       "mentions": 3
     },
     {
-      "keyword": "time",
-      "mentions": 3
-    },
-    {
-      "keyword": "daily",
+      "keyword": "spending",
       "mentions": 3
     },
     {
       "keyword": "budget",
+      "mentions": 3
+    },
+    {
+      "keyword": "accounts",
       "mentions": 3
     }
   ],
@@ -60,10 +60,28 @@
   "discussion_highlights": [],
   "news": [
     {
-      "title": "Gen X is freaking out about retirement - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEM2cHBPRU1kd043ckM5SWZGOFc1UlFHOHEzZEh4SE0zdGltaVJOektvcllwTWZQYV93RmVtTHVmS196M2xjMXhRNzRITG5md1ZSdGdTYjVOaHp5c3RIaW1sZ0czeDFOSFdOR2JrcGVHTnNfOGRoZERXc00wNDd2RzhKdmtfUTlQT19fcVBHRVgzM1ZrZnB1LXBrMW9ZcFZncDJWRFR0MzdvMXJwUHBxME5vTXowTWs?oc=5",
-      "published": "Mon, 21 Dec 2026 23:12:00 GMT",
+      "title": "1 in 5 homebuyers owed fee relief, but lenders kept it - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLWg0S1pYbU9kVDUzZFNCVkc1dmRtZlNUbXIxVHc0RWRlU1dGcG5CQ196ZG82Q2lsdHBjeWlaT05CTFhpNUpWNWI5MjFxWUl3aFFUU3cwaWF5cDlpako5ZmRCeTU0eFdnRmJTaWVkRGxmYlNVc2x1RjJuREs2XzVYa3BLRXhtcHR6QlBTOW5PWHFTTUZ3RjBLTkJoZy1XT1hKVzFtSTJkbEZIVVM2U1FfYVdPRzNqcTQ4R0ZCRDFQbHI3YXp2bjlXaHdnbG0?oc=5",
+      "published": "Thu, 24 Dec 2026 10:02:00 GMT",
       "source": "USA Today"
+    },
+    {
+      "title": "Today’s top high-yield savings rates: Up to 5.00% on Dec. 24, 2026 - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UUDVVYUNUWUFrck5PNl9XMDYzQ2Q5dE5peGdfNU1PWUxYWnowbTEyeURNQXNCNU5oU0dwNExlNkp1OXEySVhfM2xfcnhjWFhzYVVqWjJvRk1HQzBQaVh3a1BUeGJDSEFKT3ZVdjg1dGVnRFdz?oc=5",
+      "published": "Thu, 24 Dec 2026 11:01:00 GMT",
+      "source": "Fortune"
+    },
+    {
+      "title": "Americans have until Dec. 31 to qualify for new tax deduction of up to $2,000 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDJNcXlLTjU4ZmVaOW1lQkh4a0d3UV9VX2IzVzdBT084X3RwRkdUSVZJeFg1ZXl1ZkZLWE5XMUptZGJ4ZHhpR1E3dFQtcTZyUFA0NHpZQm9TazFPZXZyV0xSXzEteEFaNWxmd0pJVkdpbmdsNU50M2tSX05zQS1QX0ppS1N5ZHhCSHZRaWJaMldKWGVlT2t3UUM0dw?oc=5",
+      "published": "Wed, 23 Dec 2026 12:01:08 GMT",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "AI can help manage your finances. Banks have concerns - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObnBiN2tNRFRMeW5hZnU2OGhCTF9kdFVXa2FkU21zUzhJVC1CWURlaGd4V3FTOVd0M203cEhKZkt2TXV2aHA2d3V4Wkx6MmR2eW4zTW9UM3dJNVVGV0tMX2JEd3pTVEtiY2FMeTlxMnR4TXlSLU9TRFg2UjRUd3I4QVJwZGVHOFJkNEHSAY8BQVVfeXFMT2FPbnZmWVg2Sm5SZVcwQVN4LWgtcW1MNEJHWnpFSURuQ3pJb3lSSHJvaXVHWk1rQXc0TlIySmdKR0FJSGtxR0doV3R4dW03eDdVOTRONWFfRGNpdjhCeDNnYXdncnQ3N285NEYyenlsTkZBTHJqVHBxbGpSeXVadEhrcXltdURHaEZKSlRBZ1k?oc=5",
+      "published": "Wed, 23 Dec 2026 16:14:46 GMT",
+      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
       "title": "6 financial and investing wellness steps to take as year-end approaches - Business Insider",
@@ -72,28 +90,16 @@
       "source": "Business Insider"
     },
     {
-      "title": "Would you trust an AI agent with your checking account? Read this first. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmJ1VEZ0RlpJTHVybWxrTmxFRm5nWlluamJ3TnVjdkFjV0h5LVhZMzR4OUwwdGFINnBFX0JkYm9BVHVlNGRUQl91MDJydEc1dEpUdVhmSTllVDk5b2ZPaEVNaUwydHpHTUpvWXM0QmdNRzg1ZUM5UTFpQjJRbW50NUh3VnhKQWlvdExScGhjd2EtcU9jd3NLRC1jRlhtRXNzdmlzRy1McWdOeE5naS1ZQlBWeGlheU5RZ2xXNS1IQV9QZnktLUEtcUZ2akFVam9oY1NaYS1tMHdDLW5h?oc=5",
-      "published": "Tue, 22 Dec 2026 15:01:28 GMT",
-      "source": "Yahoo Finance"
+      "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOeGk4aXJJM2NmQVNQSzI2cXBvTnhNWVVMQlZoQU1MUUt4dWU5aW8zdEhqRzQzSnJjUjN6X09IZHhfLWFVeHRyek9qTjY5SkNGRXhUTzJXcDNaZWpNNEc5elhDYlBlSVhXTUtCVlpKbEE0bnhpRmx6d2djTHZhR3pUWWQ3cnFHQkxrWmNkNHRXX0lkUmdvRnh2TXBQMzJnTFFoSHVJUVJGbHdRZEk2dmpzcVlSRFBxaTVHSW82amhNRjlnUjhaQ2VTUVhya2NIWmVOQ250QUtwdlVxWlVvdkJnbFROU0pGaEZTemR0VXhURFV5Vm92QnMwVlVDNk1vbTJYMUVNbS1DUlJRZTBrSlhVTko5b2RqNGRhNkE2WHVDc01SSU9UWTdVQ1VuTGZPVW52VTlKZWxYODVRUGs3QjhVNUhLb09SUG1mOWJtcWFZTEttSzkwTkpmbkJWOXEzMTNNT3Nj?oc=5",
+      "published": "Thu, 24 Dec 2026 04:26:00 GMT",
+      "source": "24/7 Wall St."
     },
     {
-      "title": "Today’s CD Rates for December 23, 2026: Highest APYs Range From 4.50% to 9.00% - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWdrR3BNRkpyRU5oWHR4NlNWX1kwMldzTFNqM19LLUh1YUFvRXJrakhBM1Vrd0l3bk5ubmhNbnVOSTE3ZG1MLV9HZHE1cWo4QXdBQlZpUXBXTnhINmFYNFJtb2hIcUtPQ1dBc0t0eEVZeHV4TnF5eHdRcnpqT01uTGxBZmU?oc=5",
-      "published": "Wed, 23 Dec 2026 10:00:00 GMT",
-      "source": "WSJ"
-    },
-    {
-      "title": "There’s still time to lower your 2026 tax bill. Here’s what to consider first - San Francisco Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREdEc1NJZmtYVWNNNWk4RVRFN1dWVWZKYnFXZFNMNGV6dXpiejJ2dTdQSHAxa01mVzBlVVIxQjl4ZGJmeGZRVzQ5SVV5alEwUEw2SmRYR1FVVFdYZnJfdlVWbXhITzliaUhUSTVIMEpXeUFuRkJrYnQ2cHlKT1Z1cFd3QmEzVmpxTHpGbEw5dw?oc=5",
-      "published": "Sun, 20 Dec 2026 14:38:58 GMT",
-      "source": "San Francisco Chronicle"
-    },
-    {
-      "title": "6 Financial Gifts to Spoil Your Grandkids This Holiday Season - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWDJwVXJaR3NaTmM4ZWpJdVh6dTFrSy1teV9jMHlURFZFWjBuQzFxdUVzczA0NzhBWWpKYlppQVRxZ3IzSDM1bVVQaUMzeFM5bHJNNlVJZFVPbzFCb0QwLTZHaDNGZDNJVXdKVlJzbGxFeVNkanNMb2syV2tTTWZMeFpPRFBmZEIyNC1iUENKM1FxeWtjVzZsNGVyU1I?oc=5",
-      "published": "Sun, 20 Dec 2026 15:15:00 GMT",
-      "source": "Kiplinger"
+      "title": "Mom, Dad: We Need to Talk About Scams - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVFRalRSX2NyajlXakhoWWR3NWk4Y09faGR2UlN1MGtYY3Y1SFRmNzQ5YjVQb0M3bXMzdlF6SVl1WW96cS1uRjhIX0ZTTmlhTUVUMzhqV1ZsQ1NFSjJ2dkZURTJxa1FVR2xLQTJpdkhuYzBISFdzOVlyV1BHWHFOeC1Wbw?oc=5",
+      "published": "Thu, 24 Dec 2026 12:00:00 GMT",
+      "source": "Morningstar"
     },
     {
       "title": "CaixaBank to buy BNP Paribas' personal finance business in Portugal - Reuters",
@@ -102,22 +108,10 @@
       "source": "Reuters"
     },
     {
-      "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOYnUxZ3ktSWZhbU0tVkFOdjMzaFhpV193VGRyMU10azczRXVEanRQYWZ5dkNnTTg2UHpRRGtVRVVIWmN4cERxNjJQTWZpSG9UbTVYeFJZTkU3ajhwdGZOMElkWEFoclJBYW4wQmIwUXdFVDhCNk9MRVh6QVo1eVVKWF9rYjZ3cmo4RVVxOFNNdjZscDBENXRyWXc5b0luXzdXT0tCSU1lYjJNTG5TejByRTZMMGM4c2k4WDNyNnh4RlFTMkZ0aXlaSzZkWGJIb0tKRktIZWhEQlFjTHR6RUpOZ0NjTURHVHpuTktKZk5Td094Q0VZeGw1eUJUY1BTTVBaT09USGhxR0VGdWhhSEpDLU5YMF96b25nVVEybXNZMlpfZlowc0R0RHNhRk44TGhITkJZSg?oc=5",
-      "published": "Wed, 23 Dec 2026 10:09:00 GMT",
-      "source": "24/7 Wall St."
-    },
-    {
       "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
       "published": "Tue, 08 Dec 2026 21:32:08 GMT",
       "source": "OU Daily"
-    },
-    {
-      "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
-      "published": "Tue, 22 Dec 2026 16:03:56 GMT",
-      "source": "Word In Black"
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -132,22 +126,28 @@
       "source": "WABI"
     },
     {
-      "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
-      "published": "Wed, 16 Dec 2026 12:00:05 GMT",
-      "source": "WGME"
+      "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
+      "published": "Tue, 22 Dec 2026 16:03:56 GMT",
+      "source": "Word In Black"
     },
     {
-      "title": "'The Budget Girl' shares tips for $5 Christmas Gifts - KBTX News 3",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTWZiczA3VW01R1BSVHlDUzlyUzJzQV9MaVBnZk1NRWhJeldQd0JHMFhtTUozMGNCbDBhOFR4bEl0Q2ZzVU1uMGExclpOTDFmSlhnMU5HbkJrS0QyenpBQzNCcG13bFlCR2piSkxkVVkzdGZFSEhnMmY0dEdVNXgtUE5HQmdsVEw4N2tjaA?oc=5",
-      "published": "Fri, 18 Dec 2026 21:00:00 GMT",
-      "source": "KBTX News 3"
+      "title": "How to Make a Budget: A Step-By-Step Guide - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1meUZyZ3lmaFMtN1QzVWpjbkNBMVkySWpqeXI4TlRlb0lxS0RJNUNjNFlPR2ljZGw1YUJmT3ZnU3p1SmhxQlhMU0NZdm1Ba3l1TkZvT1pFR0xrOE1lU0s0Ykx2amg?oc=5",
+      "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+      "source": "NerdWallet"
     },
     {
       "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
       "published": "Thu, 26 Nov 2026 08:00:00 GMT",
       "source": "WBBJ-TV"
+    },
+    {
+      "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
+      "published": "Wed, 16 Dec 2026 12:00:05 GMT",
+      "source": "WGME"
     }
   ],
   "hn_stories": [],
