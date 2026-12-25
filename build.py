@@ -69,6 +69,7 @@ TOPICS = {
     "federal-scholarship-tax-credit-2027-playbook": ["taxes", "family"],
     "estate-planning-basics-playbook": ["family", "taxes"],
     "sports-betting-budget-playbook": ["budgeting", "taxes"],
+    "money-date-playbook": ["budgeting", "family"],
 }
 
 
