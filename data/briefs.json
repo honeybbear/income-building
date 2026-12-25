@@ -1,10 +1,43 @@
 {
-  "generated_at": "2026-12-24T13:06:36Z",
+  "generated_at": "2026-12-25T12:57:23Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
     {
       "id": "t-0",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Money, explained in plain English",
+        "What you should actually know about money",
+        "Money: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What money means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Why You Should Go on a ‘Money Date’ - The Cut (The Cut)",
+        "How to use AI for budgeting, saving, and managing your money - Britannica (Britannica)"
+      ],
+      "sources": [
+        {
+          "title": "Why You Should Go on a ‘Money Date’ - The Cut",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xaTFDZENXM0F1VzZQRkZKNWFhQURILWpmclpDb2dOZXpKUk1YaXQwdlNjbkxlZ2ZGV2RPUUxfOE1CbG01em4xVDFTYXFNMDU1bDBtVktCR3FQemhIRVVZenpVelNSaXVuOFZxQWFWam5scWFIQ3cwV1lIRkM?oc=5",
+          "source": "The Cut"
+        },
+        {
+          "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
+          "source": "Britannica"
+        }
+      ]
+    },
+    {
+      "id": "t-1",
       "kind": "trending-topic",
       "headline_options": [
         "Tips, explained in plain English",
@@ -20,21 +53,21 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
         "Financial adviser shares holiday budgeting tips - WILX (WILX)",
+        "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
         "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
         "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black (Word In Black)"
       ],
       "sources": [
         {
-          "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
-          "source": "OU Daily"
-        },
-        {
           "title": "Financial adviser shares holiday budgeting tips - WILX",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
           "source": "WILX"
+        },
+        {
+          "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
+          "source": "OU Daily"
         },
         {
           "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
@@ -45,51 +78,6 @@
           "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
           "source": "Word In Black"
-        }
-      ]
-    },
-    {
-      "id": "t-1",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Budgeting, explained in plain English",
-        "What you should actually know about budgeting",
-        "Budgeting: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What budgeting means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
-        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
-      ],
-      "sources": [
-        {
-          "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
-          "source": "OU Daily"
-        },
-        {
-          "title": "Financial adviser shares holiday budgeting tips - WILX",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-          "source": "WILX"
-        },
-        {
-          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
-          "source": "WABI"
-        },
-        {
-          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-          "source": "WBBJ-TV"
         }
       ]
     },
@@ -97,44 +85,44 @@
       "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
-        "Holiday, explained in plain English",
-        "What you should actually know about holiday",
-        "Holiday: the honest beginner's guide"
+        "Yahoo, explained in plain English",
+        "What you should actually know about yahoo",
+        "Yahoo: the honest beginner's guide"
       ],
       "angle": "Evergreen explainer on a topic people are actively reading about.",
       "outline": [
-        "What holiday means in plain English",
+        "What yahoo means in plain English",
         "Why it matters for your budget",
         "What the current discussion is saying",
         "Common mistakes",
         "Sensible next steps"
       ],
       "key_points": [
-        "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black (Word In Black)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
+        "Are Trump Accounts worth it? Experts weigh in on pros, cons, and pitfalls. - Yahoo Finance (Yahoo Finance)",
+        "Morningstar says auto-enrolment in workplace plans could boost retirement readiness — CFPs call it a 'cheat code' - Yahoo Finance (Yahoo Finance)",
+        "My daughter, 37, earns $120K and lives with us rent-free — but has only $30K saved. Time for her to make it on her own? - Yahoo Finance (Yahoo Finance)",
+        "Only 3 in 10 homeowners ask about bundling insurance — missing out on $500 a year in savings, Luva data shows - Yahoo Finance (Yahoo Finance)"
       ],
       "sources": [
         {
-          "title": "Financial adviser shares holiday budgeting tips - WILX",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-          "source": "WILX"
+          "title": "Are Trump Accounts worth it? Experts weigh in on pros, cons, and pitfalls. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0cyQ1FjNENjTmZoR05kTFoyRkRwZGhUdG1HNmtmZUJ6QW1LYlNPVW9nblJhUng2VkpLczRXWTQ5WnFZVVEzaWg0aHpvX3drR3o1YmUtRlU1NmpDaVRrNWx0Qk9ySFRyUXlTS1VSUXhxeTF1M0tmRGJWMjZsQmtLbkJTQkRmWVphUllDc0hsR20xa3VzdE96SnV2cUVnWGNweUZQV1FIU1Jvc1h2UG1zZHJkdE1Qc21iTXkwb0xpamVPWUpNQXN2eFdxcHl3NzZFcFo4eU5Ka3JRNXZ6MzNZ?oc=5",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
-          "source": "WABI"
+          "title": "Morningstar says auto-enrolment in workplace plans could boost retirement readiness — CFPs call it a 'cheat code' - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzV1RU5EaTZpdWpnVk51bGF4cWQ1V3Z1eVNlbHQzam1lcHF1dksxZmxtdWc3c1NiY05JdXA5Zy1TSmozckdudTRMWGJUQXNvLVNjX0NJWFZOT3hNTGRxTHNUTjZrVzdCUjhESjdfbzhNZ2Qxc1ZSbk45VFo0Zk5iWU9kTzhDVWJCMVhqVWM5UEJlcEVqTUdQeUhhWjd4MUlRdFhBMHJxVHRsdw?oc=5",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
-          "source": "Word In Black"
+          "title": "My daughter, 37, earns $120K and lives with us rent-free — but has only $30K saved. Time for her to make it on her own? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTdGVFVRUWVwbXVRTlp3dTM2RFpVT2dYWVZWdmF3bUwyaDdUYk9lTTVJNGtMT1RKSmxQeHc5VFJweGZQTUR6Si10VVVNeVVGZ3JBS2NXS0RQbG1BYUYyQ1ZGdXR3SW9qZkE4WnNRbkRlMW41a0V6YmJXTXNuemRYWVJZdWV2dnNWbl85YTNoWEpYRU51NGtSaw?oc=5",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-          "source": "WBBJ-TV"
+          "title": "Only 3 in 10 homeowners ask about bundling insurance — missing out on $500 a year in savings, Luva data shows - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUMyV09kbkRTbUI4NWV2RkRSUk5jUHVINzF6VklLdHA1SnFFRGUzWGxuVURNY25HRHVWZ1Y1RzYwYlRkMWtYeTdaVGU5UVBnTXlSMnVNVzBya2l3eHRCR21KMFNnMmRMN1JKVnp4VEw2amt5ZTB2S3BTN0VSQS1nRFo1dUxZSkQ0VlZBMFdmRQ?oc=5",
+          "source": "Yahoo Finance"
         }
       ]
     }
