@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:57:23Z",
+  "generated_at": "2026-12-26T12:18:53Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -85,44 +85,26 @@
       "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
-        "Yahoo, explained in plain English",
-        "What you should actually know about yahoo",
-        "Yahoo: the honest beginner's guide"
+        "Saving, explained in plain English",
+        "What you should actually know about saving",
+        "Saving: the honest beginner's guide"
       ],
       "angle": "Evergreen explainer on a topic people are actively reading about.",
       "outline": [
-        "What yahoo means in plain English",
+        "What saving means in plain English",
         "Why it matters for your budget",
         "What the current discussion is saying",
         "Common mistakes",
         "Sensible next steps"
       ],
       "key_points": [
-        "Are Trump Accounts worth it? Experts weigh in on pros, cons, and pitfalls. - Yahoo Finance (Yahoo Finance)",
-        "Morningstar says auto-enrolment in workplace plans could boost retirement readiness — CFPs call it a 'cheat code' - Yahoo Finance (Yahoo Finance)",
-        "My daughter, 37, earns $120K and lives with us rent-free — but has only $30K saved. Time for her to make it on her own? - Yahoo Finance (Yahoo Finance)",
-        "Only 3 in 10 homeowners ask about bundling insurance — missing out on $500 a year in savings, Luva data shows - Yahoo Finance (Yahoo Finance)"
+        "How to use AI for budgeting, saving, and managing your money - Britannica (Britannica)"
       ],
       "sources": [
         {
-          "title": "Are Trump Accounts worth it? Experts weigh in on pros, cons, and pitfalls. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0cyQ1FjNENjTmZoR05kTFoyRkRwZGhUdG1HNmtmZUJ6QW1LYlNPVW9nblJhUng2VkpLczRXWTQ5WnFZVVEzaWg0aHpvX3drR3o1YmUtRlU1NmpDaVRrNWx0Qk9ySFRyUXlTS1VSUXhxeTF1M0tmRGJWMjZsQmtLbkJTQkRmWVphUllDc0hsR20xa3VzdE96SnV2cUVnWGNweUZQV1FIU1Jvc1h2UG1zZHJkdE1Qc21iTXkwb0xpamVPWUpNQXN2eFdxcHl3NzZFcFo4eU5Ka3JRNXZ6MzNZ?oc=5",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Morningstar says auto-enrolment in workplace plans could boost retirement readiness — CFPs call it a 'cheat code' - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzV1RU5EaTZpdWpnVk51bGF4cWQ1V3Z1eVNlbHQzam1lcHF1dksxZmxtdWc3c1NiY05JdXA5Zy1TSmozckdudTRMWGJUQXNvLVNjX0NJWFZOT3hNTGRxTHNUTjZrVzdCUjhESjdfbzhNZ2Qxc1ZSbk45VFo0Zk5iWU9kTzhDVWJCMVhqVWM5UEJlcEVqTUdQeUhhWjd4MUlRdFhBMHJxVHRsdw?oc=5",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "My daughter, 37, earns $120K and lives with us rent-free — but has only $30K saved. Time for her to make it on her own? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTdGVFVRUWVwbXVRTlp3dTM2RFpVT2dYWVZWdmF3bUwyaDdUYk9lTTVJNGtMT1RKSmxQeHc5VFJweGZQTUR6Si10VVVNeVVGZ3JBS2NXS0RQbG1BYUYyQ1ZGdXR3SW9qZkE4WnNRbkRlMW41a0V6YmJXTXNuemRYWVJZdWV2dnNWbl85YTNoWEpYRU51NGtSaw?oc=5",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Only 3 in 10 homeowners ask about bundling insurance — missing out on $500 a year in savings, Luva data shows - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUMyV09kbkRTbUI4NWV2RkRSUk5jUHVINzF6VklLdHA1SnFFRGUzWGxuVURNY25HRHVWZ1Y1RzYwYlRkMWtYeTdaVGU5UVBnTXlSMnVNVzBya2l3eHRCR21KMFNnMmRMN1JKVnp4VEw2amt5ZTB2S3BTN0VSQS1nRFo1dUxZSkQ0VlZBMFdmRQ?oc=5",
-          "source": "Yahoo Finance"
+          "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
+          "source": "Britannica"
         }
       ]
     }

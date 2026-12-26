@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T12:57:23Z",
+  "fetched_at": "2026-12-26T12:18:53Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,50 +9,50 @@
   "topics": [
     {
       "keyword": "money",
-      "mentions": 8
+      "mentions": 10
     },
     {
       "keyword": "tips",
       "mentions": 8
     },
     {
-      "keyword": "yahoo",
-      "mentions": 5
+      "keyword": "saving",
+      "mentions": 7
     },
     {
       "keyword": "budgeting",
-      "mentions": 5
-    },
-    {
-      "keyword": "saving",
-      "mentions": 5
-    },
-    {
-      "keyword": "finance",
-      "mentions": 4
-    },
-    {
-      "keyword": "year",
-      "mentions": 4
+      "mentions": 6
     },
     {
       "keyword": "holiday",
       "mentions": 4
     },
     {
-      "keyword": "budget",
+      "keyword": "these",
       "mentions": 3
     },
     {
-      "keyword": "pros",
+      "keyword": "save",
+      "mentions": 3
+    },
+    {
+      "keyword": "today",
+      "mentions": 3
+    },
+    {
+      "keyword": "smart",
+      "mentions": 3
+    },
+    {
+      "keyword": "still",
       "mentions": 2
     },
     {
-      "keyword": "cons",
+      "keyword": "rates",
       "mentions": 2
     },
     {
-      "keyword": "financial",
+      "keyword": "year",
       "mentions": 2
     }
   ],
@@ -60,52 +60,52 @@
   "discussion_highlights": [],
   "news": [
     {
+      "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbHRRR0N0eHBYbHNVRUZRRUx5QmJrWm5fZ2VDSzF5Y3dqZ2pXdXFCWFc3S1YybHJjTGdmMDAtZF81a2NySG52Y0pEYUxRNzFlbTFQVzFzTkNfdXZMeXNIZ0tjMGFUUENGRjJCLV9wSFJMTUc4cHVnZndVV2IzaVlrRUVzZVRCUXNoblVHNmZQRm9tLV80cmFQc2E3anlXd1FNYWNGS3ZjMGhvQUo4cFJJWG1jdTNCYTVZY2R0YUQtZ1JNSnNhbndWcmxwNVNwc3VEbnJzNkl1UGMxM0RvWHhieHRlUnl3WFE2Y3E4?oc=5",
+      "published": "Fri, 25 Dec 2026 16:48:00 GMT",
+      "source": "24/7 Wall St."
+    },
+    {
       "title": "Why You Should Go on a ‘Money Date’ - The Cut",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xaTFDZENXM0F1VzZQRkZKNWFhQURILWpmclpDb2dOZXpKUk1YaXQwdlNjbkxlZ2ZGV2RPUUxfOE1CbG01em4xVDFTYXFNMDU1bDBtVktCR3FQemhIRVVZenpVelNSaXVuOFZxQWFWam5scWFIQ3cwV1lIRkM?oc=5",
       "published": "Thu, 24 Dec 2026 13:00:06 GMT",
       "source": "The Cut"
     },
     {
-      "title": "Are Trump Accounts worth it? Experts weigh in on pros, cons, and pitfalls. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0cyQ1FjNENjTmZoR05kTFoyRkRwZGhUdG1HNmtmZUJ6QW1LYlNPVW9nblJhUng2VkpLczRXWTQ5WnFZVVEzaWg0aHpvX3drR3o1YmUtRlU1NmpDaVRrNWx0Qk9ySFRyUXlTS1VSUXhxeTF1M0tmRGJWMjZsQmtLbkJTQkRmWVphUllDc0hsR20xa3VzdE96SnV2cUVnWGNweUZQV1FIU1Jvc1h2UG1zZHJkdE1Qc21iTXkwb0xpamVPWUpNQXN2eFdxcHl3NzZFcFo4eU5Ka3JRNXZ6MzNZ?oc=5",
-      "published": "Tue, 22 Dec 2026 15:36:01 GMT",
+      "title": "Over 60? These 3 tax breaks could save you thousands - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmtDV2pFU3B0VGVkZS1rcFM5X2RwR01nSDdZeFRxZ3dRSnVaeWdDSGF3V1N6VEVxRGhGWjE0TnJnaUZjSzA3R0J6Zm9KWm96NmRSamp0OTRuWmNkaDRDNEt4ZGIxQ3hkN3pPeWJEZl9hdEpqTVVBbUFSNXJEQWhrWmh6c2xpUWJtMzFxMG9UNUs1bmZKWjdmVEZSR2I1NmY3UkVYVVQ2QlZFQ2VsTW9hX2M5SzlHekIzMlRzRHNvSS1DUQ?oc=5",
+      "published": "Sat, 26 Dec 2026 10:03:00 GMT",
+      "source": "USA Today"
+    },
+    {
+      "title": "Mortgage and refinance interest rates today, Saturday, December 26, 2026: 30-year rates well over 7% - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONzJCVy1Sb3p2S2ROOGZKR1RIb29uX3Rub3pYNjVreHVWWHFFNkhvNHFfOEEtNmdiOUlIcXJIZkY2RWNqTXhjYy1vUzZsc3JMaXdGU1c3RHBvTkFSbFFjbFFBak9ubHRPNTdNMmtTZ0NGYlVlN3hwQmcyT1RwRjFCRGtEZDhHaE1qNFhYdEZTbEhnOUtSSWtyZE12cWxIVlRqZnh6S1ZXS0pmVFR0TmxRb2hBSFpEeThlcUhnUE1hWHhHOE13Z1laRUZVVGN1LXFKN3RsTnI5Mlcwa3kwcUM1SEM1dXVoUWZFUzQ0RnpENmF4VzBBSVNLalZzUGxjWTRf?oc=5",
+      "published": "Sat, 26 Dec 2026 11:00:00 GMT",
       "source": "Yahoo Finance"
     },
     {
-      "title": "6 Financial and Investing Wellness Steps to Take As 2027 Approaches - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclIzUUxDSFdQWjFUQ3l1YklwVnpUVGllcWF4VndManIyNmhwSXI2c0JCVzVXTmdxeHpndzFOYmtOX3QtclMxbUNhdDZ6bXd1LWc0TTg4M0t3bUhjNlZBZVdvUHZZWXVQTzRFeklkZ3V5dWhqNzRVRGM4aDR6ek1veDJzRmdYcHBvdlFtcnlKMW5WRzQ0a0E4UGstN1YwbEZmLXY5Rzk4enNBdkdJOTZPVU9Ld280WkFE?oc=5",
-      "published": "Wed, 23 Dec 2026 10:03:00 GMT",
-      "source": "Business Insider"
+      "title": "AI can help manage your finances. Banks have concerns - PBS",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjVEWHF3SzMzZmpuNlp4b0ZDOTliZ3Q5Z01pN0JOQXFrMWhtYkt3ZExpLXZQbmZRcFo3R0Y0a1lYbXVyX0FPUF83NWs1QVByazhnUzJsdGRHOWpRcndoMjcwcjBZUF9rNV91U2RuaDFPRWhtQUprMXB4QjRCM0U1elpxSC1IQnQ5dk9nbERDcFhTeVU?oc=5",
+      "published": "Wed, 23 Dec 2026 21:23:00 GMT",
+      "source": "PBS"
     },
     {
-      "title": "Morningstar says auto-enrolment in workplace plans could boost retirement readiness — CFPs call it a 'cheat code' - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzV1RU5EaTZpdWpnVk51bGF4cWQ1V3Z1eVNlbHQzam1lcHF1dksxZmxtdWc3c1NiY05JdXA5Zy1TSmozckdudTRMWGJUQXNvLVNjX0NJWFZOT3hNTGRxTHNUTjZrVzdCUjhESjdfbzhNZ2Qxc1ZSbk45VFo0Zk5iWU9kTzhDVWJCMVhqVWM5UEJlcEVqTUdQeUhhWjd4MUlRdFhBMHJxVHRsdw?oc=5",
-      "published": "Fri, 25 Dec 2026 10:30:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "The pros and cons of alternative assets in 401(k)s - The Week",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUpjTy1sR2FDcm5hc3pYNWxUbzVfSXMwSGY0Ry1pNHUySElVa0EzX1FIYV9kUTNJbVo4VWZTcm9VTW1xMnRNM0JLeUtIcDhUS3RmUzlHVnBCY0RhNzFETDZZbVIwZXpseWZQX3Z6QzdMcXltMVotQlg4Z1F0SGE3SGUtSElZamlGNTIxdU5uWHQ?oc=5",
-      "published": "Fri, 25 Dec 2026 07:00:00 GMT",
-      "source": "The Week"
-    },
-    {
-      "title": "My daughter, 37, earns $120K and lives with us rent-free — but has only $30K saved. Time for her to make it on her own? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTdGVFVRUWVwbXVRTlp3dTM2RFpVT2dYWVZWdmF3bUwyaDdUYk9lTTVJNGtMT1RKSmxQeHc5VFJweGZQTUR6Si10VVVNeVVGZ3JBS2NXS0RQbG1BYUYyQ1ZGdXR3SW9qZkE4WnNRbkRlMW41a0V6YmJXTXNuemRYWVJZdWV2dnNWbl85YTNoWEpYRU51NGtSaw?oc=5",
-      "published": "Fri, 25 Dec 2026 12:30:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Only 3 in 10 homeowners ask about bundling insurance — missing out on $500 a year in savings, Luva data shows - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUMyV09kbkRTbUI4NWV2RkRSUk5jUHVINzF6VklLdHA1SnFFRGUzWGxuVURNY25HRHVWZ1Y1RzYwYlRkMWtYeTdaVGU5UVBnTXlSMnVNVzBya2l3eHRCR21KMFNnMmRMN1JKVnp4VEw2amt5ZTB2S3BTN0VSQS1nRFo1dUxZSkQ0VlZBMFdmRQ?oc=5",
-      "published": "Fri, 25 Dec 2026 10:00:00 GMT",
-      "source": "Yahoo Finance"
+      "title": "Where in Europe Can People Still Afford a Vacation? - Visual Capitalist",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0tGR0NoM21VNEsyVmJLdkFIeko2QVExVkszVUNGSzNCVUVMRkNZemNlb3F4WXM0dHRKQWl0RmZhallocjdua0ZiNzY3eDMtMV8ta2VtRkxFTHUzRUZrWWNsMzlsRnEyUDZMS21wOHhVcFFvdUhBdDJTcmU2NDEzN3JmU3lUZEVJQVZZNw?oc=5",
+      "published": "Sat, 26 Dec 2026 03:42:05 GMT",
+      "source": "Visual Capitalist"
     },
     {
       "title": "Mom, Dad: We Need to Talk About Scams - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVFRalRSX2NyajlXakhoWWR3NWk4Y09faGR2UlN1MGtYY3Y1SFRmNzQ5YjVQb0M3bXMzdlF6SVl1WW96cS1uRjhIX0ZTTmlhTUVUMzhqV1ZsQ1NFSjJ2dkZURTJxa1FVR2xLQTJpdkhuYzBISFdzOVlyV1BHWHFOeC1Wbw?oc=5",
       "published": "Thu, 24 Dec 2026 12:00:00 GMT",
       "source": "Morningstar"
+    },
+    {
+      "title": "The pros and cons of using AI for personal finances - NPR",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWdRTDh3aXdRc3B6SGRKMWNBbDlLM3ZCRFVFMnFqX0hpeDVfbnpxVjFZeE9mMzBoeWpTaHBVVEFSSGdKVEZnUlVDU2VYWi1KT3podFppdkJqZ3htVTVMYnBwZWkyT0pFRjNCYWF6LWt2Z1Q4aFJmbEd5SU11NHpSOGpiYjBLRkh3ZHp1QmdxWkdwbU9mc0NkVXpvLTQ?oc=5",
+      "published": "Wed, 23 Dec 2026 23:04:13 GMT",
+      "source": "NPR"
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -132,16 +132,16 @@
       "source": "Word In Black"
     },
     {
-      "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "source": "Britannica"
-    },
-    {
       "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
       "published": "Wed, 16 Dec 2026 12:00:05 GMT",
       "source": "WGME"
+    },
+    {
+      "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "Britannica"
     },
     {
       "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS17.com",
