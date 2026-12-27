@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:18:53Z",
+  "generated_at": "2026-12-27T12:33:12Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -21,7 +21,7 @@
       ],
       "key_points": [
         "Why You Should Go on a ‘Money Date’ - The Cut (The Cut)",
-        "How to use AI for budgeting, saving, and managing your money - Britannica (Britannica)"
+        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)"
       ],
       "sources": [
         {
@@ -30,9 +30,9 @@
           "source": "The Cut"
         },
         {
-          "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
-          "source": "Britannica"
+          "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
+          "source": "AOL.com"
         }
       ]
     },
@@ -53,12 +53,17 @@
         "Sensible next steps"
       ],
       "key_points": [
+        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)",
         "Financial adviser shares holiday budgeting tips - WILX (WILX)",
         "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black (Word In Black)"
+        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)"
       ],
       "sources": [
+        {
+          "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
+          "source": "AOL.com"
+        },
         {
           "title": "Financial adviser shares holiday budgeting tips - WILX",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
@@ -73,11 +78,6 @@
           "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
           "source": "WABI"
-        },
-        {
-          "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
-          "source": "Word In Black"
         }
       ]
     },
@@ -98,13 +98,13 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "How to use AI for budgeting, saving, and managing your money - Britannica (Britannica)"
+        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)"
       ],
       "sources": [
         {
-          "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
-          "source": "Britannica"
+          "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
+          "source": "AOL.com"
         }
       ]
     }
