@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T12:33:12Z",
+  "fetched_at": "2026-12-28T15:25:01Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,7 +9,7 @@
   "topics": [
     {
       "keyword": "money",
-      "mentions": 8
+      "mentions": 12
     },
     {
       "keyword": "tips",
@@ -17,22 +17,30 @@
     },
     {
       "keyword": "saving",
+      "mentions": 7
+    },
+    {
+      "keyword": "budgeting",
+      "mentions": 6
+    },
+    {
+      "keyword": "news",
+      "mentions": 5
+    },
+    {
+      "keyword": "year",
       "mentions": 5
     },
     {
       "keyword": "holiday",
-      "mentions": 4
-    },
-    {
-      "keyword": "budgeting",
-      "mentions": 4
-    },
-    {
-      "keyword": "smart",
-      "mentions": 3
+      "mentions": 5
     },
     {
       "keyword": "com",
+      "mentions": 4
+    },
+    {
+      "keyword": "spending",
       "mentions": 3
     },
     {
@@ -40,74 +48,58 @@
       "mentions": 3
     },
     {
-      "keyword": "refinance",
-      "mentions": 2
+      "keyword": "have",
+      "mentions": 3
     },
     {
-      "keyword": "rates",
-      "mentions": 2
-    },
-    {
-      "keyword": "today",
-      "mentions": 2
-    },
-    {
-      "keyword": "sunday",
-      "mentions": 2
+      "keyword": "mean",
+      "mentions": 3
     }
   ],
   "questions": [],
-  "discussion_highlights": [
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "source": "Hacker News",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "score": 68,
-      "comments": 15
-    }
-  ],
+  "discussion_highlights": [],
   "news": [
     {
-      "title": "Why You Should Go on a ‘Money Date’ - The Cut",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xaTFDZENXM0F1VzZQRkZKNWFhQURILWpmclpDb2dOZXpKUk1YaXQwdlNjbkxlZ2ZGV2RPUUxfOE1CbG01em4xVDFTYXFNMDU1bDBtVktCR3FQemhIRVVZenpVelNSaXVuOFZxQWFWam5scWFIQ3cwV1lIRkM?oc=5",
-      "published": "Thu, 24 Dec 2026 13:00:06 GMT",
-      "source": "The Cut"
+      "title": "How to master the 'Great Lock In' money trend - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3QyLTdPdmdqOFBsUVN5bWQxSFUtcWVJNHNOM21lWTRtU0kyWF92aVNRZEZ4SnhvaHBxRE93TWJKSTJYdmxGRUtsS25xSkRialBrdUNielBVRzUwM3MtdWdJYUFnN1R2YTF6LXI5X3dDSlBwTktLMkp3ZnRuTV9SNGQ1T0VoZU1WQ2J4NTExN0Y3Ni03blJhV1huRnB5U2hhVlpYdVlFRWoxYkd3MjVmZjVXeVRFQWZpdW9MdVpWRnhheHFMYVp3ag?oc=5",
+      "published": "Sun, 27 Dec 2026 05:01:00 GMT",
+      "source": "The Detroit News"
     },
     {
-      "title": "Mortgage and refinance interest rates today, Sunday, December 27, 2026: Purchase and refinance rates mixed compared to last week - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPS09GYTVXZ1RJRlpLMzVQR0dWQ2VuaEFvRmt0aUpERWswUzNfTTF6SzNqeld4MHFQQ3RUcVRFZGpoaDh0aE1xUURuVlJTVTJtRmNTTDVyRHV1Tk5tYkU1X0tpVlp5bEFZRzlkSHN1ODFxOUpNOTZNOHlhX0hzV1FzWnB5ZU1YYndfMmlMM1h5TlJOOTZOREw4SlAxNVY0aGxMNU9vN0E3N1Z1T25xTFotNW00ZThMV25NUW82WEdOa2pHcWxCV0kwUXZadGRhd3luODZ0dE9BX1ZwWHA4UlpwUF8wbk42SE1pUDZURVJJNnBqQ2lhUGctRDBodWJqdWJHNGtra3NrV1dfakpmWHU3SEJ3LUlZaUtkWHhwY2l6eHkwaFpUclJj?oc=5",
-      "published": "Sun, 27 Dec 2026 11:00:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "5 Smart Moves for the Low-Tax Window Between Your Final Paycheck and RMDs - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczlfamZ1RFRnd3pwVlVMYmMwdko0Y19JalA1Y1pKYkNRdkdLOWc2R0c1dzhEcXZnamh5bmV3b0JpNzBfaXNFcW5CLWEweWtvNnFtSjhLSURhdC1MZHNoWTdaTzhZY29kYU5scmJaWWw5QzhyclZFaUpWY2k3MTRhYnJjOEpaZUh4dlJScjljekdqdGRPSkJnU1BodTRtUQ?oc=5",
-      "published": "Sun, 27 Dec 2026 11:00:00 GMT",
-      "source": "Kiplinger"
-    },
-    {
-      "title": "Here’s some achievable financial tactics and resolutions for a more prosperous, less stressful 2027 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFJ6ZHhyaWVYVkJfTjJ0M1NyXzFKTDE0bjhLUUlaUlNaLW41enV2Z3o2QXFJdTh3M1dNZEhjQWVhWmhQYTFlWUpuVG9vTzNyVm42UHZ2SE5iYlkzTDFDeU9VSnJ1UW5YWm1OYmlwOGFuc0FPaExYTHozSnZFV041TjMtY2ZEd2lxc3plT2lWUmNaY3RZSkxQYW44RjhqanczYm4wbG1n?oc=5",
-      "published": "Sun, 27 Dec 2026 10:00:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "He Paid His Father About $200,000 Over 23 Years for 27 Acres He'd Been Promised. The Deed Stayed in His Parents' Names, and Mom's Trust Gave Him 44%. A Massachusetts Court Gave Him All of It - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQNFNSOHF5cUNSVklFRmZTRXc0YTh6SU9DQlVPTE9ZWEk2cXhNNFJiaVlFMmZUMWV3QldwVS1tbXV6MkZqeHVsM0k3R0R1Z053dFVhdUwtSU9WUGQ4VndjOFBfbXNyRkZjT2NoNFk5eUpjVEliamxKSDhnel9GdWhxWUlBLW5fZWs0dkRXR1Y5X0g1bVBLc280c2s1SVFyWmhiSlFCYzEtMkY0czRXLWhlQ0FDYnktaHIwY0JnRnpLeEhDQ01PZzlfZ2N4LUpEQlBFbl9xQXFyZVpxRC1QY280NjZwRFVUR1ZQWVNISExyd2l4UmNhalVzekZISGh3MzNoR3Zkb1YzWVRIOXFoY2VNdHYxWEp5cFVILVludUEzNllpWlVXS1FWSTlmeVJWRU5QSWt3NHlwa3ZkVTZvb1B4N210Sm1uRENTaXFpUGktZzlEUQ?oc=5",
-      "published": "Sat, 26 Dec 2026 10:06:00 GMT",
-      "source": "24/7 Wall St."
-    },
-    {
-      "title": "When Should You Claim Social Security? Readers Tell Us How They Decided - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWdmbWV5cldZRWJsZWNiNzVaeFphS05Kc2haUVpZaGRYWGZaRGpUWHJCZUlaVnVXMm1VY1BaemtSLTVNdlpkVUZjS2RxdFpRemdPcnU4UFhEenNRdUQyQzFWR1drWjVLa0gyOE9FZF82Z1M0YVJSVHRHazU4Ni16dW52aE9qcF9TUUxDODgtN3puZy1pTXZxVTZqOE55NTlQS25SOXNkZ2daeUR4VzU1V0dZcDZiMEpReGdrZjFFbGhSMjVuaVE?oc=5",
-      "published": "Sun, 27 Dec 2026 05:23:28 GMT",
+      "title": "A Guide to Picking a Continuing-Care Retirement Community - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDFaOXBMU0t2a1FiVnZvTmZaVzRTMDlRLVc3U1RoaVVPNjNUdVFRU20tLXpvN3FPcDBpNVB1bDFISGJBUno4V1dZYVdnSXE4ajlab3FnY0dWVjJrOE9xZnZERE5Na0ZBbjF6MFFFQlFhMUI0SExwZVViYmM0MEdOOVJuWTdrOXV3WlhJZjh0MGh0Y1ZKSXdxYnhfbnhBWXdHaEFTaEVKNUg0Wml2dF83VnJ5NWI?oc=5",
+      "published": "Sun, 27 Dec 2026 20:00:00 GMT",
       "source": "WSJ"
     },
     {
-      "title": "Mom, Dad: We Need to Talk About Scams - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVFRalRSX2NyajlXakhoWWR3NWk4Y09faGR2UlN1MGtYY3Y1SFRmNzQ5YjVQb0M3bXMzdlF6SVl1WW96cS1uRjhIX0ZTTmlhTUVUMzhqV1ZsQ1NFSjJ2dkZURTJxa1FVR2xLQTJpdkhuYzBISFdzOVlyV1BHWHFOeC1Wbw?oc=5",
-      "published": "Thu, 24 Dec 2026 12:00:00 GMT",
+      "title": "'I Never Thought I Would Be a Millionaire': 37 Years Later, Here We Are - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHZhejRTOXJVUDVkSVFTRUVmQXNweEpuMzZZdEVHeXM5S1J1d0s1TjJJMEFhYVFoZHJhY2ZrU2R5cDMwMDFaS1Z2RUV0ZWhiMklWcUM3WkRnTDZiRkVjWHh5VDdhbUZ5Vjh0MUdjYWVPdjdMTGdOSENaN2k0QTZnOEVoYXM0eDMtWWtmZWNicTllQVNIM3BCaWJMclB3STFtNkR4WXp3?oc=5",
+      "published": "Sat, 26 Dec 2026 16:00:00 GMT",
+      "source": "Kiplinger"
+    },
+    {
+      "title": "A Money To-Do List for the Year, From a Reporter Who’s Spent Decades on the Beat - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSDNQb050U0hHZkpIOHNtNzhvSVpiMmliaDFsUmRWbVBlc3FGa216RjFKNDl0aGhqTThKUktDQWxSbkE3U2hhS0tvdzRKN245R29iMWdUT0JObk5uZHdZUi1vTDdNZHZSY0UyN1FxSTBhMTNNR0diWVZUS19OOXdiTGctNA?oc=5",
+      "published": "Mon, 28 Dec 2026 11:00:19 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Smart Money Moves to Make in 2027 - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2RMOWk4Y0MxVFRBM0lhc3hQMzRaRlBnY1N1N3VYTHllRU1XajBYVGxLTFhXdFY2aS1aVXpUd1NHcmlqejEzX25UQWNaNTlOanRsbUFNVjI4b29oMGp6aE1jUkhhb3NLSzFsb0RVVmlNdFRjWDJBdEtzSGlnWmFleGVVOVpZQmNJZ1VzWA?oc=5",
+      "published": "Mon, 28 Dec 2026 10:00:00 GMT",
+      "source": "WSJ"
+    },
+    {
+      "title": "Budgeting for Long-Term Care? Here’s What It Could Cost - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlNwZS1KdlplRFVxOHRtcWcyMlZvVG5GcjM4SkNXMHRIUEYxTG1QaElLaTZvS3p3TGFMOUdnN19rT3RoUGVPYjQweTA0UERRTDZFZC13UjllcnRzTG5kMHlNN1FqN1hoWmxaY2tIWEFjVWZ2Tl9OYW5Xa0pmNHhyV2hlTUxmZFJrZkV5RFVHUkF4WjhOdHhLSHV3?oc=5",
+      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
       "source": "Morningstar"
+    },
+    {
+      "title": "Where to Invest in 2027 - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WczRUeEN4aWg3VWpxUmhPNWtBU3FaaUFULWE5ODBrUENiZHNkVXdYQkJaSlpyV1liMXgxSGYxTFVSaGt2Tlk2dlE3eTVsUWVXU1c5M01nUDVod2hra1RzLUdkTkp1NjRqTHRN?oc=5",
+      "published": "Sat, 26 Dec 2026 14:00:00 GMT",
+      "source": "Kiplinger"
     },
     {
       "title": "Liz Weston: Gifted painting is now worth $30,000. How much tax will I owe if I sell it? - OregonLive.com",
@@ -116,22 +108,16 @@
       "source": "OregonLive.com"
     },
     {
-      "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
-      "published": "Sat, 26 Dec 2026 21:31:02 GMT",
-      "source": "AOL.com"
-    },
-    {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "source": "WILX"
     },
     {
-      "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
-      "published": "Tue, 08 Dec 2026 21:32:08 GMT",
-      "source": "OU Daily"
+      "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
+      "published": "Sat, 26 Dec 2026 21:31:02 GMT",
+      "source": "AOL.com"
     },
     {
       "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
@@ -140,34 +126,41 @@
       "source": "WABI"
     },
     {
+      "title": "How to Make a Budget: A Step-By-Step Guide - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1meUZyZ3lmaFMtN1QzVWpjbkNBMVkySWpqeXI4TlRlb0lxS0RJNUNjNFlPR2ljZGw1YUJmT3ZnU3p1SmhxQlhMU0NZdm1Ba3l1TkZvT1pFR0xrOE1lU0s0Ykx2amg?oc=5",
+      "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+      "source": "NerdWallet"
+    },
+    {
+      "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "WBBJ-TV"
+    },
+    {
       "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
       "published": "Wed, 16 Dec 2026 12:00:05 GMT",
       "source": "WGME"
     },
     {
-      "title": "Smart Tips for Healthy, Budget-Friendly Holiday Meals - Word In Black",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmMwV212RlNlX2hsaUdBSEl0eTlWOXFsWkxBb25jenJka1Y2a2J4R0tYdl9zVWRrY0VBc1JCR3RVZEY5X1VmN0pOU0t2S1lBUVktWTZKZFJDMjV3ZTBPZVJqRW9VQUhmbzZSaXVGa0RtVVg5Y0pDclZmV1U5TUg5VGRxYTJxMnhRUlVURFFR?oc=5",
-      "published": "Tue, 22 Dec 2026 16:03:56 GMT",
-      "source": "Word In Black"
+      "title": "Making a list, checking your budget twice: Holiday spending tips - The Pennsylvania State University",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPekxhMmFVcEJfTURwR3NXelIzQWRsenZxX05RaWxnUWM3dHYzc2FIbVk4SkdseE1yVW9vek9wZmlBdjRETklXUHBlYU9RR2NENHFFaVB6cmpNMjJfVFZDMUowMFVGZjNwbjNtMnNadmhmY1I2eWl2Q1NFYTdpZHZFdC16Y3lqTEdsam5Pa3lkNmpPRWdETUhzOWh1N1FlVC1FUlNha1pwWVlRaGZFZi1rUHNUVQ?oc=5",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "The Pennsylvania State University"
+    }
+  ],
+  "hn_stories": [],
+  "trending_searches": [
+    {
+      "term": "schd stock",
+      "source": "Google Trends US"
     },
     {
-      "title": "Spending smart this holiday season: tips from empowerment strategist Veronica Alston - CBS17.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTBpZWJtT09JT3dvc0R3b0l6Wll5V2dvYS0xOXpJMHdkLWRSa0NITGV2dHFFbFh3TW5QeGZlMW9yR2pGbXZCY090Y3I2NlhOTkt4dXNsOFM4MjBERC1OVmdnOHp6dlN0ZDlhNlRTR1Z2YUZSOVNaSXd0OGJ4SEpvckpVWnpkZE5GWU9ZMFJNWG0wMVZjUWtOMGx5ZGg2UXUyVjI3cmI3SklJY1NaSEstSlVOSHhKQdIBuwFBVV95cUxPRFByWXpZVkNuS2VMZzRIT2k5eGozN1Q2bHA1dThtczhEQk9LY0FvV0Fqa0o2RjJRWkVoREFOY2tocy10NUhUNGVUdlNycEpWWW1DLWVMRkJBX0U1bnduZmNxTmhyTTIwV25YZGVLd2p1ZjlkQ0FSek9xV2kzZEs4cGo1Y0V2VjhULTB1al8zd0JyRFVzOU0wTzhoNGlfb3J4VUZuVk5NazU0OXhEOVVrMG12clBUZWVKOTdB?oc=5",
-      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "source": "CBS17.com"
+      "term": "dell stock",
+      "source": "Google Trends US"
     }
   ],
-  "hn_stories": [
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "score": 68,
-      "comments": 15,
-      "source": "Hacker News"
-    }
-  ],
-  "trending_searches": [],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
     "reddit r/financialindependence: HTTP Error 403: Blocked"
