@@ -70,6 +70,7 @@ TOPICS = {
     "estate-planning-basics-playbook": ["family", "taxes"],
     "sports-betting-budget-playbook": ["budgeting", "taxes"],
     "money-date-playbook": ["budgeting", "family"],
+    "schedule-c-side-hustle-cleanup-playbook": ["taxes", "income"],
 }
 
 
