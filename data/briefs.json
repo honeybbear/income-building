@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:25:01Z",
+  "generated_at": "2026-12-29T14:26:09Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -20,36 +20,81 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "How to master the 'Great Lock In' money trend - The Detroit News (The Detroit News)",
         "A Money To-Do List for the Year, From a Reporter Who’s Spent Decades on the Beat - Bloomberg.com (Bloomberg.com)",
-        "Smart Money Moves to Make in 2027 - WSJ (WSJ)",
-        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)"
+        "Few people trust AI with their money. Finance apps are pushing it anyway - Fortune (Fortune)",
+        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)",
+        "How to use AI for budgeting, saving, and managing your money - Britannica (Britannica)"
       ],
       "sources": [
-        {
-          "title": "How to master the 'Great Lock In' money trend - The Detroit News",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3QyLTdPdmdqOFBsUVN5bWQxSFUtcWVJNHNOM21lWTRtU0kyWF92aVNRZEZ4SnhvaHBxRE93TWJKSTJYdmxGRUtsS25xSkRialBrdUNielBVRzUwM3MtdWdJYUFnN1R2YTF6LXI5X3dDSlBwTktLMkp3ZnRuTV9SNGQ1T0VoZU1WQ2J4NTExN0Y3Ni03blJhV1huRnB5U2hhVlpYdVlFRWoxYkd3MjVmZjVXeVRFQWZpdW9MdVpWRnhheHFMYVp3ag?oc=5",
-          "source": "The Detroit News"
-        },
         {
           "title": "A Money To-Do List for the Year, From a Reporter Who’s Spent Decades on the Beat - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSDNQb050U0hHZkpIOHNtNzhvSVpiMmliaDFsUmRWbVBlc3FGa216RjFKNDl0aGhqTThKUktDQWxSbkE3U2hhS0tvdzRKN245R29iMWdUT0JObk5uZHdZUi1vTDdNZHZSY0UyN1FxSTBhMTNNR0diWVZUS19OOXdiTGctNA?oc=5",
           "source": "Bloomberg.com"
         },
         {
-          "title": "Smart Money Moves to Make in 2027 - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2RMOWk4Y0MxVFRBM0lhc3hQMzRaRlBnY1N1N3VYTHllRU1XajBYVGxLTFhXdFY2aS1aVXpUd1NHcmlqejEzX25UQWNaNTlOanRsbUFNVjI4b29oMGp6aE1jUkhhb3NLSzFsb0RVVmlNdFRjWDJBdEtzSGlnWmFleGVVOVpZQmNJZ1VzWA?oc=5",
-          "source": "WSJ"
+          "title": "Few people trust AI with their money. Finance apps are pushing it anyway - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb09GSmlZOFZFSVh6Rk5ZUVdIQ29aZTV2N3prMU01YUZUbEVTdzhaOG84UGZYTmZDMEZRenB6ZDFrY2R0VGhHdVJDN2twdy1qMHhJZllOOFZ0WEt6YmZieE1nY1VqQm9SRzVIR2pTa0RaTnJISGRuNjJrMUNVc1FzWjFZMWttdw?oc=5",
+          "source": "Fortune"
         },
         {
           "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
           "source": "AOL.com"
+        },
+        {
+          "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
+          "source": "Britannica"
         }
       ]
     },
     {
       "id": "t-1",
+      "kind": "trending-topic",
+      "headline_options": [
+        "Budgeting, explained in plain English",
+        "What you should actually know about budgeting",
+        "Budgeting: the honest beginner's guide"
+      ],
+      "angle": "Evergreen explainer on a topic people are actively reading about.",
+      "outline": [
+        "What budgeting means in plain English",
+        "Why it matters for your budget",
+        "What the current discussion is saying",
+        "Common mistakes",
+        "Sensible next steps"
+      ],
+      "key_points": [
+        "Budgeting for Long-Term Care? Here’s What It Could Cost - Morningstar (Morningstar)",
+        "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 - LinkedIn (LinkedIn)",
+        "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 (CNBC TV18)",
+        "Financial adviser shares holiday budgeting tips - WILX (WILX)"
+      ],
+      "sources": [
+        {
+          "title": "Budgeting for Long-Term Care? Here’s What It Could Cost - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlNwZS1KdlplRFVxOHRtcWcyMlZvVG5GcjM4SkNXMHRIUEYxTG1QaElLaTZvS3p3TGFMOUdnN19rT3RoUGVPYjQweTA0UERRTDZFZC13UjllcnRzTG5kMHlNN1FqN1hoWmxaY2tIWEFjVWZ2Tl9OYW5Xa0pmNHhyV2hlTUxmZFJrZkV5RFVHUkF4WjhOdHhLSHV3?oc=5",
+          "source": "Morningstar"
+        },
+        {
+          "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 - LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHd5dXZfMWhqcnN4S3A4U2RMYlFZT3JjeGF6bktIT1REUjlKLUljekNQaThPY0dsNFlSNnBvS21TMHJWU0RWdmxiOXRUTTJKS3JPRndRd25xMGktS3lxR2FpR1Bwdms0bTFYOTNrMTNYM2lFSC1zWnlyMHVqaVl6ZE5GV1ZQZXRFbnBGdmhsWFB1LU5FRjdidEFSem9CcmFuMjhpZG9MNjg2bks5QlNReGFRN2MtMi0way1V?oc=5",
+          "source": "LinkedIn"
+        },
+        {
+          "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHBlRHhZTWRvejN3TDIzUE9fSWNhNjBtOEVlLUFudmp6bTJ6clVGeVpGT2pjVV96LVEyOXctUk94d18tR3R6dzZiMUNMencyNVBMYlFCd1dDWWhuMS10RER3X1JjYTVRMHBJdG82Mlk5dVBKVXVSeDYtM09XUGROajZNQjU4S1ZRTWNyME0wU0tPUE5NYzR3VE9qU05sTHgybWZVTWtDUmJDdG1kQWUxaFhHQWVWY25JcWozQQ?oc=5",
+          "source": "CNBC TV18"
+        },
+        {
+          "title": "Financial adviser shares holiday budgeting tips - WILX",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
+          "source": "WILX"
+        }
+      ]
+    },
+    {
+      "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
         "Tips, explained in plain English",
@@ -65,54 +110,27 @@
         "Sensible next steps"
       ],
       "key_points": [
+        "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 - LinkedIn (LinkedIn)",
+        "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 (CNBC TV18)",
         "Financial adviser shares holiday budgeting tips - WILX (WILX)",
-        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)",
-        "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI (WABI)",
-        "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV (WBBJ-TV)"
+        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)"
       ],
       "sources": [
+        {
+          "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 - LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHd5dXZfMWhqcnN4S3A4U2RMYlFZT3JjeGF6bktIT1REUjlKLUljekNQaThPY0dsNFlSNnBvS21TMHJWU0RWdmxiOXRUTTJKS3JPRndRd25xMGktS3lxR2FpR1Bwdms0bTFYOTNrMTNYM2lFSC1zWnlyMHVqaVl6ZE5GV1ZQZXRFbnBGdmhsWFB1LU5FRjdidEFSem9CcmFuMjhpZG9MNjg2bks5QlNReGFRN2MtMi0way1V?oc=5",
+          "source": "LinkedIn"
+        },
+        {
+          "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHBlRHhZTWRvejN3TDIzUE9fSWNhNjBtOEVlLUFudmp6bTJ6clVGeVpGT2pjVV96LVEyOXctUk94d18tR3R6dzZiMUNMencyNVBMYlFCd1dDWWhuMS10RER3X1JjYTVRMHBJdG82Mlk5dVBKVXVSeDYtM09XUGROajZNQjU4S1ZRTWNyME0wU0tPUE5NYzR3VE9qU05sTHgybWZVTWtDUmJDdG1kQWUxaFhHQWVWY25JcWozQQ?oc=5",
+          "source": "CNBC TV18"
+        },
         {
           "title": "Financial adviser shares holiday budgeting tips - WILX",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
           "source": "WILX"
         },
-        {
-          "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
-          "source": "AOL.com"
-        },
-        {
-          "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
-          "source": "WABI"
-        },
-        {
-          "title": "Holiday budgeting tips to help keep spending on track this season - WBBJ-TV",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM19aSkhKOXkwNDB6cWtpc2JIOFhCUURPNzdSamNhQ3c2enBvMzl1em9uMHgxZWZxZXpKZERpQ1E2ME1mM1ZubUsxcGdwelRWWnBMYVd5N2FTR2g0WFJVVzJqRjIzMk1LN3BiWW5qZjR2VjdVTjhzUkdsMFYwNXNVcHFsSEVYcG14YWhPN0s0RFoxTFQzUDdWY0h30gGuAUFVX3lxTE9uUmxfMkM5cU9zRGVIU29PSF9GNUliSnFyeDl5TDdKYW9sQklqWklSQ3pvN0JsaXNVV1VzZFhaUnhPY212WU1qZ2JZbnZadE5kcDNfaEZyclZ1cHBVd1pIRWpOYlkya1pud0VDT3NmSnE0eThHTDR6a1BSazVoWG92cUFlX2xQWHlSeE1PZkhDUnMySS1sT3U0ZkpBX2lWX1dFa2NjTkZZd25TYjNzQQ?oc=5",
-          "source": "WBBJ-TV"
-        }
-      ]
-    },
-    {
-      "id": "t-2",
-      "kind": "trending-topic",
-      "headline_options": [
-        "Saving, explained in plain English",
-        "What you should actually know about saving",
-        "Saving: the honest beginner's guide"
-      ],
-      "angle": "Evergreen explainer on a topic people are actively reading about.",
-      "outline": [
-        "What saving means in plain English",
-        "Why it matters for your budget",
-        "What the current discussion is saying",
-        "Common mistakes",
-        "Sensible next steps"
-      ],
-      "key_points": [
-        "People Are Sharing Their Best Money-Saving Tips - AOL.com (AOL.com)"
-      ],
-      "sources": [
         {
           "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
