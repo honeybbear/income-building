@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T14:26:09Z",
+  "fetched_at": "2026-12-30T13:33:07Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -12,23 +12,35 @@
       "mentions": 8
     },
     {
-      "keyword": "budgeting",
-      "mentions": 7
+      "keyword": "here",
+      "mentions": 6
     },
     {
       "keyword": "tips",
       "mentions": 6
     },
     {
-      "keyword": "holiday",
+      "keyword": "budgeting",
+      "mentions": 5
+    },
+    {
+      "keyword": "shares",
       "mentions": 4
     },
     {
-      "keyword": "retirement",
+      "keyword": "paycheck",
+      "mentions": 4
+    },
+    {
+      "keyword": "saving",
+      "mentions": 4
+    },
+    {
+      "keyword": "news",
       "mentions": 3
     },
     {
-      "keyword": "people",
+      "keyword": "retirement",
       "mentions": 3
     },
     {
@@ -36,23 +48,11 @@
       "mentions": 3
     },
     {
-      "keyword": "shares",
+      "keyword": "financial",
       "mentions": 3
     },
     {
-      "keyword": "saving",
-      "mentions": 3
-    },
-    {
-      "keyword": "start",
-      "mentions": 3
-    },
-    {
-      "keyword": "savings",
-      "mentions": 3
-    },
-    {
-      "keyword": "news",
+      "keyword": "holiday",
       "mentions": 3
     }
   ],
@@ -60,16 +60,34 @@
   "discussion_highlights": [],
   "news": [
     {
-      "title": "The Hardest Retirement Questions Real People Asked This Year — and How Experts Answered Them - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUG9MaXJRbVNpQ3R5MmRXckNMQ08zMEg5ZnFEQ2FPUDRyV0dMaFk0NzQ4RURVTlVGUEJrdzBxZlFRc3AtUUxUeUhHUldpcENFV3pnblMycXNMZV9oTWZHaXZOa2FJWmktTTg3LUJZMDdaQ3c2UVROeFh5VWpmWUMzVmZ0N3dKS1RQVW5TdzBBZ3c4NXhzMzRsUlZjWnNPWm93Si0tTUJPWEJkeWd0Q0NUNlE0UFY?oc=5",
-      "published": "Mon, 28 Dec 2026 13:35:00 GMT",
-      "source": "Kiplinger"
+      "title": "‘Moneymaxxing’ Is the Hottest Viral Budgeting Hack. Here's How It Actually Improves Your Finances - MONEY",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10NkZoeFpJcUlKd2ExNHVKamtpNTdHMVlFbnQtVDhscW4wOWl0NXFiU3VLNjB5cTNHWWlNVzl5SlVjcGZhOVdITDM0Q0NpV0Qy?oc=5",
+      "published": "Mon, 28 Dec 2026 11:47:00 GMT",
+      "source": "MONEY"
     },
     {
-      "title": "5 Ways to Make Your Credit Card Rewards Work Harder in 2027 - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbE4wekM1bmtKZnl1NE9COHM1eV9wX3lSUEJFZDlTWG5VR3dLa3JwQ3VLSVhVY25YUFdlUFJybTZqeTdPWGdmdW9nN2lPNmdsTXRSQTFHMUhQV1l5VXRDVVBLYnpPN2wwN0w5TW9iNC1fYUgtWFk4RUxiX0VBdGFtNW1tam5naE9CZU5qSXZFTEQyZGNNOWRjb1NEUEJXSFdBYm5qc0lCZjBuLWt2OUFoV3JPM04yWmVncERoLUNJbXc?oc=5",
-      "published": "Tue, 29 Dec 2026 14:15:00 GMT",
-      "source": "Kiplinger"
+      "title": "A retiree wanted out of his annuity investments. The insurer kept him waiting. - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWFBWGt6cW8zbllFb2dxbWJZNnpubExUUEpPTzZOS3ZsVUhGcEpWZWZURUNzMk5vcE5xM3BxVkxEVi1BRmZBVUlBR0VVNzltSHVmUVdWUmxHZGNrV1BndS15MGUySjlqa2RpTnFQYWpPODhVLUZNM29Xa0hNRGRhODRLejBBWnVVQ1JYa0tvN0RibVZPN3VTdjBQLXBhcWF2dUNja3Z0ZnVUTEplZWltdGs0dXp1Z1E?oc=5",
+      "published": "Wed, 30 Dec 2026 12:51:18 GMT",
+      "source": "NBC News"
+    },
+    {
+      "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNOHRqaDVBRVNva3FSLXo5YktjR1dGMDNNT0g2aUVtcHdydnFUbVFWNUZXUXNLdFdraEl6M25MbzZjSEUxdlA5RmNVNU5JSWhtZjY0bm85SVFkYkZ5MGxOTXBqNUdmYVF6QmhnSG5YcEFYSFhud0gxR0xQazEwbEk1QVNjdXJaR3VrUHFYajF0cUhEOUI1YXZSR0dQZ2xFY0k2SExZSms5T25VU2IwQ196Qzhwa0VMRk51VzZzUGxYNnBXMGtER0doc183bUdXMTYzMlJZVzYtb0lWclY3b0N5Q2ZhY2xWQ3FqTDIyRHhCdFRKbzBNaTRWQmZ2MkFVWXpBeXIwaENUTWtUcHpoX3YxbWV5NXRSSm9QUUE?oc=5",
+      "published": "Wed, 30 Dec 2026 10:42:00 GMT",
+      "source": "24/7 Wall St."
+    },
+    {
+      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQVnlsNGxUdjdTTVUzRFpqWi0zeGFTa3FoeTN4eHVDZVFkZk9OazBWMVR6MkF5Vzk5UlYta0FtX0NZUVp1VG9tSDZ4TmRjYVRVVnNPcms1RWl1dkU1TTZxd2trMHc0YzBWODl4bFFDczhtVzZz0gF6QVVfeXFMT2RsRDktTVkzVzg1dmZxaW5xSGZsT3J4RE1INjcxS3U3akxGOU50dWpVVDU4cHlQLWJFSHRGVmpseEV1U21vU3dsV2hISFJQdWhzOXZXNWRGd1BBbDRtZk55ZTFnbXQxaFlGa0xydUlieWhlelpoS0lCRGc?oc=5",
+      "published": "Tue, 29 Dec 2026 18:28:15 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Budgeting for Long-Term Care? Here’s What It Could Cost - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlNwZS1KdlplRFVxOHRtcWcyMlZvVG5GcjM4SkNXMHRIUEYxTG1QaElLaTZvS3p3TGFMOUdnN19rT3RoUGVPYjQweTA0UERRTDZFZC13UjllcnRzTG5kMHlNN1FqN1hoWmxaY2tIWEFjVWZ2Tl9OYW5Xa0pmNHhyV2hlTUxmZFJrZkV5RFVHUkF4WjhOdHhLSHV3?oc=5",
+      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "source": "Morningstar"
     },
     {
       "title": "A Guide to Picking a Continuing-Care Retirement Community - WSJ",
@@ -84,40 +102,22 @@
       "source": "Bloomberg.com"
     },
     {
-      "title": "5 ways to increase your income in 2027 — without taking on a second job - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFp0eUpjdFdycUZMN2NmTFdRNHN0VDI5alQ0YlRld1VWZ2ZOMUZJak9CVTJKYlFyZG9iMnhPS1BIbXZpT0d6VjNtXzd5VjRIUXRaS21EQVVHVUE0d1BYT0hlYVhpdkFnSkhCVkJXQWpGYW1oVFF6Q0lyTGZ3ZnhMYzhuWkdqTlZxN2gxaXJfbkJUMlZ1VTEwUTVBSGJlUjJHWkx1S2RKUE1GVVho?oc=5",
-      "published": "Mon, 28 Dec 2026 20:51:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Few people trust AI with their money. Finance apps are pushing it anyway - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb09GSmlZOFZFSVh6Rk5ZUVdIQ29aZTV2N3prMU01YUZUbEVTdzhaOG84UGZYTmZDMEZRenB6ZDFrY2R0VGhHdVJDN2twdy1qMHhJZllOOFZ0WEt6YmZieE1nY1VqQm9SRzVIR2pTa0RaTnJISGRuNjJrMUNVc1FzWjFZMWttdw?oc=5",
-      "published": "Mon, 28 Dec 2026 08:47:00 GMT",
-      "source": "Fortune"
-    },
-    {
-      "title": "Budgeting for Long-Term Care? Here’s What It Could Cost - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlNwZS1KdlplRFVxOHRtcWcyMlZvVG5GcjM4SkNXMHRIUEYxTG1QaElLaTZvS3p3TGFMOUdnN19rT3RoUGVPYjQweTA0UERRTDZFZC13UjllcnRzTG5kMHlNN1FqN1hoWmxaY2tIWEFjVWZ2Tl9OYW5Xa0pmNHhyV2hlTUxmZFJrZkV5RFVHUkF4WjhOdHhLSHV3?oc=5",
-      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
-      "source": "Morningstar"
-    },
-    {
       "title": "Inheriting a home in California comes with a critical decision — and tight deadline to act - San Francisco Chronicle",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdmhObFJkZFF1UnpOUFprVnlOdnA3ZldkN0pPeTFyR1NaYTZURFg2ZEtuSFhYTjEtWVVDOHpMbVQ5TVpKMFUwdU9fZ0V0Rm9Hd05EczZHTWVYTWUwdzJYTXl2NlppQjQ5OGh4WkM2X2NfR3hHaGQtRkxLbkhqclA0LW01QkliNXdQODNudWpXTjBpZGNtWEw0bGIxb3VXQ252TkFYM3JBN2RPb2s?oc=5",
       "published": "Sun, 27 Dec 2026 12:00:52 GMT",
       "source": "San Francisco Chronicle"
     },
     {
-      "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHd5dXZfMWhqcnN4S3A4U2RMYlFZT3JjeGF6bktIT1REUjlKLUljekNQaThPY0dsNFlSNnBvS21TMHJWU0RWdmxiOXRUTTJKS3JPRndRd25xMGktS3lxR2FpR1Bwdms0bTFYOTNrMTNYM2lFSC1zWnlyMHVqaVl6ZE5GV1ZQZXRFbnBGdmhsWFB1LU5FRjdidEFSem9CcmFuMjhpZG9MNjg2bks5QlNReGFRN2MtMi0way1V?oc=5",
-      "published": "Tue, 29 Dec 2026 11:49:55 GMT",
-      "source": "LinkedIn"
+      "title": "How to build a budget when you’re living paycheck to paycheck - WTAP",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlRUTkMzcTloZWRvNnV0X3h4ZGxGOV9NLUVna2pndXdMak02Z3I5MnNWRGsxMnRiRU1DZnhGbmU2VEVwa01pNm5mOW1BNVRZRUs4ekszQzA2UDlES2thSmhwaTI5UVFlaEFSTU1yWU9nSjcxUm0wU0VRei1peVBmNVlhRnI3TFcwbnltbklkalgzb2U4cUE?oc=5",
+      "published": "Tue, 29 Dec 2026 19:33:12 GMT",
+      "source": "WTAP"
     },
     {
-      "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHBlRHhZTWRvejN3TDIzUE9fSWNhNjBtOEVlLUFudmp6bTJ6clVGeVpGT2pjVV96LVEyOXctUk94d18tR3R6dzZiMUNMencyNVBMYlFCd1dDWWhuMS10RER3X1JjYTVRMHBJdG82Mlk5dVBKVXVSeDYtM09XUGROajZNQjU4S1ZRTWNyME0wU0tPUE5NYzR3VE9qU05sTHgybWZVTWtDUmJDdG1kQWUxaFhHQWVWY25JcWozQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 11:27:13 GMT",
-      "source": "CNBC TV18"
+      "title": "Living paycheck to paycheck? Financial expert shares small steps to start saving - Click2Houston",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWXF2V3FRM185S1ZzN2RqZThwejhOZnBHamR5aTBZYldDZXJuTktmMDZvWnlIM1JGSld5dkE3R3ExYm1EcEFDSkp6dkVMVlBqOXRJZ2tnYXlIdjRNQlBtcURiSlQ5RlN6ajFCRDhCcTY5YllHVUwxYTljRWxnZzNWSFNQZWlUQ1VBMG91eTFpZzVXMDJoSmVNODJjY0tRbzk4UHg5QXpKNWlxRElyM20zV1RKTFlPVjFUOU1NanAwS2NnS1FwdkZJZGZycXM?oc=5",
+      "published": "Mon, 28 Dec 2026 21:02:32 GMT",
+      "source": "Click2Houston"
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -126,10 +126,10 @@
       "source": "WILX"
     },
     {
-      "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
-      "published": "Sat, 26 Dec 2026 21:31:02 GMT",
-      "source": "AOL.com"
+      "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHd5dXZfMWhqcnN4S3A4U2RMYlFZT3JjeGF6bktIT1REUjlKLUljekNQaThPY0dsNFlSNnBvS21TMHJWU0RWdmxiOXRUTTJKS3JPRndRd25xMGktS3lxR2FpR1Bwdms0bTFYOTNrMTNYM2lFSC1zWnlyMHVqaVl6ZE5GV1ZQZXRFbnBGdmhsWFB1LU5FRjdidEFSem9CcmFuMjhpZG9MNjg2bks5QlNReGFRN2MtMi0way1V?oc=5",
+      "published": "Tue, 29 Dec 2026 11:49:55 GMT",
+      "source": "LinkedIn"
     },
     {
       "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
@@ -138,20 +138,25 @@
       "source": "WABI"
     },
     {
-      "title": "Budgeting for the holidays: 12 tips to avoid overspending this year - WGME",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR244Q2NSSm1NVjV6Tm9mOHVPR0VHcUJIRjZ2aGg3Q3FYR3U4Q2x2dndVRXhhUndtWmEtOEN5M1hTVWJnTXBsQUl6bS1wbnoyLWotd0c4OThHY2FSTWdTQkJDMW5vU3paVVNTbnU5WnBzcWNzTm9pRllheWxUYVNfY2R4VEN3b2pQZ29tazFWR2MwdEdxSHhYVUNlaGM2UTlEN3FVY0dIa2ZKRXRXSkFF?oc=5",
-      "published": "Wed, 16 Dec 2026 12:00:05 GMT",
-      "source": "WGME"
+      "title": "Grocery Prices Keep Rising — Here Are the 5 Best Money-Saving Tips We Learned This Year - Food & Wine",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQ3VtYmtIT0Q3QWxtdEJ0YnBoazJuMllfRFBncGMzWEFLM1VmeG5lOTlpc1VaLVJXMmxiVHVMOUpONms1d0N2bmNzS3VldDNScURIUXdkY29waW11aVhjVkJ2clVkVFpnXzZNaDBkcjA3TWV3blE?oc=5",
+      "published": "Mon, 28 Dec 2026 12:01:00 GMT",
+      "source": "Food & Wine"
     },
     {
-      "title": "How to use AI for budgeting, saving, and managing your money - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWEw3bE1lc2JKLVFlenFtdEdkSUZNcWhQV0xfcTlvbDd2N2ptamxHRm44YXlJeG54dTYwZVFfNHNZS183MDMydmtiX1d6RU5VbzhXR0hCT2RIRnFlcFFfVXhQYWpFanF5NGRRQg?oc=5",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "source": "Britannica"
+      "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
+      "published": "Sat, 26 Dec 2026 21:31:02 GMT",
+      "source": "AOL.com"
     }
   ],
   "hn_stories": [],
-  "trending_searches": [],
+  "trending_searches": [
+    {
+      "term": "is the stock market open on new year's eve",
+      "source": "Google Trends US"
+    }
+  ],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
     "reddit r/financialindependence: HTTP Error 403: Blocked"
