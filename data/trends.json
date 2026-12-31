@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T13:33:07Z",
+  "fetched_at": "2026-12-31T13:48:22Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -12,16 +12,20 @@
       "mentions": 8
     },
     {
-      "keyword": "here",
-      "mentions": 6
-    },
-    {
       "keyword": "tips",
-      "mentions": 6
+      "mentions": 8
     },
     {
       "keyword": "budgeting",
       "mentions": 5
+    },
+    {
+      "keyword": "here",
+      "mentions": 4
+    },
+    {
+      "keyword": "financial",
+      "mentions": 4
     },
     {
       "keyword": "shares",
@@ -32,32 +36,43 @@
       "mentions": 4
     },
     {
-      "keyword": "saving",
-      "mentions": 4
+      "keyword": "may",
+      "mentions": 3
+    },
+    {
+      "keyword": "more",
+      "mentions": 3
+    },
+    {
+      "keyword": "cnbc",
+      "mentions": 3
     },
     {
       "keyword": "news",
       "mentions": 3
     },
     {
-      "keyword": "retirement",
-      "mentions": 3
-    },
-    {
-      "keyword": "year",
-      "mentions": 3
-    },
-    {
-      "keyword": "financial",
-      "mentions": 3
-    },
-    {
-      "keyword": "holiday",
+      "keyword": "saving",
       "mentions": 3
     }
   ],
   "questions": [],
-  "discussion_highlights": [],
+  "discussion_highlights": [
+    {
+      "title": "Surging electricity investment is transforming life in the global south",
+      "source": "Hacker News",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "score": 125,
+      "comments": 169
+    },
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "score": 34,
+      "comments": 12
+    }
+  ],
   "news": [
     {
       "title": "‘Moneymaxxing’ Is the Hottest Viral Budgeting Hack. Here's How It Actually Improves Your Finances - MONEY",
@@ -66,46 +81,52 @@
       "source": "MONEY"
     },
     {
+      "title": "You may qualify for more student loan assistance at work in 2027. Here's how - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWNkakRsMDI5dFdFc1o3OXV2MDFfUVgyRkdNd01ST1luYVJVa1pFYWVYOUZ5U1k2X1o1d08wV2piYy1RdXNoZF93Q1hnTmJRcnB0MjQ4Y0tmQWFmTzhuQVplVjBpUHdoR3l1dENsTU9JM0xMR1pyVVBrSjJiWkFfdUFhNzcxVjRITnfSAY8BQVVfeXFMTjlFMmMxTUN5MUEzYTl6S3JEVDNTZ2RoazFpN1N1LWtqOFlwTEhSNVZEaWdkXzIxQUl0dHR5VmU1UDlYXzFidlpyYlBqa29NeDgzWHNBYVFWbGRtdEFnalVwcGw2M2NvTUl0YlNlWXhmb2FaZS1Yb0ZldzV4cWZGWkZzVjVuRmlqbjg4Ym5Uazg?oc=5",
+      "published": "Thu, 31 Dec 2026 12:00:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "One Sentence in Burt Reynolds' Will Cut Out His Only Son. The Same Sentence Explains Why - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMm5fQ0xQM1lIaXJUV0RKTFlhTFdKZGRkQnQ4NnNmWkZ0cVVNdkY5U094TEF3Uk5ObVJ2ckRkQTBRbWVtWUt2SlJtd2RVbEhKUzFpSnJyNDlXZldnRkpqTEFFNVEta1hsUURIQWlpbEM5eHNwZlZkUGFoSjFQazV6WDQtLWpGNnlqNHVXMUlGd2xzRkxlNTlvc2ZuTWdUbEVTcXN3d1IxbUJDaG5SOXBCZjJMOENZZS1JRnRhOTU4dGJESFUxbXgtY0pNbnZvSUozNGFJ?oc=5",
+      "published": "Thu, 31 Dec 2026 09:42:00 GMT",
+      "source": "24/7 Wall St."
+    },
+    {
+      "title": "Your Cart Is Full of Groceries. Your Card May Not Think You Were at a Grocery Store. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSzlTbF9VZXpOYlIybEd6X09JZjhtNHJoa00tNHNfUEpVTVh3Uy1zcmVvZWlab3NPX241LVNZaE41WHdUZkstWUhlb3hOS3NHd3lJYWtJcmZCSkhMcS1EM3liREFldFNQWXNUSV9wYnZyLXlRYkxsSnNLOHU3V3NVSVZxa1V2WXluUWs2Z2VZc05FUVFxcjduTjBSZVdnZw?oc=5",
+      "published": "Thu, 31 Dec 2026 10:43:46 GMT",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "A retiree wanted out of his annuity investments. The insurer kept him waiting. - NBC News",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWFBWGt6cW8zbllFb2dxbWJZNnpubExUUEpPTzZOS3ZsVUhGcEpWZWZURUNzMk5vcE5xM3BxVkxEVi1BRmZBVUlBR0VVNzltSHVmUVdWUmxHZGNrV1BndS15MGUySjlqa2RpTnFQYWpPODhVLUZNM29Xa0hNRGRhODRLejBBWnVVQ1JYa0tvN0RibVZPN3VTdjBQLXBhcWF2dUNja3Z0ZnVUTEplZWltdGs0dXp1Z1E?oc=5",
       "published": "Wed, 30 Dec 2026 12:51:18 GMT",
       "source": "NBC News"
     },
     {
-      "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNOHRqaDVBRVNva3FSLXo5YktjR1dGMDNNT0g2aUVtcHdydnFUbVFWNUZXUXNLdFdraEl6M25MbzZjSEUxdlA5RmNVNU5JSWhtZjY0bm85SVFkYkZ5MGxOTXBqNUdmYVF6QmhnSG5YcEFYSFhud0gxR0xQazEwbEk1QVNjdXJaR3VrUHFYajF0cUhEOUI1YXZSR0dQZ2xFY0k2SExZSms5T25VU2IwQ196Qzhwa0VMRk51VzZzUGxYNnBXMGtER0doc183bUdXMTYzMlJZVzYtb0lWclY3b0N5Q2ZhY2xWQ3FqTDIyRHhCdFRKbzBNaTRWQmZ2MkFVWXpBeXIwaENUTWtUcHpoX3YxbWV5NXRSSm9QUUE?oc=5",
-      "published": "Wed, 30 Dec 2026 10:42:00 GMT",
-      "source": "24/7 Wall St."
+      "title": "‘My Boyfriend Won’t Talk About Money. Should I Be Worried?’ - The Cut",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWJMeExfeXhYRUdXZUFYQ0l6bTJEUzJ1NmZtdTFIYm1VVTQ1ZnM1V1o4dmtwUi00ZElETXNzVnEwTVVHUDRLemliMHJIU0JsWUxqX3VBRDBpOHhKYTFGTU5QdlNLWEVlTncyVEsyTk93YlVJcHQxU2oxQWJIR0Z3ZjVCb3Y3c3FOZUxwWnVvdDc?oc=5",
+      "published": "Thu, 31 Dec 2026 13:00:25 GMT",
+      "source": "The Cut"
     },
     {
-      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQVnlsNGxUdjdTTVUzRFpqWi0zeGFTa3FoeTN4eHVDZVFkZk9OazBWMVR6MkF5Vzk5UlYta0FtX0NZUVp1VG9tSDZ4TmRjYVRVVnNPcms1RWl1dkU1TTZxd2trMHc0YzBWODl4bFFDczhtVzZz0gF6QVVfeXFMT2RsRDktTVkzVzg1dmZxaW5xSGZsT3J4RE1INjcxS3U3akxGOU50dWpVVDU4cHlQLWJFSHRGVmpseEV1U21vU3dsV2hISFJQdWhzOXZXNWRGd1BBbDRtZk55ZTFnbXQxaFlGa0xydUlieWhlelpoS0lCRGc?oc=5",
-      "published": "Tue, 29 Dec 2026 18:28:15 GMT",
-      "source": "CNBC"
+      "title": "You don't have to fix your finances all at once. 7 money tips for 2027 - Detroit Free Press",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdThQaXB3REMxZWNMRmwwNnRiY3VNX1NaZmpVX1BYZ2V4emdxejBnN3loZll5U0ZCYUVkaDJULUhjajdzSjZvcy1YRDFuOWhQTlkwQkR4Vlp0QWszQUtIUXhGTDJ1elBpdENkVlhKRFVMVDFjV0JMOEZOazkxbS1RNFRUanI5Zm0tTFlpajF1UnlOYVJ1ZVB2cWNkQzJmd0txdXIxMUREalA3MmtCWmxqaWFHaHQ1aXlpT2NGZXVPY2MzbENzOUxBSnlMekltSWlZTVlDWXdaVQ?oc=5",
+      "published": "Thu, 31 Dec 2026 12:01:00 GMT",
+      "source": "Detroit Free Press"
     },
     {
-      "title": "Budgeting for Long-Term Care? Here’s What It Could Cost - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlNwZS1KdlplRFVxOHRtcWcyMlZvVG5GcjM4SkNXMHRIUEYxTG1QaElLaTZvS3p3TGFMOUdnN19rT3RoUGVPYjQweTA0UERRTDZFZC13UjllcnRzTG5kMHlNN1FqN1hoWmxaY2tIWEFjVWZ2Tl9OYW5Xa0pmNHhyV2hlTUxmZFJrZkV5RFVHUkF4WjhOdHhLSHV3?oc=5",
-      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
-      "source": "Morningstar"
+      "title": "Report says Wisconsin parents need $77K to support family of three - Milwaukee Journal Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeTVfeXl6bEhpWmJrR1lTSDRfOWVnVXkzeWlZaFVCZWtGZVB0NWFtSkxqWTNibzNEdFdUUGF3MUNXWThUemw1aDRucEJfRzFrZFQzTk1Tb0hnWHR0UW1CUkszOE1UdzhxNkNyQUVKRGdJdDFzbm9IdUktYmI1VC1NR3ROTWdKNTVqUEk0WkR5c2loSW9VYWpQRVZmRnJQUmJ1U216b1dLUkdqSjNhVGFIWUkwTTlFazU5VWx1eEdXbzBweGlVVWVpNDNsNzR5OFJfN3VyNXE1R0EwZFE?oc=5",
+      "published": "Wed, 30 Dec 2026 16:48:00 GMT",
+      "source": "Milwaukee Journal Sentinel"
     },
     {
-      "title": "A Guide to Picking a Continuing-Care Retirement Community - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDFaOXBMU0t2a1FiVnZvTmZaVzRTMDlRLVc3U1RoaVVPNjNUdVFRU20tLXpvN3FPcDBpNVB1bDFISGJBUno4V1dZYVdnSXE4ajlab3FnY0dWVjJrOE9xZnZERE5Na0ZBbjF6MFFFQlFhMUI0SExwZVViYmM0MEdOOVJuWTdrOXV3WlhJZjh0MGh0Y1ZKSXdxYnhfbnhBWXdHaEFTaEVKNUg0Wml2dF83VnJ5NWI?oc=5",
-      "published": "Sun, 27 Dec 2026 20:00:00 GMT",
-      "source": "WSJ"
-    },
-    {
-      "title": "A Money To-Do List for the Year, From a Reporter Who’s Spent Decades on the Beat - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSDNQb050U0hHZkpIOHNtNzhvSVpiMmliaDFsUmRWbVBlc3FGa216RjFKNDl0aGhqTThKUktDQWxSbkE3U2hhS0tvdzRKN245R29iMWdUT0JObk5uZHdZUi1vTDdNZHZSY0UyN1FxSTBhMTNNR0diWVZUS19OOXdiTGctNA?oc=5",
-      "published": "Mon, 28 Dec 2026 11:00:19 GMT",
-      "source": "Bloomberg.com"
-    },
-    {
-      "title": "Inheriting a home in California comes with a critical decision — and tight deadline to act - San Francisco Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdmhObFJkZFF1UnpOUFprVnlOdnA3ZldkN0pPeTFyR1NaYTZURFg2ZEtuSFhYTjEtWVVDOHpMbVQ5TVpKMFUwdU9fZ0V0Rm9Hd05EczZHTWVYTWUwdzJYTXl2NlppQjQ5OGh4WkM2X2NfR3hHaGQtRkxLbkhqclA0LW01QkliNXdQODNudWpXTjBpZGNtWEw0bGIxb3VXQ252TkFYM3JBN2RPb2s?oc=5",
-      "published": "Sun, 27 Dec 2026 12:00:52 GMT",
-      "source": "San Francisco Chronicle"
+      "title": "Heartland financial planner shares tips for building a New Year’s budget - KFVS12",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbnR2dnI5dldZcGFKYVJ1czRDc3c4RjJTbjVOeVQyZlFFZHQ1STdQc1lMWjJNeTJMSHFlVUVNb3NreEVmdG9mRkV0LVJNdlU0WTl2Mzd1bFEtUGhsdWt1N2VRQS1GR0JCamw3WUdpWEVwNVl3ZVhEZHBrVVRObkRxV21iaTV6RjI5VmRhTVVYbWNxR3dONlBUZHh4N05EZTJqU2fSAbYBQVVfeXFMTUw2SEVDOFVnajNfZk9kMEJSNTNjLXFEaGQtN1ZkYzJCNjhWNkw3cGtHOUE3Qmd0YjNfR1VsdGV1LTBGeEFDZloxc1FNYWdXbnlrTTFwOTF6bm93UTg5LWh0NENxQnhHZC1CMnJBUEx6Snd5dXpVTmhvSFgyV3lucWxCRWdjcFQ0QmRKRGdYUjFLWERubFJoWHl5MEotUm05dmVlamVodnZzNjdQRkk0NjRBUG9EUWc?oc=5",
+      "published": "Thu, 31 Dec 2026 02:01:00 GMT",
+      "source": "KFVS12"
     },
     {
       "title": "How to build a budget when you’re living paycheck to paycheck - WTAP",
@@ -118,6 +139,12 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWXF2V3FRM185S1ZzN2RqZThwejhOZnBHamR5aTBZYldDZXJuTktmMDZvWnlIM1JGSld5dkE3R3ExYm1EcEFDSkp6dkVMVlBqOXRJZ2tnYXlIdjRNQlBtcURiSlQ5RlN6ajFCRDhCcTY5YllHVUwxYTljRWxnZzNWSFNQZWlUQ1VBMG91eTFpZzVXMDJoSmVNODJjY0tRbzk4UHg5QXpKNWlxRElyM20zV1RKTFlPVjFUOU1NanAwS2NnS1FwdkZJZGZycXM?oc=5",
       "published": "Mon, 28 Dec 2026 21:02:32 GMT",
       "source": "Click2Houston"
+    },
+    {
+      "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
+      "published": "Tue, 08 Dec 2026 21:32:08 GMT",
+      "source": "OU Daily"
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -136,24 +163,27 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
       "published": "Tue, 08 Dec 2026 08:00:00 GMT",
       "source": "WABI"
-    },
-    {
-      "title": "Grocery Prices Keep Rising — Here Are the 5 Best Money-Saving Tips We Learned This Year - Food & Wine",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQ3VtYmtIT0Q3QWxtdEJ0YnBoazJuMllfRFBncGMzWEFLM1VmeG5lOTlpc1VaLVJXMmxiVHVMOUpONms1d0N2bmNzS3VldDNScURIUXdkY29waW11aVhjVkJ2clVkVFpnXzZNaDBkcjA3TWV3blE?oc=5",
-      "published": "Mon, 28 Dec 2026 12:01:00 GMT",
-      "source": "Food & Wine"
-    },
-    {
-      "title": "People Are Sharing Their Best Money-Saving Tips - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdtYjktUHV4TzZZclhRMTZlNHZMbnVGWlBQXzBuSU5LWDFIdlpmRXNaVEJUUC1iazNENUJRWldlcTR1ZGxJUE1SMEZWQlMzOEhKU1BLYXptT1p5TzJZMWpHbEMtX2llRHBIdmJ5eFpwVVpPZWR1Ql9Vek42aVBvS0JR?oc=5",
-      "published": "Sat, 26 Dec 2026 21:31:02 GMT",
-      "source": "AOL.com"
     }
   ],
-  "hn_stories": [],
+  "hn_stories": [
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "score": 34,
+      "comments": 12,
+      "source": "Hacker News"
+    },
+    {
+      "title": "Surging electricity investment is transforming life in the global south",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "score": 125,
+      "comments": 169,
+      "source": "Hacker News"
+    }
+  ],
   "trending_searches": [
     {
-      "term": "is the stock market open on new year's eve",
+      "term": "water bill",
       "source": "Google Trends US"
     }
   ],
