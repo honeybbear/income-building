@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T13:48:22Z",
+  "fetched_at": "2027-01-01T14:24:01Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -16,16 +16,12 @@
       "mentions": 8
     },
     {
-      "keyword": "budgeting",
+      "keyword": "financial",
       "mentions": 5
     },
     {
-      "keyword": "here",
-      "mentions": 4
-    },
-    {
-      "keyword": "financial",
-      "mentions": 4
+      "keyword": "budgeting",
+      "mentions": 5
     },
     {
       "keyword": "shares",
@@ -36,74 +32,33 @@
       "mentions": 4
     },
     {
-      "keyword": "may",
+      "keyword": "here",
       "mentions": 3
     },
     {
-      "keyword": "more",
-      "mentions": 3
-    },
-    {
-      "keyword": "cnbc",
-      "mentions": 3
-    },
-    {
-      "keyword": "news",
+      "keyword": "kiplinger",
       "mentions": 3
     },
     {
       "keyword": "saving",
       "mentions": 3
+    },
+    {
+      "keyword": "holiday",
+      "mentions": 3
+    },
+    {
+      "keyword": "these",
+      "mentions": 3
+    },
+    {
+      "keyword": "save",
+      "mentions": 3
     }
   ],
   "questions": [],
-  "discussion_highlights": [
-    {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "source": "Hacker News",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "score": 125,
-      "comments": 169
-    },
-    {
-      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51130664",
-      "score": 34,
-      "comments": 12
-    }
-  ],
+  "discussion_highlights": [],
   "news": [
-    {
-      "title": "‘Moneymaxxing’ Is the Hottest Viral Budgeting Hack. Here's How It Actually Improves Your Finances - MONEY",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10NkZoeFpJcUlKd2ExNHVKamtpNTdHMVlFbnQtVDhscW4wOWl0NXFiU3VLNjB5cTNHWWlNVzl5SlVjcGZhOVdITDM0Q0NpV0Qy?oc=5",
-      "published": "Mon, 28 Dec 2026 11:47:00 GMT",
-      "source": "MONEY"
-    },
-    {
-      "title": "You may qualify for more student loan assistance at work in 2027. Here's how - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWNkakRsMDI5dFdFc1o3OXV2MDFfUVgyRkdNd01ST1luYVJVa1pFYWVYOUZ5U1k2X1o1d08wV2piYy1RdXNoZF93Q1hnTmJRcnB0MjQ4Y0tmQWFmTzhuQVplVjBpUHdoR3l1dENsTU9JM0xMR1pyVVBrSjJiWkFfdUFhNzcxVjRITnfSAY8BQVVfeXFMTjlFMmMxTUN5MUEzYTl6S3JEVDNTZ2RoazFpN1N1LWtqOFlwTEhSNVZEaWdkXzIxQUl0dHR5VmU1UDlYXzFidlpyYlBqa29NeDgzWHNBYVFWbGRtdEFnalVwcGw2M2NvTUl0YlNlWXhmb2FaZS1Yb0ZldzV4cWZGWkZzVjVuRmlqbjg4Ym5Uazg?oc=5",
-      "published": "Thu, 31 Dec 2026 12:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "One Sentence in Burt Reynolds' Will Cut Out His Only Son. The Same Sentence Explains Why - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMm5fQ0xQM1lIaXJUV0RKTFlhTFdKZGRkQnQ4NnNmWkZ0cVVNdkY5U094TEF3Uk5ObVJ2ckRkQTBRbWVtWUt2SlJtd2RVbEhKUzFpSnJyNDlXZldnRkpqTEFFNVEta1hsUURIQWlpbEM5eHNwZlZkUGFoSjFQazV6WDQtLWpGNnlqNHVXMUlGd2xzRkxlNTlvc2ZuTWdUbEVTcXN3d1IxbUJDaG5SOXBCZjJMOENZZS1JRnRhOTU4dGJESFUxbXgtY0pNbnZvSUozNGFJ?oc=5",
-      "published": "Thu, 31 Dec 2026 09:42:00 GMT",
-      "source": "24/7 Wall St."
-    },
-    {
-      "title": "Your Cart Is Full of Groceries. Your Card May Not Think You Were at a Grocery Store. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSzlTbF9VZXpOYlIybEd6X09JZjhtNHJoa00tNHNfUEpVTVh3Uy1zcmVvZWlab3NPX241LVNZaE41WHdUZkstWUhlb3hOS3NHd3lJYWtJcmZCSkhMcS1EM3liREFldFNQWXNUSV9wYnZyLXlRYkxsSnNLOHU3V3NVSVZxa1V2WXluUWs2Z2VZc05FUVFxcjduTjBSZVdnZw?oc=5",
-      "published": "Thu, 31 Dec 2026 10:43:46 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "A retiree wanted out of his annuity investments. The insurer kept him waiting. - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWFBWGt6cW8zbllFb2dxbWJZNnpubExUUEpPTzZOS3ZsVUhGcEpWZWZURUNzMk5vcE5xM3BxVkxEVi1BRmZBVUlBR0VVNzltSHVmUVdWUmxHZGNrV1BndS15MGUySjlqa2RpTnFQYWpPODhVLUZNM29Xa0hNRGRhODRLejBBWnVVQ1JYa0tvN0RibVZPN3VTdjBQLXBhcWF2dUNja3Z0ZnVUTEplZWltdGs0dXp1Z1E?oc=5",
-      "published": "Wed, 30 Dec 2026 12:51:18 GMT",
-      "source": "NBC News"
-    },
     {
       "title": "‘My Boyfriend Won’t Talk About Money. Should I Be Worried?’ - The Cut",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWJMeExfeXhYRUdXZUFYQ0l6bTJEUzJ1NmZtdTFIYm1VVTQ1ZnM1V1o4dmtwUi00ZElETXNzVnEwTVVHUDRLemliMHJIU0JsWUxqX3VBRDBpOHhKYTFGTU5QdlNLWEVlTncyVEsyTk93YlVJcHQxU2oxQWJIR0Z3ZjVCb3Y3c3FOZUxwWnVvdDc?oc=5",
@@ -111,10 +66,40 @@
       "source": "The Cut"
     },
     {
+      "title": "Don't Let a Con Artist Sweet-Talk Their Way Into Your Money — Here Is How to Outsmart Modern Scammers - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlZTdHRQWEdsdkpQMWl4NFp6RkZPcUdlYXZhYm9LcXJJa0hDOThpeEMtOVF0YjBFZ3dFV1lmM3FnSDNkRlJqQThDN2lWOEQxMHNmRFZXaG5qNXlSMkFTa0VSS3pqZVkzVEZMa2IwcjVLdFg1MjFVX2Vxd3JXZlVERXBaVHcxbDJLd1pndGVJb3owOWo1MDY0?oc=5",
+      "published": "Fri, 01 Jan 2027 11:00:00 GMT",
+      "source": "Kiplinger"
+    },
+    {
+      "title": "How Your Financial Portfolio Stacks Up Against the Typical Investments for Those in Their 40s - Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc21ydE4yLVVZNFRVQS1BQzRwakdseUtfWFVKRmt3S3h2VFFJNFdQZHlIVE9wa3Q4QXFhZlREcEk4bDJqa2ZvMndGNFJwMzA1eV9MMUJ6N2c0U1loY19PbmpKdVU5c0dFeXR5SFBETjBpbjZiMHlVaG9uUVFtZjJUal96MjYwUF9UVDZDMU5tSTUwLWFaQUZrNjJqSG8zbXdtV3pFX0JBRmJuQlNtcUtKS2toS1RXMU1H?oc=5",
+      "published": "Fri, 01 Jan 2027 13:40:00 GMT",
+      "source": "Investopedia"
+    },
+    {
+      "title": "Fostering Wealth Stewardship Across Generations - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSV9FV21tVHhzcUF2NnJGMUlCaGNrTFMtd0VteFFrOFpsS2dzY2hZWHR6QThGaXpuYmNXMWlaenJCRnBraS1VLUp0UFRFZXZKbXdTdU03VUVkdU9WYkMzWkJERndiNWVZdUJLLVF4X1RudWNia21LMzRDdmZTMmNwekRrSW1lbzJQUFJXTFFONGpsQjhyN29SSkdGZUhwMnR2VVNr?oc=5",
+      "published": "Fri, 01 Jan 2027 11:14:30 GMT",
+      "source": "Kiplinger"
+    },
+    {
+      "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWNkakRsMDI5dFdFc1o3OXV2MDFfUVgyRkdNd01ST1luYVJVa1pFYWVYOUZ5U1k2X1o1d08wV2piYy1RdXNoZF93Q1hnTmJRcnB0MjQ4Y0tmQWFmTzhuQVplVjBpUHdoR3l1dENsTU9JM0xMR1pyVVBrSjJiWkFfdUFhNzcxVjRITnfSAY8BQVVfeXFMTjlFMmMxTUN5MUEzYTl6S3JEVDNTZ2RoazFpN1N1LWtqOFlwTEhSNVZEaWdkXzIxQUl0dHR5VmU1UDlYXzFidlpyYlBqa29NeDgzWHNBYVFWbGRtdEFnalVwcGw2M2NvTUl0YlNlWXhmb2FaZS1Yb0ZldzV4cWZGWkZzVjVuRmlqbjg4Ym5Uazg?oc=5",
+      "published": "Thu, 31 Dec 2026 12:00:01 GMT",
+      "source": "CNBC"
+    },
+    {
       "title": "You don't have to fix your finances all at once. 7 money tips for 2027 - Detroit Free Press",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdThQaXB3REMxZWNMRmwwNnRiY3VNX1NaZmpVX1BYZ2V4emdxejBnN3loZll5U0ZCYUVkaDJULUhjajdzSjZvcy1YRDFuOWhQTlkwQkR4Vlp0QWszQUtIUXhGTDJ1elBpdENkVlhKRFVMVDFjV0JMOEZOazkxbS1RNFRUanI5Zm0tTFlpajF1UnlOYVJ1ZVB2cWNkQzJmd0txdXIxMUREalA3MmtCWmxqaWFHaHQ1aXlpT2NGZXVPY2MzbENzOUxBSnlMekltSWlZTVlDWXdaVQ?oc=5",
       "published": "Thu, 31 Dec 2026 12:01:00 GMT",
       "source": "Detroit Free Press"
+    },
+    {
+      "title": "Homeowners will do anything to keep their 3% mortgages - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmNJZnZHdnloRW52UndoeENlZk5tRkc3RXgzalFtUWRkYU9zbDFHTFFyZWZvYTZnaVctazNxU3FaMGRESjh6RW1BSUkyRWZsd2oyOGltVFgzSXk4UUxSUFowUmdzVWtsZFZ0S0JFempUaFFQQUZiXzhFLTNvWlplWmktdFRsUTRnNVRYSmtwaktXd3lMN0ltN3FzOG9lY2Zkcmx2LXlYS0pfcXQtRl9fRGQ0VXo2QU5MY19KTGxvaWVNbUNheDVn?oc=5",
+      "published": "Fri, 01 Jan 2027 10:05:00 GMT",
+      "source": "USA Today"
     },
     {
       "title": "Report says Wisconsin parents need $77K to support family of three - Milwaukee Journal Sentinel",
@@ -159,34 +144,14 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "WABI"
+      "title": "Simple budgeting tips to help households get through January - The Citizen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUdfQ2NXUk83UEJpWC00UzUxQ0hDS0N0U2xzVTRvcC1DSG03Y3FGVWhrUzZycnVwX3I5bDgwU0VfX09PTzFybUFkQk03dDVGVTRxS2pOSHI3Mk1DZ1V5QjRGcHlIeXY5TXd6RGxqR3F2VWQ1a3UtdXhtR0drUnhta0p1RW9lSjY1T21rLV9tOU5IWXFpVjd4ZmtLRWdROGViMVY0cWR2X0Nndk1xUTNMcnZn?oc=5",
+      "published": "Fri, 01 Jan 2027 00:13:28 GMT",
+      "source": "The Citizen"
     }
   ],
-  "hn_stories": [
-    {
-      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "url": "https://news.ycombinator.com/item?id=51130664",
-      "score": 34,
-      "comments": 12,
-      "source": "Hacker News"
-    },
-    {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "score": 125,
-      "comments": 169,
-      "source": "Hacker News"
-    }
-  ],
-  "trending_searches": [
-    {
-      "term": "water bill",
-      "source": "Google Trends US"
-    }
-  ],
+  "hn_stories": [],
+  "trending_searches": [],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
     "reddit r/financialindependence: HTTP Error 403: Blocked"
