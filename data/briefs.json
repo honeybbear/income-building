@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:24:01Z",
+  "generated_at": "2027-01-02T12:55:20Z",
   "mode": "briefs-only",
   "note": "No GEMINI_API_KEY set. These are structured briefs awaiting the Creator — not finished articles. See README for the 2-minute key setup.",
   "briefs": [
@@ -20,25 +20,31 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "‘My Boyfriend Won’t Talk About Money. Should I Be Worried?’ - The Cut (The Cut)",
-        "Don't Let a Con Artist Sweet-Talk Their Way Into Your Money — Here Is How to Outsmart Modern Scammers - Kiplinger (Kiplinger)",
-        "You don't have to fix your finances all at once. 7 money tips for 2027 - Detroit Free Press (Detroit Free Press)"
+        "These 10 Sneaky Money Mistakes Are Quietly Costing You Thousands — Here’s What to Do About Them - Kiplinger (Kiplinger)",
+        "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. - MarketWatch (MarketWatch)",
+        "Suze Orman says AI makes 'serious mistakes' with financial advice — should you trust a chatbot with your money? - Yahoo Finance (Yahoo Finance)",
+        "‘My Boyfriend Won’t Talk About Money. Should I Be Worried?’ - The Cut (The Cut)"
       ],
       "sources": [
+        {
+          "title": "These 10 Sneaky Money Mistakes Are Quietly Costing You Thousands — Here’s What to Do About Them - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRF91eFkySjZyRFhhSU5pWWpIUzFBZGtLZ1ZFblNnMlg1eU9DTURkREdZb2t6T25fSDgycXE3aFg4YkZrN3lFSTlScWd1bTI2Mk00X3NHMlBLWUFRS2c4amJfQWRWTDUxTFBXV0o3QkZyNU1yQUhNWkFXSzlvTE5Vdk1TSWdmb05QdGpPNTFoVFFMb2U3TmhEQ3RreEVvNEtMRHZ4UFZKTFk?oc=5",
+          "source": "Kiplinger"
+        },
+        {
+          "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbDY3SnBoUzVlYjdfWXlyaG5VYzZueU1HZFJJN2sxU0dnT0xhekZJbVA5UlFKVFdkYURRT0ppS3VMaXJkOXBrUWM3OVFSaHQ4Z09rbUgyTDlmbDdHSGJUVGtDX2E4N0NMd29mQ3NpRzdsS1RHSUpTLUptbUZNekRZZm9ERU9rV1JsZEtpN0QtbWw3Qy1pYlBnbTA4UnlLcmN3YmFId0sxX1RyX1RFT282cFh6STI0RTVXdTdaZEd4SUR6MXMweTZxeTJBcElRNjlNdk1maTBVSGJpWjdHWE5UMkpjZ2FZY2c1VVBsbEZ5YXA4WWdueEt0aTY2TmpIMS0wZ00wTjZWMVU?oc=5",
+          "source": "MarketWatch"
+        },
+        {
+          "title": "Suze Orman says AI makes 'serious mistakes' with financial advice — should you trust a chatbot with your money? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFhVbkU5MDlzRWloaXROc1llVUNrN28ycExwRjhhd1pvVG5GUExzaEE0UXU2YkJmLXZRUm1FRlVzU2dJQVY2Q3VDSnhjeUo0N1dnMDZEVVV5Y0tQY2RLZndra0hLczZ3WldCMk5Dc2Y3a1V3cjBxRzNaZk5TaU5FZHYyYnd4bnNvUzdaZnY3QkdQSWs?oc=5",
+          "source": "Yahoo Finance"
+        },
         {
           "title": "‘My Boyfriend Won’t Talk About Money. Should I Be Worried?’ - The Cut",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWJMeExfeXhYRUdXZUFYQ0l6bTJEUzJ1NmZtdTFIYm1VVTQ1ZnM1V1o4dmtwUi00ZElETXNzVnEwTVVHUDRLemliMHJIU0JsWUxqX3VBRDBpOHhKYTFGTU5QdlNLWEVlTncyVEsyTk93YlVJcHQxU2oxQWJIR0Z3ZjVCb3Y3c3FOZUxwWnVvdDc?oc=5",
           "source": "The Cut"
-        },
-        {
-          "title": "Don't Let a Con Artist Sweet-Talk Their Way Into Your Money — Here Is How to Outsmart Modern Scammers - Kiplinger",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlZTdHRQWEdsdkpQMWl4NFp6RkZPcUdlYXZhYm9LcXJJa0hDOThpeEMtOVF0YjBFZ3dFV1lmM3FnSDNkRlJqQThDN2lWOEQxMHNmRFZXaG5qNXlSMkFTa0VSS3pqZVkzVEZMa2IwcjVLdFg1MjFVX2Vxd3JXZlVERXBaVHcxbDJLd1pndGVJb3owOWo1MDY0?oc=5",
-          "source": "Kiplinger"
-        },
-        {
-          "title": "You don't have to fix your finances all at once. 7 money tips for 2027 - Detroit Free Press",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdThQaXB3REMxZWNMRmwwNnRiY3VNX1NaZmpVX1BYZ2V4emdxejBnN3loZll5U0ZCYUVkaDJULUhjajdzSjZvcy1YRDFuOWhQTlkwQkR4Vlp0QWszQUtIUXhGTDJ1elBpdENkVlhKRFVMVDFjV0JMOEZOazkxbS1RNFRUanI5Zm0tTFlpajF1UnlOYVJ1ZVB2cWNkQzJmd0txdXIxMUREalA3MmtCWmxqaWFHaHQ1aXlpT2NGZXVPY2MzbENzOUxBSnlMekltSWlZTVlDWXdaVQ?oc=5",
-          "source": "Detroit Free Press"
         }
       ]
     },
@@ -59,16 +65,16 @@
         "Sensible next steps"
       ],
       "key_points": [
-        "You don't have to fix your finances all at once. 7 money tips for 2027 - Detroit Free Press (Detroit Free Press)",
+        "Need a budget for 2027? Here are 4 tips for success. - The Washington Post (The Washington Post)",
         "Heartland financial planner shares tips for building a New Year’s budget - KFVS12 (KFVS12)",
-        "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily (OU Daily)",
+        "Grocery Prices Keep Rising — Here Are the 5 Best Money-Saving Tips We Learned This Year - Food & Wine (Food & Wine)",
         "Financial adviser shares holiday budgeting tips - WILX (WILX)"
       ],
       "sources": [
         {
-          "title": "You don't have to fix your finances all at once. 7 money tips for 2027 - Detroit Free Press",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdThQaXB3REMxZWNMRmwwNnRiY3VNX1NaZmpVX1BYZ2V4emdxejBnN3loZll5U0ZCYUVkaDJULUhjajdzSjZvcy1YRDFuOWhQTlkwQkR4Vlp0QWszQUtIUXhGTDJ1elBpdENkVlhKRFVMVDFjV0JMOEZOazkxbS1RNFRUanI5Zm0tTFlpajF1UnlOYVJ1ZVB2cWNkQzJmd0txdXIxMUREalA3MmtCWmxqaWFHaHQ1aXlpT2NGZXVPY2MzbENzOUxBSnlMekltSWlZTVlDWXdaVQ?oc=5",
-          "source": "Detroit Free Press"
+          "title": "Need a budget for 2027? Here are 4 tips for success. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzdNSVBPZHJmZ2RWaUtKX2ZxNnlab01nRHZpd3ViWkpLbEVZNDhtb3gtNFJ3SkJqN19id29xUktRSlpfV3hmT3RaRHFnZl9rVl9WLUJzMVBsam1WZEJpek1IMHBpTC1ldVhPTF9DaHVmeFNrcWxWcF82bnFWcmRscGRHMVBZZnF5LTZDWllIS0NraDhLQjdB?oc=5",
+          "source": "The Washington Post"
         },
         {
           "title": "Heartland financial planner shares tips for building a New Year’s budget - KFVS12",
@@ -76,9 +82,9 @@
           "source": "KFVS12"
         },
         {
-          "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
-          "source": "OU Daily"
+          "title": "Grocery Prices Keep Rising — Here Are the 5 Best Money-Saving Tips We Learned This Year - Food & Wine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQ3VtYmtIT0Q3QWxtdEJ0YnBoazJuMllfRFBncGMzWEFLM1VmeG5lOTlpc1VaLVJXMmxiVHVMOUpONms1d0N2bmNzS3VldDNScURIUXdkY29waW11aVhjVkJ2clVkVFpnXzZNaDBkcjA3TWV3blE?oc=5",
+          "source": "Food & Wine"
         },
         {
           "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -91,44 +97,44 @@
       "id": "t-2",
       "kind": "trending-topic",
       "headline_options": [
-        "Financial, explained in plain English",
-        "What you should actually know about financial",
-        "Financial: the honest beginner's guide"
+        "Here, explained in plain English",
+        "What you should actually know about here",
+        "Here: the honest beginner's guide"
       ],
       "angle": "Evergreen explainer on a topic people are actively reading about.",
       "outline": [
-        "What financial means in plain English",
+        "What here means in plain English",
         "Why it matters for your budget",
         "What the current discussion is saying",
         "Common mistakes",
         "Sensible next steps"
       ],
       "key_points": [
-        "How Your Financial Portfolio Stacks Up Against the Typical Investments for Those in Their 40s - Investopedia (Investopedia)",
-        "Heartland financial planner shares tips for building a New Year’s budget - KFVS12 (KFVS12)",
-        "Living paycheck to paycheck? Financial expert shares small steps to start saving - Click2Houston (Click2Houston)",
-        "Financial adviser shares holiday budgeting tips - WILX (WILX)"
+        "These 10 Sneaky Money Mistakes Are Quietly Costing You Thousands — Here’s What to Do About Them - Kiplinger (Kiplinger)",
+        "Your boss can put $5,400 toward your student loans in 2027. Here's what to know - CNBC (CNBC)",
+        "Need a budget for 2027? Here are 4 tips for success. - The Washington Post (The Washington Post)",
+        "Grocery Prices Keep Rising — Here Are the 5 Best Money-Saving Tips We Learned This Year - Food & Wine (Food & Wine)"
       ],
       "sources": [
         {
-          "title": "How Your Financial Portfolio Stacks Up Against the Typical Investments for Those in Their 40s - Investopedia",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc21ydE4yLVVZNFRVQS1BQzRwakdseUtfWFVKRmt3S3h2VFFJNFdQZHlIVE9wa3Q4QXFhZlREcEk4bDJqa2ZvMndGNFJwMzA1eV9MMUJ6N2c0U1loY19PbmpKdVU5c0dFeXR5SFBETjBpbjZiMHlVaG9uUVFtZjJUal96MjYwUF9UVDZDMU5tSTUwLWFaQUZrNjJqSG8zbXdtV3pFX0JBRmJuQlNtcUtKS2toS1RXMU1H?oc=5",
-          "source": "Investopedia"
+          "title": "These 10 Sneaky Money Mistakes Are Quietly Costing You Thousands — Here’s What to Do About Them - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRF91eFkySjZyRFhhSU5pWWpIUzFBZGtLZ1ZFblNnMlg1eU9DTURkREdZb2t6T25fSDgycXE3aFg4YkZrN3lFSTlScWd1bTI2Mk00X3NHMlBLWUFRS2c4amJfQWRWTDUxTFBXV0o3QkZyNU1yQUhNWkFXSzlvTE5Vdk1TSWdmb05QdGpPNTFoVFFMb2U3TmhEQ3RreEVvNEtMRHZ4UFZKTFk?oc=5",
+          "source": "Kiplinger"
         },
         {
-          "title": "Heartland financial planner shares tips for building a New Year’s budget - KFVS12",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbnR2dnI5dldZcGFKYVJ1czRDc3c4RjJTbjVOeVQyZlFFZHQ1STdQc1lMWjJNeTJMSHFlVUVNb3NreEVmdG9mRkV0LVJNdlU0WTl2Mzd1bFEtUGhsdWt1N2VRQS1GR0JCamw3WUdpWEVwNVl3ZVhEZHBrVVRObkRxV21iaTV6RjI5VmRhTVVYbWNxR3dONlBUZHh4N05EZTJqU2fSAbYBQVVfeXFMTUw2SEVDOFVnajNfZk9kMEJSNTNjLXFEaGQtN1ZkYzJCNjhWNkw3cGtHOUE3Qmd0YjNfR1VsdGV1LTBGeEFDZloxc1FNYWdXbnlrTTFwOTF6bm93UTg5LWh0NENxQnhHZC1CMnJBUEx6Snd5dXpVTmhvSFgyV3lucWxCRWdjcFQ0QmRKRGdYUjFLWERubFJoWHl5MEotUm05dmVlamVodnZzNjdQRkk0NjRBUG9EUWc?oc=5",
-          "source": "KFVS12"
+          "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWNkakRsMDI5dFdFc1o3OXV2MDFfUVgyRkdNd01ST1luYVJVa1pFYWVYOUZ5U1k2X1o1d08wV2piYy1RdXNoZF93Q1hnTmJRcnB0MjQ4Y0tmQWFmTzhuQVplVjBpUHdoR3l1dENsTU9JM0xMR1pyVVBrSjJiWkFfdUFhNzcxVjRITnfSAY8BQVVfeXFMTjlFMmMxTUN5MUEzYTl6S3JEVDNTZ2RoazFpN1N1LWtqOFlwTEhSNVZEaWdkXzIxQUl0dHR5VmU1UDlYXzFidlpyYlBqa29NeDgzWHNBYVFWbGRtdEFnalVwcGw2M2NvTUl0YlNlWXhmb2FaZS1Yb0ZldzV4cWZGWkZzVjVuRmlqbjg4Ym5Uazg?oc=5",
+          "source": "CNBC"
         },
         {
-          "title": "Living paycheck to paycheck? Financial expert shares small steps to start saving - Click2Houston",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWXF2V3FRM185S1ZzN2RqZThwejhOZnBHamR5aTBZYldDZXJuTktmMDZvWnlIM1JGSld5dkE3R3ExYm1EcEFDSkp6dkVMVlBqOXRJZ2tnYXlIdjRNQlBtcURiSlQ5RlN6ajFCRDhCcTY5YllHVUwxYTljRWxnZzNWSFNQZWlUQ1VBMG91eTFpZzVXMDJoSmVNODJjY0tRbzk4UHg5QXpKNWlxRElyM20zV1RKTFlPVjFUOU1NanAwS2NnS1FwdkZJZGZycXM?oc=5",
-          "source": "Click2Houston"
+          "title": "Need a budget for 2027? Here are 4 tips for success. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzdNSVBPZHJmZ2RWaUtKX2ZxNnlab01nRHZpd3ViWkpLbEVZNDhtb3gtNFJ3SkJqN19id29xUktRSlpfV3hmT3RaRHFnZl9rVl9WLUJzMVBsam1WZEJpek1IMHBpTC1ldVhPTF9DaHVmeFNrcWxWcF82bnFWcmRscGRHMVBZZnF5LTZDWllIS0NraDhLQjdB?oc=5",
+          "source": "The Washington Post"
         },
         {
-          "title": "Financial adviser shares holiday budgeting tips - WILX",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTUtb3ZtWElHTEdBTFJRRzV3U29EZ2dieEZxZVB0MENjSE85M3RXeXNqNkt5ZER3c1d2eVFCSllzWFhWbWJfV2V0UFBrM0Jpb29fbjkyRUdhY3ViVWFTcmdSWTdab2FaaFgxbXl3Q3JYTHUtWE1PQU53ZWlreEc5bVdkWmhlS3fSAZsBQVVfeXFMTkd6WXB4TzIteUhVeFZMSEgzZGtvUGNxUDZBWXJUMFNlOWtwZlp4MU5SOGJJSXlYQTNYOTNrZFQtZ0sxWHZPY3NrS05sajk5ZkZ6QTNObWx3bVRuN1B0Nm54TnNHWVhtYmcyUk1OeG4xMmhmc1VZbm1JdnhyYWduXzJKM1VlWmtEaENFSjFiNms5cThOOHFxc0xqX1k?oc=5",
-          "source": "WILX"
+          "title": "Grocery Prices Keep Rising — Here Are the 5 Best Money-Saving Tips We Learned This Year - Food & Wine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQ3VtYmtIT0Q3QWxtdEJ0YnBoazJuMllfRFBncGMzWEFLM1VmeG5lOTlpc1VaLVJXMmxiVHVMOUpONms1d0N2bmNzS3VldDNScURIUXdkY29waW11aVhjVkJ2clVkVFpnXzZNaDBkcjA3TWV3blE?oc=5",
+          "source": "Food & Wine"
         }
       ]
     }

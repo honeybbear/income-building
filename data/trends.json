@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T14:24:01Z",
+  "fetched_at": "2027-01-02T12:55:20Z",
   "sources": [
     "Reddit r/personalfinance + r/financialindependence (public JSON)",
     "Google News RSS (personal finance searches)",
@@ -9,50 +9,50 @@
   "topics": [
     {
       "keyword": "money",
-      "mentions": 8
+      "mentions": 10
     },
     {
       "keyword": "tips",
-      "mentions": 8
-    },
-    {
-      "keyword": "financial",
-      "mentions": 5
-    },
-    {
-      "keyword": "budgeting",
-      "mentions": 5
-    },
-    {
-      "keyword": "shares",
-      "mentions": 4
-    },
-    {
-      "keyword": "paycheck",
-      "mentions": 4
+      "mentions": 9
     },
     {
       "keyword": "here",
+      "mentions": 6
+    },
+    {
+      "keyword": "financial",
+      "mentions": 6
+    },
+    {
+      "keyword": "year",
+      "mentions": 5
+    },
+    {
+      "keyword": "finance",
+      "mentions": 4
+    },
+    {
+      "keyword": "budgeting",
+      "mentions": 4
+    },
+    {
+      "keyword": "rates",
       "mentions": 3
     },
     {
-      "keyword": "kiplinger",
+      "keyword": "yahoo",
       "mentions": 3
     },
     {
-      "keyword": "saving",
+      "keyword": "best",
       "mentions": 3
     },
     {
-      "keyword": "holiday",
+      "keyword": "budget",
       "mentions": 3
     },
     {
-      "keyword": "these",
-      "mentions": 3
-    },
-    {
-      "keyword": "save",
+      "keyword": "shares",
       "mentions": 3
     }
   ],
@@ -60,28 +60,28 @@
   "discussion_highlights": [],
   "news": [
     {
-      "title": "‘My Boyfriend Won’t Talk About Money. Should I Be Worried?’ - The Cut",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWJMeExfeXhYRUdXZUFYQ0l6bTJEUzJ1NmZtdTFIYm1VVTQ1ZnM1V1o4dmtwUi00ZElETXNzVnEwTVVHUDRLemliMHJIU0JsWUxqX3VBRDBpOHhKYTFGTU5QdlNLWEVlTncyVEsyTk93YlVJcHQxU2oxQWJIR0Z3ZjVCb3Y3c3FOZUxwWnVvdDc?oc=5",
-      "published": "Thu, 31 Dec 2026 13:00:25 GMT",
-      "source": "The Cut"
-    },
-    {
-      "title": "Don't Let a Con Artist Sweet-Talk Their Way Into Your Money — Here Is How to Outsmart Modern Scammers - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlZTdHRQWEdsdkpQMWl4NFp6RkZPcUdlYXZhYm9LcXJJa0hDOThpeEMtOVF0YjBFZ3dFV1lmM3FnSDNkRlJqQThDN2lWOEQxMHNmRFZXaG5qNXlSMkFTa0VSS3pqZVkzVEZMa2IwcjVLdFg1MjFVX2Vxd3JXZlVERXBaVHcxbDJLd1pndGVJb3owOWo1MDY0?oc=5",
-      "published": "Fri, 01 Jan 2027 11:00:00 GMT",
+      "title": "These 10 Sneaky Money Mistakes Are Quietly Costing You Thousands — Here’s What to Do About Them - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRF91eFkySjZyRFhhSU5pWWpIUzFBZGtLZ1ZFblNnMlg1eU9DTURkREdZb2t6T25fSDgycXE3aFg4YkZrN3lFSTlScWd1bTI2Mk00X3NHMlBLWUFRS2c4amJfQWRWTDUxTFBXV0o3QkZyNU1yQUhNWkFXSzlvTE5Vdk1TSWdmb05QdGpPNTFoVFFMb2U3TmhEQ3RreEVvNEtMRHZ4UFZKTFk?oc=5",
+      "published": "Fri, 01 Jan 2027 15:00:00 GMT",
       "source": "Kiplinger"
     },
     {
-      "title": "How Your Financial Portfolio Stacks Up Against the Typical Investments for Those in Their 40s - Investopedia",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc21ydE4yLVVZNFRVQS1BQzRwakdseUtfWFVKRmt3S3h2VFFJNFdQZHlIVE9wa3Q4QXFhZlREcEk4bDJqa2ZvMndGNFJwMzA1eV9MMUJ6N2c0U1loY19PbmpKdVU5c0dFeXR5SFBETjBpbjZiMHlVaG9uUVFtZjJUal96MjYwUF9UVDZDMU5tSTUwLWFaQUZrNjJqSG8zbXdtV3pFX0JBRmJuQlNtcUtKS2toS1RXMU1H?oc=5",
-      "published": "Fri, 01 Jan 2027 13:40:00 GMT",
-      "source": "Investopedia"
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbDY3SnBoUzVlYjdfWXlyaG5VYzZueU1HZFJJN2sxU0dnT0xhekZJbVA5UlFKVFdkYURRT0ppS3VMaXJkOXBrUWM3OVFSaHQ4Z09rbUgyTDlmbDdHSGJUVGtDX2E4N0NMd29mQ3NpRzdsS1RHSUpTLUptbUZNekRZZm9ERU9rV1JsZEtpN0QtbWw3Qy1pYlBnbTA4UnlLcmN3YmFId0sxX1RyX1RFT282cFh6STI0RTVXdTdaZEd4SUR6MXMweTZxeTJBcElRNjlNdk1maTBVSGJpWjdHWE5UMkpjZ2FZY2c1VVBsbEZ5YXA4WWdueEt0aTY2TmpIMS0wZ00wTjZWMVU?oc=5",
+      "published": "Fri, 01 Jan 2027 14:51:00 GMT",
+      "source": "MarketWatch"
     },
     {
-      "title": "Fostering Wealth Stewardship Across Generations - Kiplinger",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSV9FV21tVHhzcUF2NnJGMUlCaGNrTFMtd0VteFFrOFpsS2dzY2hZWHR6QThGaXpuYmNXMWlaenJCRnBraS1VLUp0UFRFZXZKbXdTdU03VUVkdU9WYkMzWkJERndiNWVZdUJLLVF4X1RudWNia21LMzRDdmZTMmNwekRrSW1lbzJQUFJXTFFONGpsQjhyN29SSkdGZUhwMnR2VVNr?oc=5",
-      "published": "Fri, 01 Jan 2027 11:14:30 GMT",
-      "source": "Kiplinger"
+      "title": "Mortgage and refinance interest rates today, Saturday, January 2, 2027: 30-year rates still well over 7% - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUFlpMWc1aURhdjg5ODFQc3FXNEhidHdFUUt6aHllanAxNWVVZmFPUllTNUxObVJIYm9sSFUtTWxaaHdZMEd6b25URkdnMDd4N2lCU09oenJhN29tLUpzOFBsWU0zVl80aHVmWEhvbkxaUURqNl9vYVYyRlBPZUdLMGVySFJ4SXJPalBIeHpmeXZCZDBxbzlKOTlhaU5vMWtHcUZYNGk4ZC1BbXFMdWd2bmpnbHpvc0kxYTd5akFpSGVoNGprUnNiRUJsMlZWX3hfUVpLLWs1eERSZnZBYmk4dlJRME02OTd2N3NvQmJWaEliNDY5QVdVYUIwUU9KQUdNUFhEV2FB?oc=5",
+      "published": "Sat, 02 Jan 2027 11:00:00 GMT",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Suze Orman says AI makes 'serious mistakes' with financial advice — should you trust a chatbot with your money? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFhVbkU5MDlzRWloaXROc1llVUNrN28ycExwRjhhd1pvVG5GUExzaEE0UXU2YkJmLXZRUm1FRlVzU2dJQVY2Q3VDSnhjeUo0N1dnMDZEVVV5Y0tQY2RLZndra0hLczZ3WldCMk5Dc2Y3a1V3cjBxRzNaZk5TaU5FZHYyYnd4bnNvUzdaZnY3QkdQSWs?oc=5",
+      "published": "Sat, 02 Jan 2027 11:30:00 GMT",
+      "source": "Yahoo Finance"
     },
     {
       "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know - CNBC",
@@ -90,22 +90,28 @@
       "source": "CNBC"
     },
     {
-      "title": "You don't have to fix your finances all at once. 7 money tips for 2027 - Detroit Free Press",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdThQaXB3REMxZWNMRmwwNnRiY3VNX1NaZmpVX1BYZ2V4emdxejBnN3loZll5U0ZCYUVkaDJULUhjajdzSjZvcy1YRDFuOWhQTlkwQkR4Vlp0QWszQUtIUXhGTDJ1elBpdENkVlhKRFVMVDFjV0JMOEZOazkxbS1RNFRUanI5Zm0tTFlpajF1UnlOYVJ1ZVB2cWNkQzJmd0txdXIxMUREalA3MmtCWmxqaWFHaHQ1aXlpT2NGZXVPY2MzbENzOUxBSnlMekltSWlZTVlDWXdaVQ?oc=5",
-      "published": "Thu, 31 Dec 2026 12:01:00 GMT",
-      "source": "Detroit Free Press"
+      "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It's Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQck1KZ3NZZmpjZXotZ2hJUENiejlsU2lBN1h0VEJvWnVnNkNQYUQtR2xiWjZiVzVkTWNuOWVEZ2Z6YXVQY2tLaTI1czVBV0t4RVp4NzNjNFlIZGs3SkdoUzQtWkExQURiSmVFdHRCMGhVSWJBaC1mZ1h3SWlVUUVVRTI0N1lkSkJ6NTJVUm53bllRTFF0RE9ERlRaakt1RWxHZmNjblB1c3p3UWwxMTE2UEQ4REc1c0k2b3VoY2RFNU1CSDFtVUwzR0hPNTB2SVR6QmVGcnYyUUc1UW0tZkswNVBYaFRUVGtWZzFKYmMtdWVBWVRKSzJzSTFGampYa3NRMHcydlRHSTY3R3k0Y24wXzlLU3NnUW5leTdvNC1lTFVETFJRTXplYkJMaVpRVVZOSXBfbzdlT1BQNjV4WTVVUzRBN0ozSmRuN1JOMUQ1QmFMQmdKZUFETDdQU3Y1UQ?oc=5",
+      "published": "Fri, 01 Jan 2027 23:47:00 GMT",
+      "source": "24/7 Wall St."
     },
     {
-      "title": "Homeowners will do anything to keep their 3% mortgages - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmNJZnZHdnloRW52UndoeENlZk5tRkc3RXgzalFtUWRkYU9zbDFHTFFyZWZvYTZnaVctazNxU3FaMGRESjh6RW1BSUkyRWZsd2oyOGltVFgzSXk4UUxSUFowUmdzVWtsZFZ0S0JFempUaFFQQUZiXzhFLTNvWlplWmktdFRsUTRnNVRYSmtwaktXd3lMN0ltN3FzOG9lY2Zkcmx2LXlYS0pfcXQtRl9fRGQ0VXo2QU5MY19KTGxvaWVNbUNheDVn?oc=5",
-      "published": "Fri, 01 Jan 2027 10:05:00 GMT",
-      "source": "USA Today"
+      "title": "‘My Boyfriend Won’t Talk About Money. Should I Be Worried?’ - The Cut",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWJMeExfeXhYRUdXZUFYQ0l6bTJEUzJ1NmZtdTFIYm1VVTQ1ZnM1V1o4dmtwUi00ZElETXNzVnEwTVVHUDRLemliMHJIU0JsWUxqX3VBRDBpOHhKYTFGTU5QdlNLWEVlTncyVEsyTk93YlVJcHQxU2oxQWJIR0Z3ZjVCb3Y3c3FOZUxwWnVvdDc?oc=5",
+      "published": "Thu, 31 Dec 2026 13:00:25 GMT",
+      "source": "The Cut"
     },
     {
-      "title": "Report says Wisconsin parents need $77K to support family of three - Milwaukee Journal Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeTVfeXl6bEhpWmJrR1lTSDRfOWVnVXkzeWlZaFVCZWtGZVB0NWFtSkxqWTNibzNEdFdUUGF3MUNXWThUemw1aDRucEJfRzFrZFQzTk1Tb0hnWHR0UW1CUkszOE1UdzhxNkNyQUVKRGdJdDFzbm9IdUktYmI1VC1NR3ROTWdKNTVqUEk0WkR5c2loSW9VYWpQRVZmRnJQUmJ1U216b1dLUkdqSjNhVGFIWUkwTTlFazU5VWx1eEdXbzBweGlVVWVpNDNsNzR5OFJfN3VyNXE1R0EwZFE?oc=5",
-      "published": "Wed, 30 Dec 2026 16:48:00 GMT",
-      "source": "Milwaukee Journal Sentinel"
+      "title": "The Best Of Financial Samurai 2026: Personal Finance For All - Financial Samurai",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DNEZIeE5sN0ZsNTlPejlTRWgxRWZKMDBzanpKNDdCTEdxNzNEMC1BclI0VWczeDVhXzJXaTRudTRTbEZOUGlHaG1PX2w0QUlwNHpjY052Y21oMFpnS0Y1RmVUTEhha0F2SVJMbFF4MUdyYlhTemE4?oc=5",
+      "published": "Fri, 01 Jan 2027 12:28:00 GMT",
+      "source": "Financial Samurai"
+    },
+    {
+      "title": "Need a budget for 2027? Here are 4 tips for success. - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzdNSVBPZHJmZ2RWaUtKX2ZxNnlab01nRHZpd3ViWkpLbEVZNDhtb3gtNFJ3SkJqN19id29xUktRSlpfV3hmT3RaRHFnZl9rVl9WLUJzMVBsam1WZEJpek1IMHBpTC1ldVhPTF9DaHVmeFNrcWxWcF82bnFWcmRscGRHMVBZZnF5LTZDWllIS0NraDhLQjdB?oc=5",
+      "published": "Sat, 02 Jan 2027 12:32:35 GMT",
+      "source": "The Washington Post"
     },
     {
       "title": "Heartland financial planner shares tips for building a New Year’s budget - KFVS12",
@@ -120,16 +126,10 @@
       "source": "WTAP"
     },
     {
-      "title": "Living paycheck to paycheck? Financial expert shares small steps to start saving - Click2Houston",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWXF2V3FRM185S1ZzN2RqZThwejhOZnBHamR5aTBZYldDZXJuTktmMDZvWnlIM1JGSld5dkE3R3ExYm1EcEFDSkp6dkVMVlBqOXRJZ2tnYXlIdjRNQlBtcURiSlQ5RlN6ajFCRDhCcTY5YllHVUwxYTljRWxnZzNWSFNQZWlUQ1VBMG91eTFpZzVXMDJoSmVNODJjY0tRbzk4UHg5QXpKNWlxRElyM20zV1RKTFlPVjFUOU1NanAwS2NnS1FwdkZJZGZycXM?oc=5",
-      "published": "Mon, 28 Dec 2026 21:02:32 GMT",
-      "source": "Click2Houston"
-    },
-    {
-      "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
-      "published": "Tue, 08 Dec 2026 21:32:08 GMT",
-      "source": "OU Daily"
+      "title": "Grocery Prices Keep Rising — Here Are the 5 Best Money-Saving Tips We Learned This Year - Food & Wine",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQ3VtYmtIT0Q3QWxtdEJ0YnBoazJuMllfRFBncGMzWEFLM1VmeG5lOTlpc1VaLVJXMmxiVHVMOUpONms1d0N2bmNzS3VldDNScURIUXdkY29waW11aVhjVkJ2clVkVFpnXzZNaDBkcjA3TWV3blE?oc=5",
+      "published": "Mon, 28 Dec 2026 12:01:00 GMT",
+      "source": "Food & Wine"
     },
     {
       "title": "Financial adviser shares holiday budgeting tips - WILX",
@@ -138,20 +138,25 @@
       "source": "WILX"
     },
     {
-      "title": "Holiday planning: Changing preferences, rising costs and budgeting tips - CNBC TV18 - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHd5dXZfMWhqcnN4S3A4U2RMYlFZT3JjeGF6bktIT1REUjlKLUljekNQaThPY0dsNFlSNnBvS21TMHJWU0RWdmxiOXRUTTJKS3JPRndRd25xMGktS3lxR2FpR1Bwdms0bTFYOTNrMTNYM2lFSC1zWnlyMHVqaVl6ZE5GV1ZQZXRFbnBGdmhsWFB1LU5FRjdidEFSem9CcmFuMjhpZG9MNjg2bks5QlNReGFRN2MtMi0way1V?oc=5",
-      "published": "Tue, 29 Dec 2026 11:49:55 GMT",
-      "source": "LinkedIn"
+      "title": "PayDay: Get our new newsletter with first-time budgeting tips - OU Daily",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZzTmdGWDQ3cGREaFdOcEhQdjlKblNzSzcwc3JMaUtqWUdRSkh4S3BBVC1uSlQtdmdEaFVtc3hBNnktU002VnRuMHhfSDMyREF2ZTFwWmZ0ajZrVVVYcUR5ZHBKcmtHRjZQYTAzOG5iVG1NcXJJWHZ4UWo5eW1xWnBES1RrazZrQnFMcXlLb2otN3lnTlFZUFUyNHdfV243QlRTMlhYZXV3OUlwT3ZJT1VVejV5VmdTalBCalNNNA?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "OU Daily"
     },
     {
-      "title": "Simple budgeting tips to help households get through January - The Citizen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUdfQ2NXUk83UEJpWC00UzUxQ0hDS0N0U2xzVTRvcC1DSG03Y3FGVWhrUzZycnVwX3I5bDgwU0VfX09PTzFybUFkQk03dDVGVTRxS2pOSHI3Mk1DZ1V5QjRGcHlIeXY5TXd6RGxqR3F2VWQ1a3UtdXhtR0drUnhta0p1RW9lSjY1T21rLV9tOU5IWXFpVjd4ZmtLRWdROGViMVY0cWR2X0Nndk1xUTNMcnZn?oc=5",
-      "published": "Fri, 01 Jan 2027 00:13:28 GMT",
-      "source": "The Citizen"
+      "title": "Bank of America expert shares holiday budgeting tips as survey tracks spending plans - WABI",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN0gHDAUFVX3lxTE4xRGhNSDRPQl94UV92VVA0Zjc1V2ZvaWFDdkNHcnhYbzhqd1J6WmdWb3J0bGZ4WklKNS1vdlJHWnM1dVBtVGtmbTM5UTNQbUZ4SGx4Q3lDUVBvTVdnUE5QeHF0Y2N1bm9SY1BkdlFFUUhWZFZ3bzZsRzdvd0JMQk5JUTdYQVNsZklWYXpCcF85c3NoU1pGVU1XaHJiUzZXSnpGVjg0UEVKUTlUQTZSUnJ4V19OLVNhejZVcUltR1czMms5aw?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "WABI"
     }
   ],
   "hn_stories": [],
-  "trending_searches": [],
+  "trending_searches": [
+    {
+      "term": "growth stock",
+      "source": "Google Trends US"
+    }
+  ],
   "errors": [
     "reddit r/personalfinance: HTTP Error 403: Blocked",
     "reddit r/financialindependence: HTTP Error 403: Blocked"
